@@ -1,0 +1,37 @@
+{
+  "name": "extractor",
+  "private": true,
+  "version": "0.3.0",
+  "type": "module",
+  "description": "Discovery-Stufe des Extraktors: Symbole (S1-S4), Closure, Test-Zuordnung, Korridor-Metriken. Operationalisiert decisions/protokolle/02-05.",
+  "scripts": {
+    "search": "tsx src/search.ts",
+    "discover": "tsx src/discover.ts",
+    "verify": "tsx src/coverage-verify.ts",
+    "sample": "tsx src/sample.ts",
+    "sample:uniform-direction": "tsx src/sample-uniform-direction.ts",
+    "cellcheck": "tsx src/zellen-check.ts --kuratierung=\"${CANDIDATES_ROOT:-$HOME/ma-data/masterarbeit/decisions/candidates}/shortlist-scan/kuratierung.json\" --deepcheck=\"${CANDIDATES_ROOT:-$HOME/ma-data/masterarbeit/decisions/candidates}/deep-check\" --out=../../decisions/protokolle/05-groessenkorridor-sampling/anhang-zellencheck.md",
+    "materialize": "tsx src/materialize.ts",
+    "tests:synthesize": "tsx src/synthesize-tests.ts",
+    "test-setup:backfill": "tsx src/test-setup-backfill.ts",
+    "scan": "tsx src/scan-shortlist.ts \"${CANDIDATES_ROOT:-$HOME/ma-data/masterarbeit/decisions/candidates}/shortlist.json\" --results=\"${CANDIDATES_ROOT:-$HOME/ma-data/masterarbeit/decisions/candidates}/shortlist-scan/results\"",
+    "rank": "tsx src/rank-shortlist.ts \"${CANDIDATES_ROOT:-$HOME/ma-data/masterarbeit/decisions/candidates}/shortlist-scan/results\" --out=\"${CANDIDATES_ROOT:-$HOME/ma-data/masterarbeit/decisions/candidates}/shortlist-scan/ranking.md\"",
+    "deepcheck": "tsx src/deep-check.ts \"${CANDIDATES_ROOT:-$HOME/ma-data/masterarbeit/decisions/candidates}/shortlist-scan/results\" --out=\"${CANDIDATES_ROOT:-$HOME/ma-data/masterarbeit/decisions/candidates}/deep-check\"",
+    "deepcheck:v2:runde3": "tsx src/deep-check.ts \"${CANDIDATES_ROOT:-$HOME/ma-data/masterarbeit/decisions/candidates}/shortlist-scan/results\" --out=\"${CANDIDATES_ROOT:-$HOME/ma-data/masterarbeit/decisions/candidates}/deep-check-runde3-v2\" --qualification-run=framework-runde3-2026-07-30 --shortlist=\"${CANDIDATES_ROOT:-$HOME/ma-data/masterarbeit/decisions/candidates}/shortlist-runde3.json\" --cache=\"${MA_DATA_ROOT:-$HOME/ma-data/masterarbeit}/work/framework-qualification-runde3-v2\" --filter=react --top=416 --target-eligible=240",
+    "deepcheck:cross:react": "tsx src/deep-check.ts \"${CANDIDATES_ROOT:-$HOME/ma-data/masterarbeit/decisions/candidates}/shortlist-scan/results\" --out=\"${CANDIDATES_ROOT:-$HOME/ma-data/masterarbeit/decisions/candidates}/deep-check-runde3-v2\" --qualification-run=framework-runde3-2026-07-30 --shortlist=\"${CANDIDATES_ROOT:-$HOME/ma-data/masterarbeit/decisions/candidates}/shortlist-react-cross.json\" --cache=\"${MA_DATA_ROOT:-$HOME/ma-data/masterarbeit}/work/framework-qualification-runde3-v2\" --filter=react --top=1000 --target-slots=150 --concurrency=6 --coverage-concurrency=2 --retry-errors",
+    "deepcheck:cross:vue": "tsx src/deep-check.ts \"${CANDIDATES_ROOT:-$HOME/ma-data/masterarbeit/decisions/candidates}/shortlist-scan/results\" --out=\"${CANDIDATES_ROOT:-$HOME/ma-data/masterarbeit/decisions/candidates}/vue-to-react-v1\" --qualification-run=framework-vue-to-react-2026-08-05 --shortlist=\"${CANDIDATES_ROOT:-$HOME/ma-data/masterarbeit/decisions/candidates}/shortlist-vue-cross.json\" --cache=\"${MA_DATA_ROOT:-$HOME/ma-data/masterarbeit}/work/framework-qualification-vue-to-react-v1\" --filter=vue --top=1000 --target-slots=150 --concurrency=6 --coverage-concurrency=2 --retry-errors",
+    "prepare:qualified": "tsx src/prepare-qualified.ts",
+    "test:framework-pipeline": "tsx --test src/closure.test.ts src/coverage-verify.test.ts src/framework-eligibility.test.ts src/materialize.test.ts src/package-scope.test.ts src/pm.test.ts src/prepare-qualified.test.ts src/repo.test.ts src/search.test.ts src/source-test-run.test.ts src/source-type-environment.test.ts src/test-setup.test.ts src/test-setup-transfer.test.ts src/tests.test.ts src/vue-component.test.ts",
+    "review": "tsx src/review-server.ts \"${CANDIDATES_ROOT:-$HOME/ma-data/masterarbeit/decisions/candidates}/shortlist-scan/results\" --decisions=\"${CANDIDATES_ROOT:-$HOME/ma-data/masterarbeit/decisions/candidates}/shortlist-scan/kuratierung.json\" --deepcheck=\"${CANDIDATES_ROOT:-$HOME/ma-data/masterarbeit/decisions/candidates}/deep-check\""
+  },
+  "dependencies": {
+    "@vue/compiler-sfc": "^3.5.13",
+    "gpt-tokenizer": "^2.8.1",
+    "ts-morph": "^25.0.1",
+    "tsx": "^4.19.2"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.2",
+    "typescript": "^5.7.2"
+  }
+}

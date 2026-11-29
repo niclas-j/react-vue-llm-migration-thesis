@@ -1,0 +1,166 @@
+Browserslist: caniuse-lite is outdated. Please run:
+npx browserslist@latest --update-db
+
+Why you should do it regularly:
+https://github.com/browserslist/browserslist#browsers-data-updating
+FAIL src/components/Placeholder.test.ts (8.101 s)
+  <Placeholder />
+    ✓ should render null for unknown placeholder (2 ms)
+    ✓ should render empty placeholder template for empty placeholder (4 ms)
+    with Dev data
+      ✓ should render a placeholder with given key (29 ms)
+      ✓ should render nested placeholders (14 ms)
+      ✓ should pass properties to nested components (8 ms)
+      ✓ should render components via default scoped slot (i.e. render prop) (11 ms)
+    with LayoutService data - EE off
+      ✓ should render a placeholder with given key (3 ms)
+      ✓ should render nested placeholders (5 ms)
+      ✓ should pass properties to nested components (12 ms)
+      ✓ should render components via default scoped slot (i.e. render prop) (5 ms)
+    with LayoutService data - EE on
+      ✓ should render a placeholder with given key (23 ms)
+      ✓ should render nested placeholders (20 ms)
+      ✓ should pass properties to nested components (15 ms)
+      ✕ should render components via default scoped slot (i.e. render prop) (30 ms)
+    missing component
+      ✓ should render default missing component for unknown components (23 ms)
+      ✓ should render specific missing component for unknown components (6 ms)
+
+  ● <Placeholder /> › with LayoutService data - EE on › should render components via default scoped slot (i.e. render prop)
+
+    expect(received).toMatchSnapshot()
+
+    Snapshot name: `<Placeholder /> with LayoutService data - EE on should render components via default scoped slot (i.e. render prop) 1`
+
+    - Snapshot  - 35
+    + Received  + 43
+
+    @@ -1,26 +1,30 @@
+      <div class="placeholder-scoped-slot-mock-sfc">
+        <ul>
+    -     <code type="text/sitecore"
+    +     <li>
+    +       <code type="text/sitecore"
+    -           chrometype="placeholder"
+    +             chrometype="placeholder"
+    -           kind="open"
+    +             kind="open"
+    -           id="main"
+    +             id="main"
+    -           class="scpm"
+    +             class="scpm"
+    -           data-selectable="true"
+    +             data-selectable="true"
+    -     >
+    +       >
+    -       {"commands":[{"click":"chrome:placeholder:addControl","header":"Add to here","icon":"/temp/iconcache/office/16x16/add.png","disabledIcon":"/temp/add_disabled16x16.png","isDivider":false,"tooltip":"Add a new rendering to the '{0}' placeholder.","type":""},{"click":"chrome:placeholder:editSettings","header":"","icon":"/temp/iconcache/office/16x16/window_gear.png","disabledIcon":"/temp/window_gear_disabled16x16.png","isDivider":false,"tooltip":"Edit the placeholder settings.","type":""}],"contextItemUri":"sitecore://master/{9BCF4A17-2EC7-4160-9504-5ABD096B46AE}?lang=en&amp;ver=1","custom":{"allowedRenderings":[],"editable":"true"},"displayName":"main","expandedDisplayName":null}
+    +         {"commands":[{"click":"chrome:placeholder:addControl","header":"Add to here","icon":"/temp/iconcache/office/16x16/add.png","disabledIcon":"/temp/add_disabled16x16.png","isDivider":false,"tooltip":"Add a new rendering to the '{0}' placeholder.","type":""},{"click":"chrome:placeholder:editSettings","header":"","icon":"/temp/iconcache/office/16x16/window_gear.png","disabledIcon":"/temp/window_gear_disabled16x16.png","isDivider":false,"tooltip":"Edit the placeholder settings.","type":""}],"contextItemUri":"sitecore://master/{9BCF4A17-2EC7-4160-9504-5ABD096B46AE}?lang=en&amp;ver=1","custom":{"allowedRenderings":[],"editable":"true"},"displayName":"main","expandedDisplayName":null}
+    -     </code>
+    +       </code>
+    -     <code type="text/sitecore"
+    +     </li>
+    +     <li>
+    +       <code type="text/sitecore"
+    -           chrometype="rendering"
+    +             chrometype="rendering"
+    -           kind="open"
+    +             kind="open"
+    -           hintname="HomeRendering"
+    +             hintname="HomeRendering"
+    -           id="r_2339622D093B4258833495979E41EFA6"
+    +             id="r_2339622D093B4258833495979E41EFA6"
+    -           class="scpm"
+    +             class="scpm"
+    -           data-selectable="true"
+    +             data-selectable="true"
+    -     >
+    +       >
+    -       {"commands":[{"click":"chrome:rendering:sort","header":"Change position","icon":"/temp/iconcache/office/16x16/document_size.png","disabledIcon":"/temp/document_size_disabled16x16.png","isDivider":false,"tooltip":"Move component.","type":""},{"click":"javascript:Sitecore.PageModes.PageEditor.postRequest('webedit:componentoptions(referenceId={2339622D-093B-4258-8334-95979E41EFA6},renderingId={6CAAAD00-D87A-4B71-BA0E-763BA7003FE5},id={F142E1B0-EFD1-4730-BBC5-C30064AD19D9})',null,false)","header":"Edit Experience Editor Options","icon":"/temp/iconcache/office/16x16/clipboard_check_edit.png","disabledIcon":"/temp/clipboard_check_edit_disabled16x16.png","isDivider":false,"tooltip":"Edit the Experience Editor options for the component.","type":"common"},{"click":"chrome:rendering:properties","header":"Edit component properties","icon":"/temp/iconcache/office/16x16/elements_branch.png","disabledIcon":"/temp/elements_branch_disabled16x16.png","isDivider":false,"tooltip":"Edit the properties for the component.","type":"common"},{"click":"javascript:Sitecore.PageModes.PageEditor.postRequest('webedit:setdatasource(referenceId={2339622D-093B-4258-8334-95979E41EFA6},renderingId={6CAAAD00-D87A-4B71-BA0E-763BA7003FE5},id={F142E1B0-EFD1-4730-BBC5-C30064AD19D9})',null,false)","header":"{dsHeader}","icon":"/temp/iconcache/office/16x16/data.png","disabledIcon":"/temp/data_disabled16x16.png","isDivider":false,"tooltip":"{dsTooltip}","type":"datasourcesmenu"},{"click":"chrome:rendering:personalize({command:\"webedit:personalize\"})","header":"Personalize","icon":"/temp/iconcache/office/16x16/users_family.png","disabledIcon":"/temp/users_family_disabled16x16.png","isDivider":false,"tooltip":"Create or edit personalization for this component.","type":"sticky"},{"click":"chrome:rendering:editvariations({command:\"webedit:editvariations\"})","header":"Edit variations","icon":"/temp/iconcache/office/16x16/windows.png","disabledIcon":"/temp/windows_disabled16x16.png","isDivider":false,"tooltip":"Test the component.","type":"sticky"},{"click":"chrome:common:edititem({command:\"webedit:open\"})","header":"Edit the related item","icon":"/temp/iconcache/office/16x16/cubes.png","disabledIcon":"/temp/cubes_disabled16x16.png","isDivider":false,"tooltip":"Edit the related item in the Content Editor.","type":"datasourcesmenu"},{"click":"chrome:rendering:delete","header":"Delete","icon":"/temp/iconcache/office/16x16/delete.png","disabledIcon":"/temp/delete_disabled16x16.png","isDivider":false,"tooltip":"Remove component.","type":"sticky"}],"contextItemUri":"sitecore://master/{F142E1B0-EFD1-4730-BBC5-C30064AD19D9}?lang=en&amp;ver=1","custom":{"renderingID":"6CAAAD00D87A4B71BA0E763BA7003FE5","editable":"true"},"displayName":"HomeRendering","expandedDisplayName":null}
+    +         {"commands":[{"click":"chrome:rendering:sort","header":"Change position","icon":"/temp/iconcache/office/16x16/document_size.png","disabledIcon":"/temp/document_size_disabled16x16.png","isDivider":false,"tooltip":"Move component.","type":""},{"click":"javascript:Sitecore.PageModes.PageEditor.postRequest('webedit:componentoptions(referenceId={2339622D-093B-4258-8334-95979E41EFA6},renderingId={6CAAAD00-D87A-4B71-BA0E-763BA7003FE5},id={F142E1B0-EFD1-4730-BBC5-C30064AD19D9})',null,false)","header":"Edit Experience Editor Options","icon":"/temp/iconcache/office/16x16/clipboard_check_edit.png","disabledIcon":"/temp/clipboard_check_edit_disabled16x16.png","isDivider":false,"tooltip":"Edit the Experience Editor options for the component.","type":"common"},{"click":"chrome:rendering:properties","header":"Edit component properties","icon":"/temp/iconcache/office/16x16/elements_branch.png","disabledIcon":"/temp/elements_branch_disabled16x16.png","isDivider":false,"tooltip":"Edit the properties for the component.","type":"common"},{"click":"javascript:Sitecore.PageModes.PageEditor.postRequest('webedit:setdatasource(referenceId={2339622D-093B-4258-8334-95979E41EFA6},renderingId={6CAAAD00-D87A-4B71-BA0E-763BA7003FE5},id={F142E1B0-EFD1-4730-BBC5-C30064AD19D9})',null,false)","header":"{dsHeader}","icon":"/temp/iconcache/office/16x16/data.png","disabledIcon":"/temp/data_disabled16x16.png","isDivider":false,"tooltip":"{dsTooltip}","type":"datasourcesmenu"},{"click":"chrome:rendering:personalize({command:\"webedit:personalize\"})","header":"Personalize","icon":"/temp/iconcache/office/16x16/users_family.png","disabledIcon":"/temp/users_family_disabled16x16.png","isDivider":false,"tooltip":"Create or edit personalization for this component.","type":"sticky"},{"click":"chrome:rendering:editvariations({command:\"webedit:editvariations\"})","header":"Edit variations","icon":"/temp/iconcache/office/16x16/windows.png","disabledIcon":"/temp/windows_disabled16x16.png","isDivider":false,"tooltip":"Test the component.","type":"sticky"},{"click":"chrome:common:edititem({command:\"webedit:open\"})","header":"Edit the related item","icon":"/temp/iconcache/office/16x16/cubes.png","disabledIcon":"/temp/cubes_disabled16x16.png","isDivider":false,"tooltip":"Edit the related item in the Content Editor.","type":"datasourcesmenu"},{"click":"chrome:rendering:delete","header":"Delete","icon":"/temp/iconcache/office/16x16/delete.png","disabledIcon":"/temp/delete_disabled16x16.png","isDivider":false,"tooltip":"Remove component.","type":"sticky"}],"contextItemUri":"sitecore://master/{F142E1B0-EFD1-4730-BBC5-C30064AD19D9}?lang=en&amp;ver=1","custom":{"renderingID":"6CAAAD00D87A4B71BA0E763BA7003FE5","editable":"true"},"displayName":"HomeRendering","expandedDisplayName":null}
+    -     </code>
+    +       </code>
+    +     </li>
+          <li>
+            <div class="home-mock">
+              <div>
+                <code type="text/sitecore"
+                      chrometype="placeholder"
+    @@ -108,23 +112,27 @@
+                >
+                </code>
+              </div>
+            </div>
+          </li>
+    -     <code type="text/sitecore"
+    +     <li>
+    +       <code type="text/sitecore"
+    -           id="scEnclosingTag_r_"
+    +             id="scEnclosingTag_r_"
+    -           chrometype="rendering"
+    +             chrometype="rendering"
+    -           kind="close"
+    +             kind="close"
+    -           hintkey="HomeRendering"
+    +             hintkey="HomeRendering"
+    -           class="scpm"
+    +             class="scpm"
+    -     >
+    +       >
+    -     </code>
+    +       </code>
+    -     <code type="text/sitecore"
+    +     </li>
+    +     <li>
+    +       <code type="text/sitecore"
+    -           id="scEnclosingTag_"
+    +             id="scEnclosingTag_"
+    -           chrometype="placeholder"
+    +             chrometype="placeholder"
+    -           kind="close"
+    +             kind="close"
+    -           hintname="main"
+    +             hintname="main"
+    -           class="scpm"
+    +             class="scpm"
+    -     >
+    +       >
+    -     </code>
+    +       </code>
+    +     </li>
+        </ul>
+      </div>
+
+      189 | 
+      190 |         const renderedComponent = mount(testComponent);
+    > 191 |         expect(renderedComponent.html()).toMatchSnapshot();
+          |                                          ^
+      192 |       });
+      193 |     });
+      194 |   });
+
+      at Object.<anonymous> (src/components/Placeholder.test.ts:191:42)
+
+ › 1 snapshot failed.
+Snapshot Summary
+ › 1 snapshot failed from 1 test suite. Inspect your code changes or run `npm test -- -u` to update them.
+
+Test Suites: 1 failed, 1 total
+Tests:       1 failed, 15 passed, 16 total
+Snapshots:   1 failed, 14 passed, 15 total
+Time:        9.446 s
+Ran all test suites matching /src\/components\/Placeholder.test.ts/i.
+Test results written to: .vh-report.json
+npm ERR! code ELIFECYCLE
+npm ERR! errno 1
+npm ERR! @sitecore-jss/sitecore-jss-vue@19.0.0-canary.4 test: `jest "src/components/Placeholder.test.ts" "--watch=false" "--watchAll=false" "--ci" "--cache" "--cacheDirectory=/work/job-000000-Sitecore_jss__S2_packages_sitecore-jss-vue_src_components_Placeholder.ts_Placeholder/workspace/packages/sitecore-jss-vue/.vh-jest-cache" "--runInBand" "--coverage=false" "--json" "--outputFile=/work/job-000000-Sitecore_jss__S2_packages_sitecore-jss-vue_src_components_Placeholder.ts_Placeholder/workspace/packages/sitecore-jss-vue/.vh-report.json"`
+npm ERR! Exit status 1
+npm ERR! 
+npm ERR! Failed at the @sitecore-jss/sitecore-jss-vue@19.0.0-canary.4 test script.
+npm ERR! This is probably not a problem with npm. There is likely additional logging output above.
+
+npm ERR! A complete log of this run can be found in:
+npm ERR!     /work/npm-cache/_logs/2026-08-24T21_17_04_905Z-debug.log
+
+> @sitecore-jss/sitecore-jss-vue@19.0.0-canary.4 test /work/job-000000-Sitecore_jss__S2_packages_sitecore-jss-vue_src_components_Placeholder.ts_Placeholder/workspace/packages/sitecore-jss-vue
+> jest "src/components/Placeholder.test.ts" "--watch=false" "--watchAll=false" "--ci" "--cache" "--cacheDirectory=/work/job-000000-Sitecore_jss__S2_packages_sitecore-jss-vue_src_components_Placeholder.ts_Placeholder/workspace/packages/sitecore-jss-vue/.vh-jest-cache" "--runInBand" "--coverage=false" "--json" "--outputFile=/work/job-000000-Sitecore_jss__S2_packages_sitecore-jss-vue_src_components_Placeholder.ts_Placeholder/workspace/packages/sitecore-jss-vue/.vh-report.json"
+

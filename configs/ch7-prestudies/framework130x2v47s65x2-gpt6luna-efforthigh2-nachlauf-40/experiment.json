@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "experiment-config-v2",
+  "name": "framework130x2v47s65x2-gpt6luna-efforthigh2-nachlauf-40",
+  "description": "Nachlauf von framework130x2v47s65x2-gpt6luna-efforthigh2-27 auf 1 Tasks: The test run of the last round ended under memory pressure of the host and the run counts as not evaluable; rerun of this task.",
+  "dataset": {
+    "id": "framework-130x2-20261008-v4.7",
+    "bundleSha256": "efe3da092e320c4aff1014c38ed90b4c77f6a58bea736ec2c9ec7172ed62274c"
+  },
+  "prompt": {
+    "path": "prompt.json",
+    "sha256": "f962a5a8be61d496b7b925eae689c4b3ba07e564c4f3b0246aeacce4e50f8b35"
+  },
+  "treatment": {
+    "provider": "openai-compatible",
+    "model": "gpt-6-luna"
+  },
+  "tuning": {
+    "temperature": 0.6,
+    "thinking": "enabled",
+    "reasoningEffort": "high",
+    "maxOutputTokens": 65536,
+    "budgetN": 20,
+    "budgetM": 20
+  },
+  "execution": {
+    "repetitions": 1,
+    "concurrency": 10,
+    "ordering": "task-major-rotating",
+    "scheduling": "largest-first",
+    "seed": "framework-130x2-20260929-v4.1",
+    "requestTimeoutMs": 600000,
+    "llmMaxAttempts": 10,
+    "llmBackoffBaseMs": 10000,
+    "llmBackoffMaxMs": 300000,
+    "llmRetryMaxWaitMs": 1200000,
+    "llmBackoffJitter": "equal",
+    "stopOnFailure": false,
+    "taskSubset": [
+      "ui-router__react__UIView__react-to-vue"
+    ]
+  },
+  "harness": {
+    "testVisibility": "always",
+    "importExtensionRewrite": "on",
+    "testfileStallTermination": "off",
+    "moduleClosureFeedback": "on",
+    "jsxExtensionRename": "on",
+    "degenerationReroll": "once",
+    "repairResponseFormat": "search-replace",
+    "typecheckScope": "solution-linked",
+    "workspaceFidelity": "on",
+    "repairContext": "conversation",
+    "failureContextFiles": "off",
+    "failureStackFrames": "workspace",
+    "stagnationTermination": "off",
+    "editErrorFeedback": "detailed",
+    "installedPackages": "prompt",
+    "testRunTimeoutMs": 120000,
+    "testRunStallMs": 30000,
+    "environmentStubs": "prompt"
+  }
+}

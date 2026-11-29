@@ -1,0 +1,5072 @@
+{
+  "schemaVersion": "replication-results-index-v1",
+  "experiments": [
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-basis-01-fa8d2fe72b25",
+      "name": "framework130x2v47s65x2-gpt6luna-basis-01",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "c2be99469dc1c5fcdf24eea0b2829abb040bc297",
+      "resultManifestSha256": "b1291d736f1b96785fe9456fc96726449d87103e1195ddb3568a3df61385b8ae",
+      "runs": 122,
+      "tasks": 122,
+      "passed": 84,
+      "notEvaluable": 0,
+      "rawBytes": 99941972,
+      "size": 3169391,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-basis-01-fa8d2fe72b25.tar.zst"
+      ],
+      "sha256": "12c512e6a08ddb98537f66e7a9d5558ba80bd19ec7d0ea76c267ef0c89778e94"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-budget30-06-5ac5b6581be5",
+      "name": "framework130x2v47s65x2-gpt6luna-budget30-06",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "41537b13ddf35c253c60cb54e0865215709a893d",
+      "resultManifestSha256": "400cc74516fd101fe071a88461b0e7cc175006e08269b832865b33edc8cb03c1",
+      "runs": 120,
+      "tasks": 120,
+      "passed": 86,
+      "notEvaluable": 3,
+      "rawBytes": 82211865,
+      "size": 3215901,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-budget30-06-5ac5b6581be5.tar.zst"
+      ],
+      "sha256": "4f093aaf823dded216ba290905acc91625a20b1f1818340fc68d87148c54f899"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-onfail-03-7e039310ccd3",
+      "name": "framework130x2v47s65x2-gpt6luna-onfail-03",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "41537b13ddf35c253c60cb54e0865215709a893d",
+      "resultManifestSha256": "79f3884e505298fb61afaaccfa046f4b7e77ca316f2034e43671df5d3d3218dd",
+      "runs": 120,
+      "tasks": 120,
+      "passed": 95,
+      "notEvaluable": 2,
+      "rawBytes": 74715153,
+      "size": 3042560,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-onfail-03-7e039310ccd3.tar.zst"
+      ],
+      "sha256": "6a9dbd1a4cffa423efcfa18365a167a5b5fc158ac6f10b2b074fca725e64d99a"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-onfail2-16-0cd412c3f612",
+      "name": "framework130x2v47s65x2-gpt6luna-onfail2-16",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "b5c72a54583f5c1bf69476e46f030da053033122",
+      "resultManifestSha256": "0b7f8072ae18bcedd5e2662f3e32491e905e7ad9d2176fb9168db4bc88d9dc09",
+      "runs": 120,
+      "tasks": 120,
+      "passed": 96,
+      "notEvaluable": 2,
+      "rawBytes": 73753911,
+      "size": 3026359,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-onfail2-16-0cd412c3f612.tar.zst"
+      ],
+      "sha256": "4a2c80b572d3afef05357c09784f0e8770bc8d9275cc45eed03d0feadf1d1750"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-always-04-cb857409ca89",
+      "name": "framework130x2v47s65x2-gpt6luna-always-04",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "41537b13ddf35c253c60cb54e0865215709a893d",
+      "resultManifestSha256": "5a48e55a48724fa23cf56f4e852c9ed196da6fe353049c812fff1fefc522c34d",
+      "runs": 120,
+      "tasks": 120,
+      "passed": 97,
+      "notEvaluable": 1,
+      "rawBytes": 72726666,
+      "size": 3021823,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-always-04-cb857409ca89.tar.zst"
+      ],
+      "sha256": "222e264fd06aac4a63eca6ce2125ca2998d5452525ddb2d3d973b62bebf8d144"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-always2-17-98935eecb7fa",
+      "name": "framework130x2v47s65x2-gpt6luna-always2-17",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "b5c72a54583f5c1bf69476e46f030da053033122",
+      "resultManifestSha256": "d466567aba7cdf38e4ce9271ac17cb2af81052579c0d7da2395393b6416b8572",
+      "runs": 120,
+      "tasks": 120,
+      "passed": 99,
+      "notEvaluable": 0,
+      "rawBytes": 78662643,
+      "size": 2988314,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-always2-17-98935eecb7fa.tar.zst"
+      ],
+      "sha256": "8dff88fd03d258ae33b403a569138593123ec6a06c4f824889cfb24276adaacc"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-nurtests-05-9f2b84956fef",
+      "name": "framework130x2v47s65x2-gpt6luna-nurtests-05",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "41537b13ddf35c253c60cb54e0865215709a893d",
+      "resultManifestSha256": "da0e8aaa2a44e74095f4bce8e0d5695b9ec74d6894e416c924fbb2906bf32196",
+      "runs": 120,
+      "tasks": 120,
+      "passed": 103,
+      "notEvaluable": 0,
+      "rawBytes": 56882340,
+      "size": 2665478,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-nurtests-05-9f2b84956fef.tar.zst"
+      ],
+      "sha256": "49acbbd723b2789cf78bff80225a08b41952d92a9c66bea1a27e5b1bdfbc232f"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-nurtest2-18-bd74fe3ce1e4",
+      "name": "framework130x2v47s65x2-gpt6luna-nurtest2-18",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "97b8edf5ff638a5f82bcb63c1c44285443560955",
+      "resultManifestSha256": "50f6d35f22104a23eb10d564c523c1d05cbc6107c70519448d01bf055dc64ce9",
+      "runs": 120,
+      "tasks": 120,
+      "passed": 98,
+      "notEvaluable": 1,
+      "rawBytes": 56168843,
+      "size": 2710914,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-nurtest2-18-bd74fe3ce1e4.tar.zst"
+      ],
+      "sha256": "3c29bee1abbe34c145b624010bdf08a087b8d7fdf142ea6f75dbcf91bdc5a4c1"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-kontext-15-20a97dbd9f91",
+      "name": "framework130x2v47s65x2-gpt6luna-kontext-15",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "b5c72a54583f5c1bf69476e46f030da053033122",
+      "resultManifestSha256": "16c7589b6e4628d801ca2115ceb92731244c539688aae08aaf9535b8dabdf8b7",
+      "runs": 120,
+      "tasks": 120,
+      "passed": 102,
+      "notEvaluable": 1,
+      "rawBytes": 101427493,
+      "size": 2993060,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-kontext-15-20a97dbd9f91.tar.zst"
+      ],
+      "sha256": "6a91a7eb2842ec67d751d88b6131515f39916fdb64be5f10b7ac61fa5e310e0d"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-kontext2-28-a6d33e40385b",
+      "name": "framework130x2v47s65x2-gpt6luna-kontext2-28",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "dc6f33d6978f3ed3fb353f15a9f051ba663275d8",
+      "resultManifestSha256": "57be1b06f17c1a4a0ad74f5a38a460271dc62bff1b11bdad293bd823c7f8f9a5",
+      "runs": 120,
+      "tasks": 120,
+      "passed": 98,
+      "notEvaluable": 0,
+      "rawBytes": 67119618,
+      "size": 2994452,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-kontext2-28-a6d33e40385b.tar.zst"
+      ],
+      "sha256": "a6b792d56793a0c3704a5eed70ad678d8cc50f3f50dc4b845ccdc770d875cc06"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-effortmedium-22-6184deefbd7e",
+      "name": "framework130x2v47s65x2-gpt6luna-effortmedium-22",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "fc0b77467704dfa5feec3a18813e33bd9991bb10",
+      "resultManifestSha256": "f14121df3c6c855aaf6463a9cd6ea2d5bfc757b1bf7f9309b5c218ebd86f36f6",
+      "runs": 120,
+      "tasks": 120,
+      "passed": 113,
+      "notEvaluable": 0,
+      "rawBytes": 64333736,
+      "size": 2849327,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-effortmedium-22-6184deefbd7e.tar.zst"
+      ],
+      "sha256": "6d3bfb962e6117e5ae1915821858523406634a590b66ebde6e9c4f5c8774aa05"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-effortmedium2-23-fad35d3651dc",
+      "name": "framework130x2v47s65x2-gpt6luna-effortmedium2-23",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "fc0b77467704dfa5feec3a18813e33bd9991bb10",
+      "resultManifestSha256": "6c7875cb1155b93db7009f3550fb935eac9543d80cb40c94850a82aa57a0aaca",
+      "runs": 120,
+      "tasks": 120,
+      "passed": 110,
+      "notEvaluable": 0,
+      "rawBytes": 69713456,
+      "size": 2857359,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-effortmedium2-23-fad35d3651dc.tar.zst"
+      ],
+      "sha256": "a11472e6f110970f8e9ba68705d00e22e3085dc5bccf1e40dada7a4d47d08ada"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-efforthigh-26-7b79beccee04",
+      "name": "framework130x2v47s65x2-gpt6luna-efforthigh-26",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "dc6f33d6978f3ed3fb353f15a9f051ba663275d8",
+      "resultManifestSha256": "197ff736ea62cd6afb477206ffd6de0402d7f8ac2c67c51f90f6ae7b7966d670",
+      "runs": 120,
+      "tasks": 120,
+      "passed": 114,
+      "notEvaluable": 0,
+      "rawBytes": 60705202,
+      "size": 2804625,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-efforthigh-26-7b79beccee04.tar.zst"
+      ],
+      "sha256": "31b48859c9ded429ac8b856d151ae7a1afbc760940cac893859a46ef2901a919"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-efforthigh2-27-f79e6427e480",
+      "name": "framework130x2v47s65x2-gpt6luna-efforthigh2-27",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "a53bad5046efdd9c8992cdc6bcea9d851e1048a3",
+      "resultManifestSha256": "9f3394a059256cb8b55f80cca4153a0ba39d71286032517868ac518e165395e6",
+      "runs": 120,
+      "tasks": 120,
+      "passed": 115,
+      "notEvaluable": 0,
+      "rawBytes": 48323542,
+      "size": 2766154,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-efforthigh2-27-f79e6427e480.tar.zst"
+      ],
+      "sha256": "7fa6eff5a529924020dc21f4e766362f5eccb008e8fba5922487923f0eb082c8"
+    },
+    {
+      "experimentId": "framework130x2v47rest123-gpt6luna-basis-01-f9a4689b483b",
+      "name": "framework130x2v47rest123-gpt6luna-basis-01",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "553962adb026273c5f5017a2f2fd8c3290678428",
+      "resultManifestSha256": "5b06ec988b3593ebc9cfa14d0c7ab319b1ed6b21b0a3a16c3afb14e786374ec4",
+      "runs": 123,
+      "tasks": 123,
+      "passed": 77,
+      "notEvaluable": 0,
+      "rawBytes": 125862283,
+      "size": 3588859,
+      "parts": [
+        "ch7-prestudies/framework130x2v47rest123-gpt6luna-basis-01-f9a4689b483b.tar.zst"
+      ],
+      "sha256": "904fea77d4ccc7e1647a14046201301d800dded9447350bad274f230779cee6b"
+    },
+    {
+      "experimentId": "framework130x2v47rest123-gpt6luna-basis2-02-d58c5b9fde32",
+      "name": "framework130x2v47rest123-gpt6luna-basis2-02",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "553962adb026273c5f5017a2f2fd8c3290678428",
+      "resultManifestSha256": "57619ee6da45921ae4051bfd6d59351ee13c97d3fa1f93e9e9a7c86343656af7",
+      "runs": 123,
+      "tasks": 123,
+      "passed": 78,
+      "notEvaluable": 0,
+      "rawBytes": 97225149,
+      "size": 3496173,
+      "parts": [
+        "ch7-prestudies/framework130x2v47rest123-gpt6luna-basis2-02-d58c5b9fde32.tar.zst"
+      ],
+      "sha256": "b5495297cb26d96f84a732cf910ef1999713e2d0d381081cda50e1e7540ee02d"
+    },
+    {
+      "experimentId": "framework130x2v47rest123-gpt6luna-medium-03-f5ae15a71a35",
+      "name": "framework130x2v47rest123-gpt6luna-medium-03",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "553962adb026273c5f5017a2f2fd8c3290678428",
+      "resultManifestSha256": "24f31c79e6475cb8a662321f2c035e814be740d5c9b0f908b2661b964d4406ab",
+      "runs": 123,
+      "tasks": 123,
+      "passed": 107,
+      "notEvaluable": 0,
+      "rawBytes": 63177491,
+      "size": 3242907,
+      "parts": [
+        "ch7-prestudies/framework130x2v47rest123-gpt6luna-medium-03-f5ae15a71a35.tar.zst"
+      ],
+      "sha256": "ba19135c8f575d07e068e3e83e1a38c63a76c49fd13a86262453e7a6dbc91808"
+    },
+    {
+      "experimentId": "framework130x2v47rest123-gpt6luna-medium2-04-6ea43192bc14",
+      "name": "framework130x2v47rest123-gpt6luna-medium2-04",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "553962adb026273c5f5017a2f2fd8c3290678428",
+      "resultManifestSha256": "bf625c9dc8cc558089082e69b8b2019b68e75493e056c36442db72557dfcec20",
+      "runs": 123,
+      "tasks": 123,
+      "passed": 105,
+      "notEvaluable": 0,
+      "rawBytes": 71412466,
+      "size": 3239237,
+      "parts": [
+        "ch7-prestudies/framework130x2v47rest123-gpt6luna-medium2-04-6ea43192bc14.tar.zst"
+      ],
+      "sha256": "58e7f5f61f48cfdc65d98e56fe218ef321206a712793fbe1dd3812a340099255"
+    },
+    {
+      "experimentId": "frameworkschwer164v33-gpt6luna-low-02-476e925f13e0",
+      "name": "frameworkschwer164v33-gpt6luna-low-02",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.3",
+      "status": "success",
+      "harnessGitSha": "553962adb026273c5f5017a2f2fd8c3290678428",
+      "resultManifestSha256": "fabf1a7eb0873fb9d9aa5c006f899f086d3b8915961f7edf256164bc50e0e9b3",
+      "runs": 164,
+      "tasks": 164,
+      "passed": 100,
+      "notEvaluable": 2,
+      "rawBytes": 217039234,
+      "size": 7318523,
+      "parts": [
+        "ch7-prestudies/frameworkschwer164v33-gpt6luna-low-02-476e925f13e0.tar.zst"
+      ],
+      "sha256": "0da4e39f6d476676c811acfd68e3863e27fc8b458e27d105aef0a5b7d2f3b761"
+    },
+    {
+      "experimentId": "frameworkschwer164v33-gpt6luna-low2-03-64b7211356ca",
+      "name": "frameworkschwer164v33-gpt6luna-low2-03",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.3",
+      "status": "success",
+      "harnessGitSha": "553962adb026273c5f5017a2f2fd8c3290678428",
+      "resultManifestSha256": "51c1bba0fe229e55e64a326665f4bd0f92322760e52e87edf1c9c6360686d4dc",
+      "runs": 164,
+      "tasks": 164,
+      "passed": 96,
+      "notEvaluable": 0,
+      "rawBytes": 201243286,
+      "size": 7310997,
+      "parts": [
+        "ch7-prestudies/frameworkschwer164v33-gpt6luna-low2-03-64b7211356ca.tar.zst"
+      ],
+      "sha256": "f1709bf26738dee6e5adafe56916142742b46e14dc45cd3d49950ace90a1526e"
+    },
+    {
+      "experimentId": "frameworkschwer164v33-gpt6luna-medium-04-721dc1a46579",
+      "name": "frameworkschwer164v33-gpt6luna-medium-04",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies",
+        "ch8-hard-set"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.3",
+      "status": "success",
+      "harnessGitSha": "553962adb026273c5f5017a2f2fd8c3290678428",
+      "resultManifestSha256": "e876471dfb5681ae6f4c14a53d220fc99bb67bb247a8c9813719bb036e746a7c",
+      "runs": 164,
+      "tasks": 164,
+      "passed": 124,
+      "notEvaluable": 0,
+      "rawBytes": 270167720,
+      "size": 7076418,
+      "parts": [
+        "ch7-prestudies/frameworkschwer164v33-gpt6luna-medium-04-721dc1a46579.tar.zst"
+      ],
+      "sha256": "857d6f08e79d29282cb19992363129e0eafd86fde4425733cbc29f31f7dd7079"
+    },
+    {
+      "experimentId": "frameworkschwer164v33-gpt6luna-medium2-05-4dc1f6028b8d",
+      "name": "frameworkschwer164v33-gpt6luna-medium2-05",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies",
+        "ch8-hard-set"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.3",
+      "status": "success",
+      "harnessGitSha": "553962adb026273c5f5017a2f2fd8c3290678428",
+      "resultManifestSha256": "9d781535d6439217118407d4ceed186f0252249bbb663c07f402ff88cd130d8a",
+      "runs": 164,
+      "tasks": 164,
+      "passed": 124,
+      "notEvaluable": 0,
+      "rawBytes": 181615552,
+      "size": 7010883,
+      "parts": [
+        "ch7-prestudies/frameworkschwer164v33-gpt6luna-medium2-05-4dc1f6028b8d.tar.zst"
+      ],
+      "sha256": "aa1d6f1ce7dd78404158c789e9e592033eb33ad1cc4763a3f0d599c4fbe64b2d"
+    },
+    {
+      "experimentId": "frameworkschwer164v33-gpt6luna-high-06-0f6d004a1b88",
+      "name": "frameworkschwer164v33-gpt6luna-high-06",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.3",
+      "status": "success",
+      "harnessGitSha": "553962adb026273c5f5017a2f2fd8c3290678428",
+      "resultManifestSha256": "97d6bd07a9a5ff8cb4e6dc70dfe19236d6a5e2f568758d1d43578328acdc589f",
+      "runs": 164,
+      "tasks": 164,
+      "passed": 136,
+      "notEvaluable": 0,
+      "rawBytes": 182978859,
+      "size": 6986631,
+      "parts": [
+        "ch7-prestudies/frameworkschwer164v33-gpt6luna-high-06-0f6d004a1b88.tar.zst"
+      ],
+      "sha256": "d28ee9cdaa15b134e93d47db4e4a67ea6c1f0d31f91215b2620f2429aefabe3b"
+    },
+    {
+      "experimentId": "frameworkschwer164v33-gpt6luna-high2-07-bc3b7269cd0e",
+      "name": "frameworkschwer164v33-gpt6luna-high2-07",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.3",
+      "status": "success",
+      "harnessGitSha": "553962adb026273c5f5017a2f2fd8c3290678428",
+      "resultManifestSha256": "d543aa0dcfcec2a7e402421b62742bebaf4ed76761cec2fb6db618eb452cadc8",
+      "runs": 164,
+      "tasks": 164,
+      "passed": 132,
+      "notEvaluable": 0,
+      "rawBytes": 172868102,
+      "size": 7006300,
+      "parts": [
+        "ch7-prestudies/frameworkschwer164v33-gpt6luna-high2-07-bc3b7269cd0e.tar.zst"
+      ],
+      "sha256": "8b0829c91ba4973bd1c94d89209028a7d17c8436e5381b343422481fa6186b31"
+    },
+    {
+      "experimentId": "frameworkschwer164v34-gpt6luna-hinweise-15-18f41171305a",
+      "name": "frameworkschwer164v34-gpt6luna-hinweise-15",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.4",
+      "status": "success",
+      "harnessGitSha": "39e655b146ae7ee56585d9d536aaa9900090f5cd",
+      "resultManifestSha256": "4a30c1a01f23c9d56314abd501801f9cd8819b23e499457826c4f5b5a4f27967",
+      "runs": 164,
+      "tasks": 164,
+      "passed": 133,
+      "notEvaluable": 0,
+      "rawBytes": 185568891,
+      "size": 6911459,
+      "parts": [
+        "ch7-prestudies/frameworkschwer164v34-gpt6luna-hinweise-15-18f41171305a.tar.zst"
+      ],
+      "sha256": "7a378a0ba16f1324f5d6c1570c9cf8bc5fe27d9e31c1a27a8d977dd187c0f00d"
+    },
+    {
+      "experimentId": "frameworkschwer164v34-gpt6luna-hinweise2-16-b387ee56d569",
+      "name": "frameworkschwer164v34-gpt6luna-hinweise2-16",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.4",
+      "status": "success",
+      "harnessGitSha": "39e655b146ae7ee56585d9d536aaa9900090f5cd",
+      "resultManifestSha256": "6d5a719591d2b671e60cd4549c0aba87873a391e376caf0f151b24ab62eb6038",
+      "runs": 164,
+      "tasks": 164,
+      "passed": 133,
+      "notEvaluable": 0,
+      "rawBytes": 156573108,
+      "size": 6884651,
+      "parts": [
+        "ch7-prestudies/frameworkschwer164v34-gpt6luna-hinweise2-16-b387ee56d569.tar.zst"
+      ],
+      "sha256": "b17123e6cc86746eea625778e73c8d0062ade5ca3de99c05e13776d5b1373e42"
+    },
+    {
+      "experimentId": "frameworkschwer164v34-gpt6luna-stagedfix-34-bf85c640cf4c",
+      "name": "frameworkschwer164v34-gpt6luna-stagedfix-34",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.4",
+      "status": "success",
+      "harnessGitSha": "9153ccfa0855d3f82876fac321726854e0b198eb",
+      "resultManifestSha256": "794efb3289c978014261d206a5c3a7e0bd6898ba27d022ab7a59721721897e4b",
+      "runs": 164,
+      "tasks": 164,
+      "passed": 126,
+      "notEvaluable": 0,
+      "rawBytes": 241974816,
+      "size": 7414699,
+      "parts": [
+        "ch7-prestudies/frameworkschwer164v34-gpt6luna-stagedfix-34-bf85c640cf4c.tar.zst"
+      ],
+      "sha256": "03c922868d1c24a8511aa8c873ad07f2bd740ca499905877049626a3ffed9ff8"
+    },
+    {
+      "experimentId": "frameworkschwer164v34-gpt6luna-stagedfix2-35-948252afb90c",
+      "name": "frameworkschwer164v34-gpt6luna-stagedfix2-35",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.4",
+      "status": "success",
+      "harnessGitSha": "9153ccfa0855d3f82876fac321726854e0b198eb",
+      "resultManifestSha256": "7811b3c414614322d1e66f46a62a848c774ba5023712ed657b6a328760ff2a11",
+      "runs": 164,
+      "tasks": 164,
+      "passed": 125,
+      "notEvaluable": 0,
+      "rawBytes": 243902080,
+      "size": 7423681,
+      "parts": [
+        "ch7-prestudies/frameworkschwer164v34-gpt6luna-stagedfix2-35-948252afb90c.tar.zst"
+      ],
+      "sha256": "289b67b2fc18734bd23b98d1e5bed183292f41054e806e80d8643f0af5952b95"
+    },
+    {
+      "experimentId": "frameworkschwer164v34-gpt6luna-agent-30-e5cea4de6446",
+      "name": "frameworkschwer164v34-gpt6luna-agent-30",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.4",
+      "status": "success",
+      "harnessGitSha": "16d020b1ed90b7d07fdde3db4b4b1dce1d607915",
+      "resultManifestSha256": "d778aa808820ca9d2670c423b09a9dd0a85a941cb62bc7e10a581d5a3c17a11c",
+      "runs": 164,
+      "tasks": 164,
+      "passed": 130,
+      "notEvaluable": 0,
+      "rawBytes": 113640368,
+      "size": 7745497,
+      "parts": [
+        "ch7-prestudies/frameworkschwer164v34-gpt6luna-agent-30-e5cea4de6446.tar.zst"
+      ],
+      "sha256": "a6fbda84ef91000145d7a3228e90457639e28abbed70494b736cbfea6fef25e3"
+    },
+    {
+      "experimentId": "frameworkschwer164v34-gpt6luna-agent2-31-62cb0de0de12",
+      "name": "frameworkschwer164v34-gpt6luna-agent2-31",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.4",
+      "status": "success",
+      "harnessGitSha": "16d020b1ed90b7d07fdde3db4b4b1dce1d607915",
+      "resultManifestSha256": "479a24bb1e6ed939722ef4f1c7e4047e0ec8469ad90ce86c5d378650e8a68ce7",
+      "runs": 164,
+      "tasks": 164,
+      "passed": 128,
+      "notEvaluable": 2,
+      "rawBytes": 109973965,
+      "size": 7732094,
+      "parts": [
+        "ch7-prestudies/frameworkschwer164v34-gpt6luna-agent2-31-62cb0de0de12.tar.zst"
+      ],
+      "sha256": "89fcb0f266032e2ad273ef3326e8149461d3a0d7a66f15cad6f1ca23b3c9f962"
+    },
+    {
+      "experimentId": "frameworkschwer164v34-gpt6luna-staged-25-d3664526121f",
+      "name": "frameworkschwer164v34-gpt6luna-staged-25",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.4",
+      "status": "success",
+      "harnessGitSha": "11ee62f3ba9b0fcd90754849b0587f169cd6e682",
+      "resultManifestSha256": "b76339f55cf3b339aec065126eaf4eff8d7314b7d9fbc140e377b7c1e8ee486a",
+      "runs": 164,
+      "tasks": 164,
+      "passed": 122,
+      "notEvaluable": 0,
+      "rawBytes": 233705442,
+      "size": 7372282,
+      "parts": [
+        "ch7-prestudies/frameworkschwer164v34-gpt6luna-staged-25-d3664526121f.tar.zst"
+      ],
+      "sha256": "e80cd8b469a2a599af4437cdc7691814bf959cc86c73e58e2f8a9a68165da258"
+    },
+    {
+      "experimentId": "frameworkschwer164v34-gpt6luna-staged2-26-f59c019bc0f5",
+      "name": "frameworkschwer164v34-gpt6luna-staged2-26",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.4",
+      "status": "success",
+      "harnessGitSha": "90362b3e9ef1edefb636b568f3ec13178e8231dd",
+      "resultManifestSha256": "68544b05dcf29b8d41acae551366d82f518f014edfa4425819b32fcdfb5d2776",
+      "runs": 164,
+      "tasks": 164,
+      "passed": 121,
+      "notEvaluable": 0,
+      "rawBytes": 239655767,
+      "size": 7418474,
+      "parts": [
+        "ch7-prestudies/frameworkschwer164v34-gpt6luna-staged2-26-f59c019bc0f5.tar.zst"
+      ],
+      "sha256": "b0a44aa22cef5dddc1131bb648071c53b0b4875ce1aa2c44d8f224c6179c54f0"
+    },
+    {
+      "experimentId": "frameworkschwer164v34-gpt6luna-advluna-38-61fffb18e1bc",
+      "name": "frameworkschwer164v34-gpt6luna-advluna-38",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.4",
+      "status": "success",
+      "harnessGitSha": "2a7c70dff79826627921f39d6ed49e20e1ec7fcf",
+      "resultManifestSha256": "dc2b85e9edfbb3b67e6eea1097e2013e767632b60ec45fe1e4f1187741794d8d",
+      "runs": 164,
+      "tasks": 164,
+      "passed": 126,
+      "notEvaluable": 0,
+      "rawBytes": 189090129,
+      "size": 6987803,
+      "parts": [
+        "ch7-prestudies/frameworkschwer164v34-gpt6luna-advluna-38-61fffb18e1bc.tar.zst"
+      ],
+      "sha256": "75aa8f6dc1fd8bd88b29fc6e17de5ce8baa228e015945986c589ee6fd129c787"
+    },
+    {
+      "experimentId": "frameworkschwer164v34-gpt6luna-advsol-40-f241e97d80b6",
+      "name": "frameworkschwer164v34-gpt6luna-advsol-40",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.4",
+      "status": "success",
+      "harnessGitSha": "2a7c70dff79826627921f39d6ed49e20e1ec7fcf",
+      "resultManifestSha256": "db75a64bfe360b734591221451810e13ee2c755c94aa35230a7df5cadd8ed2ed",
+      "runs": 164,
+      "tasks": 164,
+      "passed": 136,
+      "notEvaluable": 0,
+      "rawBytes": 185964861,
+      "size": 6973232,
+      "parts": [
+        "ch7-prestudies/frameworkschwer164v34-gpt6luna-advsol-40-f241e97d80b6.tar.zst"
+      ],
+      "sha256": "666f39f1d3703a5c4e99cbf4dccdd7dd6205cac522a77454a6fc067b6c6754f9"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt6luna-hinweise-01-023b5ed693d2",
+      "name": "framework130x2v47s243-gpt6luna-hinweise-01",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "8ba91ef4631672c5bd2ed063cdafc11ccf365e6b",
+      "resultManifestSha256": "47173fa7025d51637cc67ff7ebe0732e5675185725fa1b8287b4f0026cc5a8da",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 210,
+      "notEvaluable": 1,
+      "rawBytes": 132671837,
+      "size": 5865928,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s243-gpt6luna-hinweise-01-023b5ed693d2.tar.zst"
+      ],
+      "sha256": "c28926971b3f23267773ecf9422dfc330397a85d9ba22df72e48e98743963759"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt6luna-hinweise2-02-7ff3ac8abc96",
+      "name": "framework130x2v47s243-gpt6luna-hinweise2-02",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "8ba91ef4631672c5bd2ed063cdafc11ccf365e6b",
+      "resultManifestSha256": "9c1a0c84a7039ed36789ccdbb08181e97d0f4efccc5bc14b2e7a20109f5da220",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 215,
+      "notEvaluable": 0,
+      "rawBytes": 117348051,
+      "size": 5772813,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s243-gpt6luna-hinweise2-02-7ff3ac8abc96.tar.zst"
+      ],
+      "sha256": "78df60a0d114bdfe803410f66fd1054c2db7e0760aefd99d60c7f90b74203b51"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt6luna-stagedctx-11-9846d821f713",
+      "name": "framework130x2v47s243-gpt6luna-stagedctx-11",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "b97710697a1e5cdb8b108450875902e14cfa7ce1",
+      "resultManifestSha256": "6ba55920d039c94bf1bf7910d760590b826eda147b9848da2e16967e41ee8c9a",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 213,
+      "notEvaluable": 0,
+      "rawBytes": 169462983,
+      "size": 6125604,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s243-gpt6luna-stagedctx-11-9846d821f713.tar.zst"
+      ],
+      "sha256": "75a3bd253bb8e04ab3eb561c3b8777b1d693f31842a6bc53dc0d323775960864"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt6luna-stagedctx2-12-e84c183cc0e0",
+      "name": "framework130x2v47s243-gpt6luna-stagedctx2-12",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "b97710697a1e5cdb8b108450875902e14cfa7ce1",
+      "resultManifestSha256": "2eb9b6e66e1b7acda88fb38fa4eb180c3803c382dc45a1457e8a32460093e91a",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 212,
+      "notEvaluable": 0,
+      "rawBytes": 176898494,
+      "size": 6165376,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s243-gpt6luna-stagedctx2-12-e84c183cc0e0.tar.zst"
+      ],
+      "sha256": "e2053c50c8818c60eb96b9c14fbb513bc991a8f5517b5d3ad349edb10739cd8d"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt6luna-agentfix-13-88984e91df5b",
+      "name": "framework130x2v47s243-gpt6luna-agentfix-13",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "b97710697a1e5cdb8b108450875902e14cfa7ce1",
+      "resultManifestSha256": "aea18c156c3a3ff01a9e35f8bee9483edc1f223ed4f203b845d2a83c1d216034",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 213,
+      "notEvaluable": 2,
+      "rawBytes": 86455762,
+      "size": 6547054,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s243-gpt6luna-agentfix-13-88984e91df5b.tar.zst"
+      ],
+      "sha256": "d40f09b27a19ca4a4c419ff887dbbb294a9b21201f4c0760b683162532c6a53e"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt6luna-agentfix2-14-41381f0dbea4",
+      "name": "framework130x2v47s243-gpt6luna-agentfix2-14",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "b97710697a1e5cdb8b108450875902e14cfa7ce1",
+      "resultManifestSha256": "d097d11998d68da19f1c04b9aaee167f2879632104c7d96b96926cc906c4f38f",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 215,
+      "notEvaluable": 0,
+      "rawBytes": 89688108,
+      "size": 6590743,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s243-gpt6luna-agentfix2-14-41381f0dbea4.tar.zst"
+      ],
+      "sha256": "beeeea81c2233ba30ab6947e704c9c5702aad8a88cbb14f79853ffc8060dc5b6"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt6luna-staged-03-03f6579fd8ae",
+      "name": "framework130x2v47s243-gpt6luna-staged-03",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "90362b3e9ef1edefb636b568f3ec13178e8231dd",
+      "resultManifestSha256": "c10e90923882228b0d5ebf4dd8ea2e2cdc0fbce70704666a118003040c2a6bf3",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 204,
+      "notEvaluable": 0,
+      "rawBytes": 183812367,
+      "size": 6097236,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s243-gpt6luna-staged-03-03f6579fd8ae.tar.zst"
+      ],
+      "sha256": "6c2608464f6ed700b22d023e148f43d8be591c4e762ac1d8614207f2453a93a1"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt6luna-staged2-04-bdedc2d5ac82",
+      "name": "framework130x2v47s243-gpt6luna-staged2-04",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "16d020b1ed90b7d07fdde3db4b4b1dce1d607915",
+      "resultManifestSha256": "48a4f0f39e692078a5680c320e5b761feab55cb65cc444426f7b2b94eadb2819",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 209,
+      "notEvaluable": 0,
+      "rawBytes": 150337329,
+      "size": 6074292,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s243-gpt6luna-staged2-04-bdedc2d5ac82.tar.zst"
+      ],
+      "sha256": "cf0f947b8d0ab20b5da8be4278741f0d94fb1801391b6425e1dea3542cf3cac5"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt6luna-stagedfix-07-587f1c387c83",
+      "name": "framework130x2v47s243-gpt6luna-stagedfix-07",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "9153ccfa0855d3f82876fac321726854e0b198eb",
+      "resultManifestSha256": "c085d1bc1c56af73f29f7a3f6bda34f774965ee31412db010a94d400a935cb8b",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 208,
+      "notEvaluable": 0,
+      "rawBytes": 158850714,
+      "size": 6107355,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s243-gpt6luna-stagedfix-07-587f1c387c83.tar.zst"
+      ],
+      "sha256": "73403ca45e08bb15b51aee9fedf660fdc8da1449da28156f93ff6a7fb0d5be5b"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt6luna-stagedfix2-08-95ebe45cada0",
+      "name": "framework130x2v47s243-gpt6luna-stagedfix2-08",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "6cecb400ea9af4a25c85a1eab78eb35b2c92aaf5",
+      "resultManifestSha256": "66d852978539951fff86e0aa9cac19ce329876b23dfd00d603eba49684de0cac",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 214,
+      "notEvaluable": 0,
+      "rawBytes": 204698024,
+      "size": 6119229,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s243-gpt6luna-stagedfix2-08-95ebe45cada0.tar.zst"
+      ],
+      "sha256": "1d5f54b21f399763d98d599ac1f0f3e7815c3f8eae13b53bea087369857fa3e4"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt6luna-agent-05-5e2b5c38c76b",
+      "name": "framework130x2v47s243-gpt6luna-agent-05",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "16d020b1ed90b7d07fdde3db4b4b1dce1d607915",
+      "resultManifestSha256": "2099ad20c4ec71a41041747c3f165666447257e7fb61ed3d315e6d0a8796cad9",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 210,
+      "notEvaluable": 0,
+      "rawBytes": 82784389,
+      "size": 6467562,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s243-gpt6luna-agent-05-5e2b5c38c76b.tar.zst"
+      ],
+      "sha256": "7129cd82f0a504a758e3457829b0ac14dc66d7559e58dd842dda38b881557d82"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt6luna-agent2-06-4abe20f94bcb",
+      "name": "framework130x2v47s243-gpt6luna-agent2-06",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "036239511c3d92ef164fa473f27112832671f20f",
+      "resultManifestSha256": "9121d1485d79ca4a82f905bfa53c5408141366cfa6b96fde7745b0cdeea1ea11",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 214,
+      "notEvaluable": 0,
+      "rawBytes": 85402245,
+      "size": 6437978,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s243-gpt6luna-agent2-06-4abe20f94bcb.tar.zst"
+      ],
+      "sha256": "3cefa1c59bef36b2e4694c7ab7babaed8a519b3a9a22f3f45012bb8a62ef7c26"
+    },
+    {
+      "experimentId": "versionen187v7v2-gpt6luna-budget30-07-32ef75ca5a5b",
+      "name": "versionen187v7v2-gpt6luna-budget30-07",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "versionen-v7-hauptmenge-20261015-v2",
+      "status": "success",
+      "harnessGitSha": "ce6be2589ad0e475deed600e6f12099c0dc52476",
+      "resultManifestSha256": "9778a12c2ae7db3b55239aec2e517e8b56bfc87fdcae6f990e10af730aa8c429",
+      "runs": 187,
+      "tasks": 187,
+      "passed": 151,
+      "notEvaluable": 0,
+      "rawBytes": 185336923,
+      "size": 5132454,
+      "parts": [
+        "ch7-prestudies/versionen187v7v2-gpt6luna-budget30-07-32ef75ca5a5b.tar.zst"
+      ],
+      "sha256": "86d196d27a1992b4b7d18e2e2b688c5358a397ed247529669016d7d64c157e09"
+    },
+    {
+      "experimentId": "versionen187v7v2-gpt6luna-budg302-21-5191ecb8f16d",
+      "name": "versionen187v7v2-gpt6luna-budg302-21",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "versionen-v7-hauptmenge-20261015-v2",
+      "status": "success",
+      "harnessGitSha": "ce6be2589ad0e475deed600e6f12099c0dc52476",
+      "resultManifestSha256": "d60ca8bafcff2f193bea4af6e03bc9ac01701d07bea1dd8010922b1899412aef",
+      "runs": 187,
+      "tasks": 187,
+      "passed": 143,
+      "notEvaluable": 9,
+      "rawBytes": 175804368,
+      "size": 5006612,
+      "parts": [
+        "ch7-prestudies/versionen187v7v2-gpt6luna-budg302-21-5191ecb8f16d.tar.zst"
+      ],
+      "sha256": "5f0f1973ce19eea12b0a906a16bf191ac0b583b1cbe6e5703820bb4d81fbfde2"
+    },
+    {
+      "experimentId": "versionen187v7v2-gpt6luna-basis-03-3f9c17303825",
+      "name": "versionen187v7v2-gpt6luna-basis-03",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "versionen-v7-hauptmenge-20261015-v2",
+      "status": "success",
+      "harnessGitSha": "ce6be2589ad0e475deed600e6f12099c0dc52476",
+      "resultManifestSha256": "d0cece24f2ba09086e740766312815a6c0d1b7937407a333f3e1ad6694a7aecd",
+      "runs": 187,
+      "tasks": 187,
+      "passed": 146,
+      "notEvaluable": 0,
+      "rawBytes": 138208268,
+      "size": 4870796,
+      "parts": [
+        "ch7-prestudies/versionen187v7v2-gpt6luna-basis-03-3f9c17303825.tar.zst"
+      ],
+      "sha256": "92405710e69c801bf6fb06f6983e72fafff6ecfb0229090c51d7b24081df7c98"
+    },
+    {
+      "experimentId": "versionen187v7v2-gpt6luna-basis2-17-164bb2c6fcbc",
+      "name": "versionen187v7v2-gpt6luna-basis2-17",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "versionen-v7-hauptmenge-20261015-v2",
+      "status": "success",
+      "harnessGitSha": "ce6be2589ad0e475deed600e6f12099c0dc52476",
+      "resultManifestSha256": "2c1977bb6bb6d596b2669979701ade04170627103a0897613a35f9c92b8c2d8c",
+      "runs": 187,
+      "tasks": 187,
+      "passed": 149,
+      "notEvaluable": 2,
+      "rawBytes": 122547834,
+      "size": 4779725,
+      "parts": [
+        "ch7-prestudies/versionen187v7v2-gpt6luna-basis2-17-164bb2c6fcbc.tar.zst"
+      ],
+      "sha256": "c7e296b9e48f8ab3dfbfa6a168b75879f3b2e1c66780299328306f9cd9c54fd4"
+    },
+    {
+      "experimentId": "versionen187v7v2-gpt6luna-onfail-04-bb6b09739596",
+      "name": "versionen187v7v2-gpt6luna-onfail-04",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "versionen-v7-hauptmenge-20261015-v2",
+      "status": "success",
+      "harnessGitSha": "ce6be2589ad0e475deed600e6f12099c0dc52476",
+      "resultManifestSha256": "cba0efc4c25e96cd7cec9f21767527bae254d170e7b66cc0ab1ed62e59b6462c",
+      "runs": 187,
+      "tasks": 187,
+      "passed": 166,
+      "notEvaluable": 0,
+      "rawBytes": 123525059,
+      "size": 4726399,
+      "parts": [
+        "ch7-prestudies/versionen187v7v2-gpt6luna-onfail-04-bb6b09739596.tar.zst"
+      ],
+      "sha256": "ac1d7a28377449f6d9afac6a21df9f9faf231cf46c147018c48cac88f51f44b5"
+    },
+    {
+      "experimentId": "versionen187v7v2-gpt6luna-onfail2-18-9d1e7aaf978a",
+      "name": "versionen187v7v2-gpt6luna-onfail2-18",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "versionen-v7-hauptmenge-20261015-v2",
+      "status": "success",
+      "harnessGitSha": "ce6be2589ad0e475deed600e6f12099c0dc52476",
+      "resultManifestSha256": "2323df14974669694b24ca286a90b068f6dff9ebed100caf89ee210f269f9ca4",
+      "runs": 187,
+      "tasks": 187,
+      "passed": 158,
+      "notEvaluable": 6,
+      "rawBytes": 125747355,
+      "size": 4730941,
+      "parts": [
+        "ch7-prestudies/versionen187v7v2-gpt6luna-onfail2-18-9d1e7aaf978a.tar.zst"
+      ],
+      "sha256": "3d27aa064f12adf588daff01260ede5ff59ddef611b001668655bcd416378845"
+    },
+    {
+      "experimentId": "versionen187v7v2-gpt6luna-always-05-189a226d8f0a",
+      "name": "versionen187v7v2-gpt6luna-always-05",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "versionen-v7-hauptmenge-20261015-v2",
+      "status": "success",
+      "harnessGitSha": "ce6be2589ad0e475deed600e6f12099c0dc52476",
+      "resultManifestSha256": "a5fca220e6bd994980fc8fe3a059e23f90a9b4206fc8acdaf15bcd208d990603",
+      "runs": 187,
+      "tasks": 187,
+      "passed": 166,
+      "notEvaluable": 0,
+      "rawBytes": 122238588,
+      "size": 4769853,
+      "parts": [
+        "ch7-prestudies/versionen187v7v2-gpt6luna-always-05-189a226d8f0a.tar.zst"
+      ],
+      "sha256": "b087c6c307f5ca5f2966385cebc4c2465ca42fa607195c558a3a940ae6d41fab"
+    },
+    {
+      "experimentId": "versionen187v7v2-gpt6luna-always2-19-6e6dff4b1c1a",
+      "name": "versionen187v7v2-gpt6luna-always2-19",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "versionen-v7-hauptmenge-20261015-v2",
+      "status": "success",
+      "harnessGitSha": "ce6be2589ad0e475deed600e6f12099c0dc52476",
+      "resultManifestSha256": "c67d9d8e89312d74cc13e16d648526ed8152da2a8ffd07b34af569db49affa1c",
+      "runs": 187,
+      "tasks": 187,
+      "passed": 162,
+      "notEvaluable": 5,
+      "rawBytes": 129570196,
+      "size": 4718987,
+      "parts": [
+        "ch7-prestudies/versionen187v7v2-gpt6luna-always2-19-6e6dff4b1c1a.tar.zst"
+      ],
+      "sha256": "1aa1990abd22dc1bfa798b0444e5d6f6893da3a9e9399364934c5d82fc57d027"
+    },
+    {
+      "experimentId": "versionen187v7v2-gpt6luna-nurtests-06-18090e7ec427",
+      "name": "versionen187v7v2-gpt6luna-nurtests-06",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "versionen-v7-hauptmenge-20261015-v2",
+      "status": "success",
+      "harnessGitSha": "ce6be2589ad0e475deed600e6f12099c0dc52476",
+      "resultManifestSha256": "d3040fa40d41deb573c7578daa63c4d3888e2489154a5088c8e59e003cbc24e6",
+      "runs": 187,
+      "tasks": 187,
+      "passed": 135,
+      "notEvaluable": 2,
+      "rawBytes": 204012708,
+      "size": 5031576,
+      "parts": [
+        "ch7-prestudies/versionen187v7v2-gpt6luna-nurtests-06-18090e7ec427.tar.zst"
+      ],
+      "sha256": "77b0a5468676a876395d90e62b7e21af5a1ecf0a897149d7479b7a682691b4d7"
+    },
+    {
+      "experimentId": "versionen187v7v2-gpt6luna-nurtest2-20-1e579dfac30b",
+      "name": "versionen187v7v2-gpt6luna-nurtest2-20",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "versionen-v7-hauptmenge-20261015-v2",
+      "status": "success",
+      "harnessGitSha": "ce6be2589ad0e475deed600e6f12099c0dc52476",
+      "resultManifestSha256": "e2e8bb16b3dc5bb4ed05a83c06b928b45460484cba2d54525813647bcb4a98f5",
+      "runs": 187,
+      "tasks": 187,
+      "passed": 126,
+      "notEvaluable": 9,
+      "rawBytes": 160026331,
+      "size": 5009980,
+      "parts": [
+        "ch7-prestudies/versionen187v7v2-gpt6luna-nurtest2-20-1e579dfac30b.tar.zst"
+      ],
+      "sha256": "a0729d8cb17044df173e028e86ac87acf30c276149fafd91c4c6db1f90ee43c5"
+    },
+    {
+      "experimentId": "versionen187v7v2-gpt6luna-efforthigh-10-da3a0adffae1",
+      "name": "versionen187v7v2-gpt6luna-efforthigh-10",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "versionen-v7-hauptmenge-20261015-v2",
+      "status": "success",
+      "harnessGitSha": "ce6be2589ad0e475deed600e6f12099c0dc52476",
+      "resultManifestSha256": "2f8a694fa089019a658b699d14b89c9f36aa726e0333ea1949885e530ce32f00",
+      "runs": 187,
+      "tasks": 187,
+      "passed": 180,
+      "notEvaluable": 0,
+      "rawBytes": 94356887,
+      "size": 4534157,
+      "parts": [
+        "ch7-prestudies/versionen187v7v2-gpt6luna-efforthigh-10-da3a0adffae1.tar.zst"
+      ],
+      "sha256": "2ab85aef5fbc084a83dbe3b3fff355dc51608e07a1718dd08e2083e13f8d81e1"
+    },
+    {
+      "experimentId": "versionen187v7v2-gpt6luna-effhigh2-23-f578f7f375aa",
+      "name": "versionen187v7v2-gpt6luna-effhigh2-23",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "versionen-v7-hauptmenge-20261015-v2",
+      "status": "success",
+      "harnessGitSha": "ce6be2589ad0e475deed600e6f12099c0dc52476",
+      "resultManifestSha256": "10dc7d31627491dcc89aed29568bba190514e588f6f9973ba7833b623904114a",
+      "runs": 187,
+      "tasks": 187,
+      "passed": 180,
+      "notEvaluable": 0,
+      "rawBytes": 89280035,
+      "size": 4479033,
+      "parts": [
+        "ch7-prestudies/versionen187v7v2-gpt6luna-effhigh2-23-f578f7f375aa.tar.zst"
+      ],
+      "sha256": "8d97dcc73c6a0b77420cc90bee700624b204c74f39b3454ab0dd1135674b7332"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-gpt6luna-stratref-87-0a3bdc476984",
+      "name": "frameworkschwer164v35s153-gpt6luna-stratref-87",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "2caaddb01ef7cc0d6fab2dcf587ce88e6a3ad306",
+      "resultManifestSha256": "0ef9c45376603864d5ef4b0701a30028d2ee13ab43ffe06b6c445f7ee16cf0ca",
+      "runs": 153,
+      "tasks": 153,
+      "passed": 129,
+      "notEvaluable": 2,
+      "rawBytes": 131221320,
+      "size": 6226305,
+      "parts": [
+        "ch7-prestudies/frameworkschwer164v35s153-gpt6luna-stratref-87-0a3bdc476984.tar.zst"
+      ],
+      "sha256": "8749e14ba92f715fa0b77c81af86ffbd755859c695ce45104a719fab817b8526"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-gpt6luna-stratref2-88-1b7cdd055d19",
+      "name": "frameworkschwer164v35s153-gpt6luna-stratref2-88",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "9ce932266ffe4ed2f43da7692968d9a27f79eb93",
+      "resultManifestSha256": "ac60abf72a98efa718c491531ab04ad4afaf72dff7ce1634850a206b6689299a",
+      "runs": 153,
+      "tasks": 153,
+      "passed": 128,
+      "notEvaluable": 2,
+      "rawBytes": 157418271,
+      "size": 6340985,
+      "parts": [
+        "ch7-prestudies/frameworkschwer164v35s153-gpt6luna-stratref2-88-1b7cdd055d19.tar.zst"
+      ],
+      "sha256": "4ff5b943724431760321c4594eff14018afd8290893bdeee7a462c4037ca49fc"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-gpt6luna-stagedctx-89-e726b8df9508",
+      "name": "frameworkschwer164v35s153-gpt6luna-stagedctx-89",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "2caaddb01ef7cc0d6fab2dcf587ce88e6a3ad306",
+      "resultManifestSha256": "f9f9534df52a42acf4628a388454863f8e5389b1a0c3a29fd6a249ae85444c13",
+      "runs": 153,
+      "tasks": 153,
+      "passed": 123,
+      "notEvaluable": 0,
+      "rawBytes": 225709607,
+      "size": 6866016,
+      "parts": [
+        "ch7-prestudies/frameworkschwer164v35s153-gpt6luna-stagedctx-89-e726b8df9508.tar.zst"
+      ],
+      "sha256": "be98eebc3d85588e4ddcabfbd46d4fa7a8ccb668599ff2cd4218968949925bac"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-gpt6luna-stagedctx2-90-8ffd3a4aa913",
+      "name": "frameworkschwer164v35s153-gpt6luna-stagedctx2-90",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "16088d2b2864427eb493db3274e32f39850d3050",
+      "resultManifestSha256": "c7b3b2e26c9c6f7350620f0ad361e19c31106e9fc6078fcfdfa1d8bf2b98296b",
+      "runs": 153,
+      "tasks": 153,
+      "passed": 126,
+      "notEvaluable": 0,
+      "rawBytes": 228555890,
+      "size": 6821043,
+      "parts": [
+        "ch7-prestudies/frameworkschwer164v35s153-gpt6luna-stagedctx2-90-8ffd3a4aa913.tar.zst"
+      ],
+      "sha256": "0c2948a3edbc111caf8b2b027b44d8d7cf0335d33859e33e61cb9ae3f6b04a60"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-gpt6luna-agentfix-91-75bc0c975018",
+      "name": "frameworkschwer164v35s153-gpt6luna-agentfix-91",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "2caaddb01ef7cc0d6fab2dcf587ce88e6a3ad306",
+      "resultManifestSha256": "f0280df3efb4823dbeb2f8116410ccd3eb77e8ac7da67f473e5aa64b601208e0",
+      "runs": 153,
+      "tasks": 153,
+      "passed": 122,
+      "notEvaluable": 6,
+      "rawBytes": 96193463,
+      "size": 7000437,
+      "parts": [
+        "ch7-prestudies/frameworkschwer164v35s153-gpt6luna-agentfix-91-75bc0c975018.tar.zst"
+      ],
+      "sha256": "84a385a0ec722ac50b6cdf85c0eacebc210037a296c2e6578e6a393e1940ff71"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-gpt6luna-agentfix2-92-cdaba8ed6ff9",
+      "name": "frameworkschwer164v35s153-gpt6luna-agentfix2-92",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "16088d2b2864427eb493db3274e32f39850d3050",
+      "resultManifestSha256": "4cf97c48ee8b67be76907af367fa768f5869f01640ecbe48be1a1c43e890aaf6",
+      "runs": 153,
+      "tasks": 153,
+      "passed": 117,
+      "notEvaluable": 4,
+      "rawBytes": 98475085,
+      "size": 7096651,
+      "parts": [
+        "ch7-prestudies/frameworkschwer164v35s153-gpt6luna-agentfix2-92-cdaba8ed6ff9.tar.zst"
+      ],
+      "sha256": "03dbe5748c88c3f8f79032c96a202fb11c3bf02580dd92c922e439a05f4c9e36"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-glm53flash-basis-01-b6981d3e89c6",
+      "name": "framework130x2v47s65x2-glm53flash-basis-01",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "fc0b77467704dfa5feec3a18813e33bd9991bb10",
+      "resultManifestSha256": "8d1cf2ad25a5a204494b9e71e5463db44ff6091f7d4539e6249325d18e20a40f",
+      "runs": 120,
+      "tasks": 120,
+      "passed": 104,
+      "notEvaluable": 1,
+      "rawBytes": 98316624,
+      "size": 6128637,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-glm53flash-basis-01-b6981d3e89c6.tar.zst"
+      ],
+      "sha256": "319635c3eeb9d8c50d3f19d2a91a1988e630f9769f3c913eb52ec4916763290d"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-glm53flash-onfail-03-10017d944766",
+      "name": "framework130x2v47s65x2-glm53flash-onfail-03",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "fc0b77467704dfa5feec3a18813e33bd9991bb10",
+      "resultManifestSha256": "29a9ced3656154668f72bee73c91c504c4ff26d3e9d82470d16180ef04deb443",
+      "runs": 120,
+      "tasks": 120,
+      "passed": 117,
+      "notEvaluable": 0,
+      "rawBytes": 70569669,
+      "size": 4180543,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-glm53flash-onfail-03-10017d944766.tar.zst"
+      ],
+      "sha256": "afa904588407066b4e5d9ed3233f9218a62d4a9a87323f49e04bfe9ee33e836a"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-glm53flash-always-02-c54ccc3f8416",
+      "name": "framework130x2v47s65x2-glm53flash-always-02",
+      "kind": "selected",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "fc0b77467704dfa5feec3a18813e33bd9991bb10",
+      "resultManifestSha256": "46cdf82b1b09c004e7f9e0161dce472231a63be83eed33f502f9c53f312b6349",
+      "runs": 120,
+      "tasks": 120,
+      "passed": 115,
+      "notEvaluable": 0,
+      "rawBytes": 65131371,
+      "size": 4559224,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-glm53flash-always-02-c54ccc3f8416.tar.zst"
+      ],
+      "sha256": "4d00a5e78475f74ae69b62a802afa4e0a52243a419d3e07a1f3bac88560cbcc3"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt6luna-hinweise-nachlauf-57-013a1a5845d8",
+      "name": "framework130x2v47s243-gpt6luna-hinweise-nachlauf-57",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "c9854e3e57ef3f7511a9c1966b14164047871430",
+      "resultManifestSha256": "f813f1566a611c1a78e186d34e1461b83b005f8c0ef32a28e095f6628c948a81",
+      "runs": 1,
+      "tasks": 1,
+      "passed": 1,
+      "notEvaluable": 0,
+      "rawBytes": 939636,
+      "size": 64668,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s243-gpt6luna-hinweise-nachlauf-57-013a1a5845d8.tar.zst"
+      ],
+      "sha256": "3653b70049ccbfe8b9837c71546cf76abb45d198379a1b148321aa8803d49123"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-glm53flash-always-nachlauf-08-bb1a1ed3b948",
+      "name": "framework130x2v47s65x2-glm53flash-always-nachlauf-08",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "dc6f33d6978f3ed3fb353f15a9f051ba663275d8",
+      "resultManifestSha256": "0b3292576b99d0118c2c81af236b06a1e2549be2821d0e77096c3bbd6966adf7",
+      "runs": 21,
+      "tasks": 21,
+      "passed": 20,
+      "notEvaluable": 0,
+      "rawBytes": 17192203,
+      "size": 1028285,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-glm53flash-always-nachlauf-08-bb1a1ed3b948.tar.zst"
+      ],
+      "sha256": "beead179e5f4772a2a0dfd1aff5ca265f7b80c2a41188be91c9508ed8a504c1d"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-glm53flash-basis-nachlauf-09-6e6d7a430ce4",
+      "name": "framework130x2v47s65x2-glm53flash-basis-nachlauf-09",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "dc6f33d6978f3ed3fb353f15a9f051ba663275d8",
+      "resultManifestSha256": "8287b02777d61570d509d1604024ba3403340dad8dae79d5c42b4feb33dcfc8d",
+      "runs": 23,
+      "tasks": 23,
+      "passed": 16,
+      "notEvaluable": 0,
+      "rawBytes": 30517923,
+      "size": 2132341,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-glm53flash-basis-nachlauf-09-6e6d7a430ce4.tar.zst"
+      ],
+      "sha256": "4369712d7615a16b7086ac4f3fc32763f7c9f04662b7bb7e9a726e7988aa9b46"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-glm53flash-onfail-nachlauf-07-4f2738d3cea4",
+      "name": "framework130x2v47s65x2-glm53flash-onfail-nachlauf-07",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "dc6f33d6978f3ed3fb353f15a9f051ba663275d8",
+      "resultManifestSha256": "d9d16b112593f5a5e9da8556dcecce511a9b283bfc820985ab6b5cd354b6b9d7",
+      "runs": 21,
+      "tasks": 21,
+      "passed": 21,
+      "notEvaluable": 0,
+      "rawBytes": 18079173,
+      "size": 1008090,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-glm53flash-onfail-nachlauf-07-4f2738d3cea4.tar.zst"
+      ],
+      "sha256": "a4f667f6ce044b8efd00bdc3337e6086ff82ce19a6ed7019bc92e6647b0224ae"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-always-nachlauf-08-1830d51ef025",
+      "name": "framework130x2v47s65x2-gpt6luna-always-nachlauf-08",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "220c779bed0e22bfe8ee23e17ce70dc015529e26",
+      "resultManifestSha256": "738bce5e4695adca6fd47c7844fdcbefd9fdf70bcf2dc7e97f578e0eade9d4a8",
+      "runs": 1,
+      "tasks": 1,
+      "passed": 0,
+      "notEvaluable": 0,
+      "rawBytes": 3623303,
+      "size": 44808,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-always-nachlauf-08-1830d51ef025.tar.zst"
+      ],
+      "sha256": "3bc0c75a3f4bd91fd1aadd5033751dcda1862af62ffca7ef61c98b1c0272a319"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-always-nachlauf-31-d46c513ac2c3",
+      "name": "framework130x2v47s65x2-gpt6luna-always-nachlauf-31",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "dc6f33d6978f3ed3fb353f15a9f051ba663275d8",
+      "resultManifestSha256": "d73f83d1b92f0f7060c11298db3272accec9cd48c42db2b9e42a946aa4e6c6da",
+      "runs": 22,
+      "tasks": 22,
+      "passed": 15,
+      "notEvaluable": 0,
+      "rawBytes": 17583255,
+      "size": 769402,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-always-nachlauf-31-d46c513ac2c3.tar.zst"
+      ],
+      "sha256": "f34a3013372b7ac649c32512b38d52ca80674102f72038ca069c1f7d8fea92b0"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-always2-nachlauf-32-a3a3762d7880",
+      "name": "framework130x2v47s65x2-gpt6luna-always2-nachlauf-32",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "dc6f33d6978f3ed3fb353f15a9f051ba663275d8",
+      "resultManifestSha256": "05a9eb2e6458b9792c4215f10043c158bc2ba3ba7691116ea600b98fb6d13824",
+      "runs": 21,
+      "tasks": 21,
+      "passed": 17,
+      "notEvaluable": 0,
+      "rawBytes": 17013963,
+      "size": 699226,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-always2-nachlauf-32-a3a3762d7880.tar.zst"
+      ],
+      "sha256": "66301f57da51368ed39fdab97836b22619a4d58351bb4206684dce8e8e976a78"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-basis-fortsetzung-10-a378b574468b",
+      "name": "framework130x2v47s65x2-gpt6luna-basis-fortsetzung-10",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "220c779bed0e22bfe8ee23e17ce70dc015529e26",
+      "resultManifestSha256": "e8ffb4a03eea6a9910698696e28ee4e77acf25a304db5262b2f99d214cb636e9",
+      "runs": 33,
+      "tasks": 33,
+      "passed": 5,
+      "notEvaluable": 2,
+      "rawBytes": 93333451,
+      "size": 1553069,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-basis-fortsetzung-10-a378b574468b.tar.zst"
+      ],
+      "sha256": "ceb0d2a14f91d7bf2362a072650d07990cd16bda962cc96dc96b7332394d44ae"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-basis-fortsetzung-14-9a2dfbdcad3d",
+      "name": "framework130x2v47s65x2-gpt6luna-basis-fortsetzung-14",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "220c779bed0e22bfe8ee23e17ce70dc015529e26",
+      "resultManifestSha256": "fbd20ed77573f20b3e979a0bd33c8c013e0f6f38895a6a38d9a36846ea04a57c",
+      "runs": 2,
+      "tasks": 2,
+      "passed": 0,
+      "notEvaluable": 0,
+      "rawBytes": 3366393,
+      "size": 84849,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-basis-fortsetzung-14-9a2dfbdcad3d.tar.zst"
+      ],
+      "sha256": "6c5fa1c4fc41ecf0f86fe27aebe4bdb33e4f1caa43bfdca4fe21188389273ef1"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-basis-nachlauf-02-0a13fe6c4d6b",
+      "name": "framework130x2v47s65x2-gpt6luna-basis-nachlauf-02",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "c2be99469dc1c5fcdf24eea0b2829abb040bc297",
+      "resultManifestSha256": "8f7de3d3d5387a1495ba008110183b70a6367f4189eae1c8660a824c93d27633",
+      "runs": 3,
+      "tasks": 3,
+      "passed": 1,
+      "notEvaluable": 0,
+      "rawBytes": 1631006,
+      "size": 75102,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-basis-nachlauf-02-0a13fe6c4d6b.tar.zst"
+      ],
+      "sha256": "63916b9813decae9016d11713dd6adb41bf0116d38b136022b7a94b9bffe4bdc"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-basis-nachlauf-35-335f47685767",
+      "name": "framework130x2v47s65x2-gpt6luna-basis-nachlauf-35",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "dc6f33d6978f3ed3fb353f15a9f051ba663275d8",
+      "resultManifestSha256": "b3c0aba4117b00156342fede245980635f34d9f6ffd73e9a40a3488dca747d7c",
+      "runs": 22,
+      "tasks": 22,
+      "passed": 14,
+      "notEvaluable": 0,
+      "rawBytes": 21861791,
+      "size": 858890,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-basis-nachlauf-35-335f47685767.tar.zst"
+      ],
+      "sha256": "d6c245768e18c589daf1083d2350b39e13be83c12016ca1e2a795497ed8339e5"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-budget30-nachlauf-09-48f7bd6176f5",
+      "name": "framework130x2v47s65x2-gpt6luna-budget30-nachlauf-09",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "220c779bed0e22bfe8ee23e17ce70dc015529e26",
+      "resultManifestSha256": "df9a0725c063c014759daf5508957522a7f304e1e6fa9592f84ac0270bd478a6",
+      "runs": 2,
+      "tasks": 2,
+      "passed": 1,
+      "notEvaluable": 0,
+      "rawBytes": 2218127,
+      "size": 66235,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-budget30-nachlauf-09-48f7bd6176f5.tar.zst"
+      ],
+      "sha256": "3e9227d59ebf92de22e12876a890bd074701c4d742315a6ecaedaa1a1418d03f"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-budget30-nachlauf-13-2ac9dd163026",
+      "name": "framework130x2v47s65x2-gpt6luna-budget30-nachlauf-13",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "220c779bed0e22bfe8ee23e17ce70dc015529e26",
+      "resultManifestSha256": "890fc514a4c78fd831e968a0844b0866b4cda25c0bc6fd99c29143bad95275b8",
+      "runs": 1,
+      "tasks": 1,
+      "passed": 0,
+      "notEvaluable": 0,
+      "rawBytes": 39769568,
+      "size": 87027,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-budget30-nachlauf-13-2ac9dd163026.tar.zst"
+      ],
+      "sha256": "8fb25826cd9626bcdaa6eeec5ababf07bc1cec08cdd8ab81c2827851a5deed8b"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-budget30-nachlauf-36-bbb51c2a3d62",
+      "name": "framework130x2v47s65x2-gpt6luna-budget30-nachlauf-36",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "dc6f33d6978f3ed3fb353f15a9f051ba663275d8",
+      "resultManifestSha256": "07d9fd435cb073684071ba7ae30c80fb675228ad8e63e754334464a62c6a0bc1",
+      "runs": 22,
+      "tasks": 22,
+      "passed": 11,
+      "notEvaluable": 0,
+      "rawBytes": 22286823,
+      "size": 854799,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-budget30-nachlauf-36-bbb51c2a3d62.tar.zst"
+      ],
+      "sha256": "6c51cce98568cdf10494b0e536be7fd90fc2a53fcd7d48b114ac1118ed9683a2"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-efforthigh2-nachlauf-40-2d6ee592b1c8",
+      "name": "framework130x2v47s65x2-gpt6luna-efforthigh2-nachlauf-40",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "dc6f33d6978f3ed3fb353f15a9f051ba663275d8",
+      "resultManifestSha256": "c66d6993dd1272f7b1b6fc22ab5de6defe52bf59431c63e9d38ce93bc80dcbd6",
+      "runs": 1,
+      "tasks": 1,
+      "passed": 0,
+      "notEvaluable": 0,
+      "rawBytes": 52439403,
+      "size": 86725,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-efforthigh2-nachlauf-40-2d6ee592b1c8.tar.zst"
+      ],
+      "sha256": "1ed71faaf8471b7b7e9bc37a163e97c692cf35d06b18c767fcf7cdbd398f4380"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-effortmedium-nachlauf-29-213dda965e34",
+      "name": "framework130x2v47s65x2-gpt6luna-effortmedium-nachlauf-29",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "dc6f33d6978f3ed3fb353f15a9f051ba663275d8",
+      "resultManifestSha256": "466b4117a211b3401417cc7cad5ec06ab314ec91a5511ad12a617fa048ae4670",
+      "runs": 21,
+      "tasks": 21,
+      "passed": 19,
+      "notEvaluable": 0,
+      "rawBytes": 13550821,
+      "size": 648794,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-effortmedium-nachlauf-29-213dda965e34.tar.zst"
+      ],
+      "sha256": "6e0bd97d4181bc710fe4437ecdf6529e42999f0f4d299ac20e4ef67a9bab7f70"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-effortmedium2-nachlauf-30-de0b492ce450",
+      "name": "framework130x2v47s65x2-gpt6luna-effortmedium2-nachlauf-30",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "dc6f33d6978f3ed3fb353f15a9f051ba663275d8",
+      "resultManifestSha256": "e6cf587c93b981c740c101c29429dda8dc2e2908ec9dc522106eea6b2e3a707a",
+      "runs": 21,
+      "tasks": 21,
+      "passed": 19,
+      "notEvaluable": 0,
+      "rawBytes": 14569758,
+      "size": 656542,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-effortmedium2-nachlauf-30-de0b492ce450.tar.zst"
+      ],
+      "sha256": "7a35c13af1be70b282678933ca6ab048c09957bc84603b890c565d2fe1c6d65d"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-kontext-nachlauf-19-ce1787b0ef81",
+      "name": "framework130x2v47s65x2-gpt6luna-kontext-nachlauf-19",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "97b8edf5ff638a5f82bcb63c1c44285443560955",
+      "resultManifestSha256": "1e41a67ec2cc73e37e10cca28139650167884ea9aaaf899083ef60d334f7bc00",
+      "runs": 1,
+      "tasks": 1,
+      "passed": 1,
+      "notEvaluable": 0,
+      "rawBytes": 267984,
+      "size": 21684,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-kontext-nachlauf-19-ce1787b0ef81.tar.zst"
+      ],
+      "sha256": "6ba577fc4a1dba1633802d2ece110736b2407b11c3bd40be8b61ffbb6f7039e3"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-kontext-nachlauf-39-7ee3da3d78ad",
+      "name": "framework130x2v47s65x2-gpt6luna-kontext-nachlauf-39",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "dc6f33d6978f3ed3fb353f15a9f051ba663275d8",
+      "resultManifestSha256": "55ec48ae6973d40a1a4eddb4bee98605015da8ed1b5154ec40161842fdf6f390",
+      "runs": 21,
+      "tasks": 21,
+      "passed": 19,
+      "notEvaluable": 0,
+      "rawBytes": 15402281,
+      "size": 678019,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-kontext-nachlauf-39-7ee3da3d78ad.tar.zst"
+      ],
+      "sha256": "de200cee20379bcdd0eff67c881c80ece521b57a458fb6cb9c47f896f5641217"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-nurtest2-nachlauf-21-b349fd445392",
+      "name": "framework130x2v47s65x2-gpt6luna-nurtest2-nachlauf-21",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "97b8edf5ff638a5f82bcb63c1c44285443560955",
+      "resultManifestSha256": "ae757ecb27ed270f306d3789216e95bdd8776a8f17556d056355b4d74d17d2b7",
+      "runs": 1,
+      "tasks": 1,
+      "passed": 1,
+      "notEvaluable": 0,
+      "rawBytes": 120438,
+      "size": 15302,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-nurtest2-nachlauf-21-b349fd445392.tar.zst"
+      ],
+      "sha256": "ddeec4c1beeda6466f38ed7c1ff50604e68719ab9f31b7c13a21e0a007522adb"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-nurtest2-nachlauf-38-3cef3ccc11cb",
+      "name": "framework130x2v47s65x2-gpt6luna-nurtest2-nachlauf-38",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "dc6f33d6978f3ed3fb353f15a9f051ba663275d8",
+      "resultManifestSha256": "9fba6923d4e8e5cb4707656b2e48ef58b00841428341cb06052700ed8966bff3",
+      "runs": 21,
+      "tasks": 21,
+      "passed": 17,
+      "notEvaluable": 0,
+      "rawBytes": 12454843,
+      "size": 603189,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-nurtest2-nachlauf-38-3cef3ccc11cb.tar.zst"
+      ],
+      "sha256": "7f1b0fd6cbbda9c797e4f9c13271caff5cd82a4474398ace4ffe5a2232c8687d"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-nurtests-nachlauf-37-e40995f9e69c",
+      "name": "framework130x2v47s65x2-gpt6luna-nurtests-nachlauf-37",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "dc6f33d6978f3ed3fb353f15a9f051ba663275d8",
+      "resultManifestSha256": "de0b684f33d7f200570df8ff2335682a8fbe9da984f5c35ff9dcd600cc3d1a21",
+      "runs": 21,
+      "tasks": 21,
+      "passed": 18,
+      "notEvaluable": 0,
+      "rawBytes": 12455382,
+      "size": 614093,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-nurtests-nachlauf-37-e40995f9e69c.tar.zst"
+      ],
+      "sha256": "e1e9ac8e38c03dcb57d1ee754d046f0a2345e2f69e454bc6afbbd44cf300c18a"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-onfail-nachlauf-07-d955474ed53d",
+      "name": "framework130x2v47s65x2-gpt6luna-onfail-nachlauf-07",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "220c779bed0e22bfe8ee23e17ce70dc015529e26",
+      "resultManifestSha256": "5f699b62b40299d944d5e40425d623c1c9980c7287d11dcf58da22c68b5a68c3",
+      "runs": 1,
+      "tasks": 1,
+      "passed": 0,
+      "notEvaluable": 0,
+      "rawBytes": 1439617,
+      "size": 47080,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-onfail-nachlauf-07-d955474ed53d.tar.zst"
+      ],
+      "sha256": "cc0b0d0d5b887f60f6fd655c5f28c3f4e4c3e590c76fcc5f3d1cf7a0bfb190e5"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-onfail-nachlauf-12-b2ec60a6b8b0",
+      "name": "framework130x2v47s65x2-gpt6luna-onfail-nachlauf-12",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "220c779bed0e22bfe8ee23e17ce70dc015529e26",
+      "resultManifestSha256": "e43ca00127238c7bd5b47a0134ee54752e7ce69444414ff7104e809fb9565ba5",
+      "runs": 1,
+      "tasks": 1,
+      "passed": 1,
+      "notEvaluable": 0,
+      "rawBytes": 237189,
+      "size": 20726,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-onfail-nachlauf-12-b2ec60a6b8b0.tar.zst"
+      ],
+      "sha256": "609bb217c25467653ed664c13c664e2094c15a30488caba1225d343c7adc98aa"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-onfail-nachlauf-33-e8816b22104b",
+      "name": "framework130x2v47s65x2-gpt6luna-onfail-nachlauf-33",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "dc6f33d6978f3ed3fb353f15a9f051ba663275d8",
+      "resultManifestSha256": "c42cda64a0d214c22a63835a9653ee37c0ab79b4b914cea3a251c9b1505875ed",
+      "runs": 21,
+      "tasks": 21,
+      "passed": 15,
+      "notEvaluable": 0,
+      "rawBytes": 16477354,
+      "size": 702484,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-onfail-nachlauf-33-e8816b22104b.tar.zst"
+      ],
+      "sha256": "eb5de405dcd2399c1de17e8c2285ef42b08bcc866e6fa7b44ec6b550a142dc77"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-onfail2-nachlauf-20-325737dcdae7",
+      "name": "framework130x2v47s65x2-gpt6luna-onfail2-nachlauf-20",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "97b8edf5ff638a5f82bcb63c1c44285443560955",
+      "resultManifestSha256": "78bc708bdc20c7d8f64d4cf87a96eded7be0112a8b98da5cb07d60488a9020b9",
+      "runs": 2,
+      "tasks": 2,
+      "passed": 2,
+      "notEvaluable": 0,
+      "rawBytes": 2956621,
+      "size": 116605,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-onfail2-nachlauf-20-325737dcdae7.tar.zst"
+      ],
+      "sha256": "726e608bcfc3eb14957b52f44d65ddeab4987061e5f00b81b964245838192eb2"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-onfail2-nachlauf-34-2f4ae7f97f62",
+      "name": "framework130x2v47s65x2-gpt6luna-onfail2-nachlauf-34",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "dc6f33d6978f3ed3fb353f15a9f051ba663275d8",
+      "resultManifestSha256": "c0215c72f1c97bf7ec4842086874f0d731e68f61862a842e9799ab0eb1a3848d",
+      "runs": 22,
+      "tasks": 22,
+      "passed": 16,
+      "notEvaluable": 0,
+      "rawBytes": 18574192,
+      "size": 776100,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-onfail2-nachlauf-34-2f4ae7f97f62.tar.zst"
+      ],
+      "sha256": "902a20f164eea4e554656f688b6aa3c9b36f23dc62eeaab83f9b508be37c565c"
+    },
+    {
+      "experimentId": "frameworkschwer164v33-gpt6luna-low-nachlauf-08-8d2a74963b5d",
+      "name": "frameworkschwer164v33-gpt6luna-low-nachlauf-08",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.3",
+      "status": "success",
+      "harnessGitSha": "c9854e3e57ef3f7511a9c1966b14164047871430",
+      "resultManifestSha256": "527f421f2e5d8bb0af8a2d05c8920df51b89b859ffb94b87567d9a88705b6ab4",
+      "runs": 2,
+      "tasks": 2,
+      "passed": 1,
+      "notEvaluable": 1,
+      "rawBytes": 1255771,
+      "size": 93544,
+      "parts": [
+        "ch7-prestudies/frameworkschwer164v33-gpt6luna-low-nachlauf-08-8d2a74963b5d.tar.zst"
+      ],
+      "sha256": "17a33bfe9ac54612dbfb2ff9eaccab18d804686bd5fac1481a25071dc6282421"
+    },
+    {
+      "experimentId": "frameworkschwer164v34-gpt6luna-agent2-nachlauf-33-288053e47a54",
+      "name": "frameworkschwer164v34-gpt6luna-agent2-nachlauf-33",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.4",
+      "status": "success",
+      "harnessGitSha": "48d9bc074d99b6ed76f94dd4007dfb9bbca46708",
+      "resultManifestSha256": "dc32e15ad9e39722235a4803d5f2977c6235edeae13a9361f1c1006b1df77819",
+      "runs": 2,
+      "tasks": 2,
+      "passed": 0,
+      "notEvaluable": 0,
+      "rawBytes": 3167799,
+      "size": 163439,
+      "parts": [
+        "ch7-prestudies/frameworkschwer164v34-gpt6luna-agent2-nachlauf-33-288053e47a54.tar.zst"
+      ],
+      "sha256": "8e570f19db5b6b10b6e3201187f5431b892b35830f3356cef3138f55125a7846"
+    },
+    {
+      "experimentId": "frameworkschwer164v34-gpt6luna-high-nachlauf-12-5308ae22b7e2",
+      "name": "frameworkschwer164v34-gpt6luna-high-nachlauf-12",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.4",
+      "status": "success",
+      "harnessGitSha": "553962adb026273c5f5017a2f2fd8c3290678428",
+      "resultManifestSha256": "a9fc02456273f572c6c6179e99a78c9f7af8859009ceefa22a0199f6d489e8ee",
+      "runs": 10,
+      "tasks": 10,
+      "passed": 8,
+      "notEvaluable": 0,
+      "rawBytes": 9594230,
+      "size": 396976,
+      "parts": [
+        "ch7-prestudies/frameworkschwer164v34-gpt6luna-high-nachlauf-12-5308ae22b7e2.tar.zst"
+      ],
+      "sha256": "96da4b6ebfe059758a25fbadfa4a9382ee0833f818efe7fcb00389c2b721a533"
+    },
+    {
+      "experimentId": "frameworkschwer164v34-gpt6luna-high2-nachlauf-13-ba4b2f73a60a",
+      "name": "frameworkschwer164v34-gpt6luna-high2-nachlauf-13",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.4",
+      "status": "success",
+      "harnessGitSha": "553962adb026273c5f5017a2f2fd8c3290678428",
+      "resultManifestSha256": "4e984b3864539f2110642fc82a584fb6f5d944250e2b027db692fd2c95859f1f",
+      "runs": 10,
+      "tasks": 10,
+      "passed": 7,
+      "notEvaluable": 0,
+      "rawBytes": 10435092,
+      "size": 413527,
+      "parts": [
+        "ch7-prestudies/frameworkschwer164v34-gpt6luna-high2-nachlauf-13-ba4b2f73a60a.tar.zst"
+      ],
+      "sha256": "817cb5d31e4da36e128e736880b479eababe4175906fe714988553c3401bfde9"
+    },
+    {
+      "experimentId": "frameworkschwer164v34-gpt6luna-low-nachlauf-08-af02fd307d85",
+      "name": "frameworkschwer164v34-gpt6luna-low-nachlauf-08",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.4",
+      "status": "success",
+      "harnessGitSha": "553962adb026273c5f5017a2f2fd8c3290678428",
+      "resultManifestSha256": "d2bba9baad869fdc4e346e79b739a842c40844d3a02316a6317e4516cd33972d",
+      "runs": 10,
+      "tasks": 10,
+      "passed": 6,
+      "notEvaluable": 1,
+      "rawBytes": 10525444,
+      "size": 410210,
+      "parts": [
+        "ch7-prestudies/frameworkschwer164v34-gpt6luna-low-nachlauf-08-af02fd307d85.tar.zst"
+      ],
+      "sha256": "a0da186f14995d00f8eebd3962f7ccba85b244885242c55b754f0f128588caa3"
+    },
+    {
+      "experimentId": "frameworkschwer164v34-gpt6luna-low2-nachlauf-09-bd7b91c0c632",
+      "name": "frameworkschwer164v34-gpt6luna-low2-nachlauf-09",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.4",
+      "status": "success",
+      "harnessGitSha": "553962adb026273c5f5017a2f2fd8c3290678428",
+      "resultManifestSha256": "45d1aa078736e4bbc848455873cf51702c3739f0546be4e64a9b587aeee77ec5",
+      "runs": 10,
+      "tasks": 10,
+      "passed": 6,
+      "notEvaluable": 0,
+      "rawBytes": 11782074,
+      "size": 439927,
+      "parts": [
+        "ch7-prestudies/frameworkschwer164v34-gpt6luna-low2-nachlauf-09-bd7b91c0c632.tar.zst"
+      ],
+      "sha256": "96df93274a4eed9d6359ac50a1e1bba8795ea37a1261c099c974e5ae74b755ae"
+    },
+    {
+      "experimentId": "frameworkschwer164v34-gpt6luna-medium-nachlauf-10-9ae683a3a34a",
+      "name": "frameworkschwer164v34-gpt6luna-medium-nachlauf-10",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies",
+        "ch8-hard-set"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.4",
+      "status": "success",
+      "harnessGitSha": "553962adb026273c5f5017a2f2fd8c3290678428",
+      "resultManifestSha256": "6efc6cf5f6688afd388e6551c78fc42e63d2bdb091a9cbf7617c84d8e0617606",
+      "runs": 10,
+      "tasks": 10,
+      "passed": 8,
+      "notEvaluable": 0,
+      "rawBytes": 11082720,
+      "size": 430600,
+      "parts": [
+        "ch7-prestudies/frameworkschwer164v34-gpt6luna-medium-nachlauf-10-9ae683a3a34a.tar.zst"
+      ],
+      "sha256": "5e5b7daf4c7148f9dd044bfab62c5f218063e2a5e674beb7e43f6af0571db1aa"
+    },
+    {
+      "experimentId": "frameworkschwer164v34-gpt6luna-medium2-nachlauf-11-8083b6dd61c7",
+      "name": "frameworkschwer164v34-gpt6luna-medium2-nachlauf-11",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies",
+        "ch8-hard-set"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.4",
+      "status": "success",
+      "harnessGitSha": "553962adb026273c5f5017a2f2fd8c3290678428",
+      "resultManifestSha256": "4b7c9350c6b1f9bb122075cc1ccf9b7bc548d3d082d2a7161b78148c77e79cbe",
+      "runs": 10,
+      "tasks": 10,
+      "passed": 8,
+      "notEvaluable": 0,
+      "rawBytes": 12834695,
+      "size": 426872,
+      "parts": [
+        "ch7-prestudies/frameworkschwer164v34-gpt6luna-medium2-nachlauf-11-8083b6dd61c7.tar.zst"
+      ],
+      "sha256": "1dd14f6cbbf6d7f4bfa1f274e1816eaee197475d4ec184fd708bb1cc905a98fc"
+    },
+    {
+      "experimentId": "frameworkschwer164v35-gpt6luna-medium-nachlauf-53-985c0e0d277b",
+      "name": "frameworkschwer164v35-gpt6luna-medium-nachlauf-53",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies",
+        "ch8-hard-set"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "500eaa0959312edc3b5354600c56875c19aa3f9d",
+      "resultManifestSha256": "367836958cf67a7c1136c854af72dde9f65f741dc05b1fc0088401a5133b918e",
+      "runs": 7,
+      "tasks": 7,
+      "passed": 6,
+      "notEvaluable": 0,
+      "rawBytes": 6808588,
+      "size": 300160,
+      "parts": [
+        "ch7-prestudies/frameworkschwer164v35-gpt6luna-medium-nachlauf-53-985c0e0d277b.tar.zst"
+      ],
+      "sha256": "8091ab9267f4ff27684aa78e892878ec63284ce6286fc84831c1fb618412fed8"
+    },
+    {
+      "experimentId": "frameworkschwer164v35-gpt6luna-medium2-nachlauf-54-836dc43b45cd",
+      "name": "frameworkschwer164v35-gpt6luna-medium2-nachlauf-54",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies",
+        "ch8-hard-set"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "500eaa0959312edc3b5354600c56875c19aa3f9d",
+      "resultManifestSha256": "f7c270cf8a062a7d3fde6a04b93550149ff98e42d4e7b105d94df65d797ba011",
+      "runs": 7,
+      "tasks": 7,
+      "passed": 6,
+      "notEvaluable": 0,
+      "rawBytes": 10057506,
+      "size": 345879,
+      "parts": [
+        "ch7-prestudies/frameworkschwer164v35-gpt6luna-medium2-nachlauf-54-836dc43b45cd.tar.zst"
+      ],
+      "sha256": "985b388e61571087d9a50b6b3f1902152f4c74f8fb69b022e3f4d86085aa3d02"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-gpt6luna-agentfix-nachlauf-95-8b0d1eae5904",
+      "name": "frameworkschwer164v35s153-gpt6luna-agentfix-nachlauf-95",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "5a6e758b448d303dfa7f953dd2850aa224ea81c8",
+      "resultManifestSha256": "e1b8409f2dd1bbe860ba296d69a8803da3912b1f96613506df4650ecf7ff93ca",
+      "runs": 6,
+      "tasks": 6,
+      "passed": 4,
+      "notEvaluable": 1,
+      "rawBytes": 4304229,
+      "size": 301455,
+      "parts": [
+        "ch7-prestudies/frameworkschwer164v35s153-gpt6luna-agentfix-nachlauf-95-8b0d1eae5904.tar.zst"
+      ],
+      "sha256": "7a28911370c8fc8aa57121d214342258594e32e2b638de9322e8ad2205ffab46"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-gpt6luna-agentfix2-nachlauf-96-fb1ac4c89da5",
+      "name": "frameworkschwer164v35s153-gpt6luna-agentfix2-nachlauf-96",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "5a6e758b448d303dfa7f953dd2850aa224ea81c8",
+      "resultManifestSha256": "e8a0f31cd4f71eed7fbdc5e4e92cb30f07f427da0f8728fdae2b5909806fb05a",
+      "runs": 4,
+      "tasks": 4,
+      "passed": 2,
+      "notEvaluable": 0,
+      "rawBytes": 4044460,
+      "size": 256711,
+      "parts": [
+        "ch7-prestudies/frameworkschwer164v35s153-gpt6luna-agentfix2-nachlauf-96-fb1ac4c89da5.tar.zst"
+      ],
+      "sha256": "757758a9c070b9c2aebdaef1c29f11b3379b485f65f2ec902f6750c8fbcf1c86"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-gpt6luna-stratref-nachlauf-93-bb9044eac063",
+      "name": "frameworkschwer164v35s153-gpt6luna-stratref-nachlauf-93",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "5a6e758b448d303dfa7f953dd2850aa224ea81c8",
+      "resultManifestSha256": "001c3733239af38ad4a85b8179b9f68f13ead7a72ce4351915f0a0c509589420",
+      "runs": 2,
+      "tasks": 2,
+      "passed": 0,
+      "notEvaluable": 1,
+      "rawBytes": 2684460,
+      "size": 96759,
+      "parts": [
+        "ch7-prestudies/frameworkschwer164v35s153-gpt6luna-stratref-nachlauf-93-bb9044eac063.tar.zst"
+      ],
+      "sha256": "a34862751576e72c8f8a9437b38a3f0b410ebaed639901f573e10c37498d9146"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-gpt6luna-stratref2-nachlauf-94-487d0954e7e2",
+      "name": "frameworkschwer164v35s153-gpt6luna-stratref2-nachlauf-94",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "5a6e758b448d303dfa7f953dd2850aa224ea81c8",
+      "resultManifestSha256": "c44e315d94608920435a2d90de9c3044d4540a1589b1e7fd6d7c58d9d4d9513f",
+      "runs": 2,
+      "tasks": 2,
+      "passed": 1,
+      "notEvaluable": 1,
+      "rawBytes": 1412221,
+      "size": 59601,
+      "parts": [
+        "ch7-prestudies/frameworkschwer164v35s153-gpt6luna-stratref2-nachlauf-94-487d0954e7e2.tar.zst"
+      ],
+      "sha256": "89983697e2c91ee12c60e0a4eca317fa1555ceb7bc8192bdab7eaf818c75dc6b"
+    },
+    {
+      "experimentId": "versionen187v7v2-gpt6luna-always2-nachlauf-28-45b6a26e1d0d",
+      "name": "versionen187v7v2-gpt6luna-always2-nachlauf-28",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "versionen-v7-hauptmenge-20261015-v2",
+      "status": "success",
+      "harnessGitSha": "ce6be2589ad0e475deed600e6f12099c0dc52476",
+      "resultManifestSha256": "f3bc93ec13647b9c946f76839381636c15125cf2be83e3dded31507349e6fb28",
+      "runs": 5,
+      "tasks": 5,
+      "passed": 3,
+      "notEvaluable": 1,
+      "rawBytes": 3942256,
+      "size": 247037,
+      "parts": [
+        "ch7-prestudies/versionen187v7v2-gpt6luna-always2-nachlauf-28-45b6a26e1d0d.tar.zst"
+      ],
+      "sha256": "8c77c65a17091d5c26cdce0e032a85f1e75d6da58bf6e8b2f26e6f4b608414a4"
+    },
+    {
+      "experimentId": "versionen187v7v2-gpt6luna-basis2-nachlauf-26-dad59e58a567",
+      "name": "versionen187v7v2-gpt6luna-basis2-nachlauf-26",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "versionen-v7-hauptmenge-20261015-v2",
+      "status": "success",
+      "harnessGitSha": "ce6be2589ad0e475deed600e6f12099c0dc52476",
+      "resultManifestSha256": "603fadb47c57dcc47dc02898de89c8896036adc8726da0515f0c82bb9bdf9a21",
+      "runs": 2,
+      "tasks": 2,
+      "passed": 0,
+      "notEvaluable": 1,
+      "rawBytes": 915822,
+      "size": 56340,
+      "parts": [
+        "ch7-prestudies/versionen187v7v2-gpt6luna-basis2-nachlauf-26-dad59e58a567.tar.zst"
+      ],
+      "sha256": "4f516b378c9e70e5dbccf983ee9ede09a6dad49894488bc51add20bb67c728ee"
+    },
+    {
+      "experimentId": "versionen187v7v2-gpt6luna-budg302-nachlauf-30-e6796b7e77fb",
+      "name": "versionen187v7v2-gpt6luna-budg302-nachlauf-30",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "versionen-v7-hauptmenge-20261015-v2",
+      "status": "success",
+      "harnessGitSha": "ce6be2589ad0e475deed600e6f12099c0dc52476",
+      "resultManifestSha256": "bf8748fef970225c31e083d3b3a51299b953675b6006115dbb0978c3d755357e",
+      "runs": 9,
+      "tasks": 9,
+      "passed": 6,
+      "notEvaluable": 1,
+      "rawBytes": 8087807,
+      "size": 338005,
+      "parts": [
+        "ch7-prestudies/versionen187v7v2-gpt6luna-budg302-nachlauf-30-e6796b7e77fb.tar.zst"
+      ],
+      "sha256": "d6b5bc1941bb1222c3c03432d460a7ac197da91aaea7fb5266144532fbf63d5d"
+    },
+    {
+      "experimentId": "versionen187v7v2-gpt6luna-nurtest2-nachlauf-29-58c679e1febf",
+      "name": "versionen187v7v2-gpt6luna-nurtest2-nachlauf-29",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "versionen-v7-hauptmenge-20261015-v2",
+      "status": "success",
+      "harnessGitSha": "ce6be2589ad0e475deed600e6f12099c0dc52476",
+      "resultManifestSha256": "9ab6dac39d35a4dbc4ca8da03cab0027d5173e148a572f65acaa381a1d5d8ae9",
+      "runs": 9,
+      "tasks": 9,
+      "passed": 7,
+      "notEvaluable": 0,
+      "rawBytes": 35914066,
+      "size": 814661,
+      "parts": [
+        "ch7-prestudies/versionen187v7v2-gpt6luna-nurtest2-nachlauf-29-58c679e1febf.tar.zst"
+      ],
+      "sha256": "d80ddd9393a9ce472e7ba906de8df8b7b6cd8e242bd6420a73dacaf39a30065d"
+    },
+    {
+      "experimentId": "versionen187v7v2-gpt6luna-onfail2-nachlauf-27-8b72a32c973e",
+      "name": "versionen187v7v2-gpt6luna-onfail2-nachlauf-27",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "versionen-v7-hauptmenge-20261015-v2",
+      "status": "success",
+      "harnessGitSha": "ce6be2589ad0e475deed600e6f12099c0dc52476",
+      "resultManifestSha256": "84d0b7572575554f475c637709f2b6eadc6dad34f696413cd3b76da0edca4804",
+      "runs": 6,
+      "tasks": 6,
+      "passed": 4,
+      "notEvaluable": 1,
+      "rawBytes": 4464561,
+      "size": 281216,
+      "parts": [
+        "ch7-prestudies/versionen187v7v2-gpt6luna-onfail2-nachlauf-27-8b72a32c973e.tar.zst"
+      ],
+      "sha256": "1f9edc9e365f0a52559841f4e006712d45fbc436f274378052d7bd01c5b230ce"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-gpt6luna-basis-nachlauf-fortsetzung-11-7f255f4e55c8",
+      "name": "framework130x2v47s65x2-gpt6luna-basis-nachlauf-fortsetzung-11",
+      "kind": "replacement",
+      "group": "ch7-prestudies",
+      "groups": [
+        "ch7-prestudies"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "220c779bed0e22bfe8ee23e17ce70dc015529e26",
+      "resultManifestSha256": "3c0b0c90aec0484ec7a9d7b0feac5a6fc19f879f966a9367f36afcf483ad05a1",
+      "runs": 2,
+      "tasks": 2,
+      "passed": 1,
+      "notEvaluable": 0,
+      "rawBytes": 1319368,
+      "size": 62754,
+      "parts": [
+        "ch7-prestudies/framework130x2v47s65x2-gpt6luna-basis-nachlauf-fortsetzung-11-7f255f4e55c8.tar.zst"
+      ],
+      "sha256": "741dc02bbab95d9520ea890d2761a4a2e935c63e11a365300fca82b551db9509"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt56luna-main-17-5520446dae1a",
+      "name": "framework130x2v47s243-gpt56luna-main-17",
+      "kind": "selected",
+      "group": "ch8-main-set",
+      "groups": [
+        "ch8-main-set"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "cc60119ddcfe5a096851e3485535d2fff07d16f4",
+      "resultManifestSha256": "c66e0a1f1877285019fed9771aeece6d9c720e00ddecd9100da8511b78d0d10f",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 215,
+      "notEvaluable": 0,
+      "rawBytes": 238872123,
+      "size": 5954946,
+      "parts": [
+        "ch8-main-set/framework130x2v47s243-gpt56luna-main-17-5520446dae1a.tar.zst"
+      ],
+      "sha256": "8093b94b8492d901ca90d19f009a6bc44fbe9f1ce91789da071e073ef3bc170e"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt56luna-main2-18-ff7b035b5fbf",
+      "name": "framework130x2v47s243-gpt56luna-main2-18",
+      "kind": "selected",
+      "group": "ch8-main-set",
+      "groups": [
+        "ch8-main-set"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "71be735f3605e90a4799858f07f8fa6e69661db0",
+      "resultManifestSha256": "de25319b68b99cfe71b0f9f40c6e5e77d3f0a7c366345fa810d272ef39251c1c",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 217,
+      "notEvaluable": 0,
+      "rawBytes": 124747434,
+      "size": 5812930,
+      "parts": [
+        "ch8-main-set/framework130x2v47s243-gpt56luna-main2-18-ff7b035b5fbf.tar.zst"
+      ],
+      "sha256": "0f10b84c028a6fb6d8d4dbdad40b59d68057615ba3b17cf94d210b6357884207"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt56luna-main3-37-69692cbb6fef",
+      "name": "framework130x2v47s243-gpt56luna-main3-37",
+      "kind": "selected",
+      "group": "ch8-main-set",
+      "groups": [
+        "ch8-main-set"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "7ff396638a1db3b535f0dcaec3129bbe9de423ed4036c3329b29df651208e9ce",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 218,
+      "notEvaluable": 0,
+      "rawBytes": 138496917,
+      "size": 5849257,
+      "parts": [
+        "ch8-main-set/framework130x2v47s243-gpt56luna-main3-37-69692cbb6fef.tar.zst"
+      ],
+      "sha256": "fd650949d2a3e0ab17765019c9cdb830df148fdcbca69677ef627bb064d523c1"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt6luna-main-15-f16d51e13823",
+      "name": "framework130x2v47s243-gpt6luna-main-15",
+      "kind": "selected",
+      "group": "ch8-main-set",
+      "groups": [
+        "ch8-main-set"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "cc60119ddcfe5a096851e3485535d2fff07d16f4",
+      "resultManifestSha256": "146a4c8147a00dcd00b1dc7088e579b46f66711916de3cc13d4de88a966ea3f8",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 222,
+      "notEvaluable": 0,
+      "rawBytes": 122463586,
+      "size": 5745763,
+      "parts": [
+        "ch8-main-set/framework130x2v47s243-gpt6luna-main-15-f16d51e13823.tar.zst"
+      ],
+      "sha256": "995febed6382a942e64d303ae0bbbea9ac7fe68b1cfe67273d415ad7e5f7b8f3"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt6luna-main2-16-7099ab0d6cb8",
+      "name": "framework130x2v47s243-gpt6luna-main2-16",
+      "kind": "selected",
+      "group": "ch8-main-set",
+      "groups": [
+        "ch8-main-set"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "71be735f3605e90a4799858f07f8fa6e69661db0",
+      "resultManifestSha256": "b7aac4f9b7cbbd2eb60954a246aa236a0d254ddf191d3bbd70455191ec5069e0",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 215,
+      "notEvaluable": 0,
+      "rawBytes": 134999563,
+      "size": 5800979,
+      "parts": [
+        "ch8-main-set/framework130x2v47s243-gpt6luna-main2-16-7099ab0d6cb8.tar.zst"
+      ],
+      "sha256": "7b72041e2b93c9a0a6ec2a4dd95d7f22b7de8bf82a89a851023adc06f31439fa"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt6luna-main3-38-432d92114fc8",
+      "name": "framework130x2v47s243-gpt6luna-main3-38",
+      "kind": "selected",
+      "group": "ch8-main-set",
+      "groups": [
+        "ch8-main-set"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "4635060f876063726fa550aec27c8199355c8b150d2b58f55c6218d11ce3928a",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 217,
+      "notEvaluable": 0,
+      "rawBytes": 136453889,
+      "size": 5811085,
+      "parts": [
+        "ch8-main-set/framework130x2v47s243-gpt6luna-main3-38-432d92114fc8.tar.zst"
+      ],
+      "sha256": "27cd4759ad499aaf4d5fd4e2f8e9858a8b895c1ddf24cb718bf48b1d80073e2b"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt61sol-main-21-3b6e3862eaf3",
+      "name": "framework130x2v47s243-gpt61sol-main-21",
+      "kind": "selected",
+      "group": "ch8-main-set",
+      "groups": [
+        "ch8-main-set"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "71be735f3605e90a4799858f07f8fa6e69661db0",
+      "resultManifestSha256": "5d81746c46dbaabb084da90fc0d78c68151be3ffd2f6196b9aeff55c2aa5af9e",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 230,
+      "notEvaluable": 1,
+      "rawBytes": 96114596,
+      "size": 5711397,
+      "parts": [
+        "ch8-main-set/framework130x2v47s243-gpt61sol-main-21-3b6e3862eaf3.tar.zst"
+      ],
+      "sha256": "dc9bf3181b46e9248e9a96d8fa415b05dbe2cb35267f48fb4ef6466726e1994d"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt61sol-main2-22-64f3d1f68092",
+      "name": "framework130x2v47s243-gpt61sol-main2-22",
+      "kind": "selected",
+      "group": "ch8-main-set",
+      "groups": [
+        "ch8-main-set"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "71be735f3605e90a4799858f07f8fa6e69661db0",
+      "resultManifestSha256": "b04b3b9279006e9bc0bfcb6f1d985091f06772ebf02098e0fbcdc5241420873b",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 231,
+      "notEvaluable": 1,
+      "rawBytes": 94481011,
+      "size": 5638839,
+      "parts": [
+        "ch8-main-set/framework130x2v47s243-gpt61sol-main2-22-64f3d1f68092.tar.zst"
+      ],
+      "sha256": "0fb7135b9f956b115105e0fb472dd3dc27f422f684ffbea0c02978775623fb81"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt61sol-main3-39-a05319fcbb0c",
+      "name": "framework130x2v47s243-gpt61sol-main3-39",
+      "kind": "selected",
+      "group": "ch8-main-set",
+      "groups": [
+        "ch8-main-set"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "e270ab3cd30ee5cb3f7c5ac8c428458d8537537e14f360c3088fdfb52eb014fb",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 233,
+      "notEvaluable": 0,
+      "rawBytes": 99972032,
+      "size": 5639367,
+      "parts": [
+        "ch8-main-set/framework130x2v47s243-gpt61sol-main3-39-a05319fcbb0c.tar.zst"
+      ],
+      "sha256": "e67fcd321e31f48c2b37dc884c83c8fe7ec949c77dc9d237f44e261d89271796"
+    },
+    {
+      "experimentId": "framework130x2v47s243-haiku55-main-19-d4ad6d6e0b9b",
+      "name": "framework130x2v47s243-haiku55-main-19",
+      "kind": "selected",
+      "group": "ch8-main-set",
+      "groups": [
+        "ch8-main-set"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "71be735f3605e90a4799858f07f8fa6e69661db0",
+      "resultManifestSha256": "57e977bc06ceb76a387dc962c5920b92fa9ee6f2e193aa0ceb07e582e08c9871",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 215,
+      "notEvaluable": 1,
+      "rawBytes": 95737182,
+      "size": 5689316,
+      "parts": [
+        "ch8-main-set/framework130x2v47s243-haiku55-main-19-d4ad6d6e0b9b.tar.zst"
+      ],
+      "sha256": "a8fec09ffd0c434e9ade51862817a3168d6f3afda0ec7599be78bbaa5f89457d"
+    },
+    {
+      "experimentId": "framework130x2v47s243-haiku55-main2-20-ab55b934095b",
+      "name": "framework130x2v47s243-haiku55-main2-20",
+      "kind": "selected",
+      "group": "ch8-main-set",
+      "groups": [
+        "ch8-main-set"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "71be735f3605e90a4799858f07f8fa6e69661db0",
+      "resultManifestSha256": "12ff89789df3305727533537138c4e785a770955833d360a89776515824699dc",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 215,
+      "notEvaluable": 0,
+      "rawBytes": 96282024,
+      "size": 5728717,
+      "parts": [
+        "ch8-main-set/framework130x2v47s243-haiku55-main2-20-ab55b934095b.tar.zst"
+      ],
+      "sha256": "bcd68826e806de4f9d9634f591b2e65001cde8ba73cc701904246a5b550cc77e"
+    },
+    {
+      "experimentId": "framework130x2v47s243-haiku55-main128k-35-72afb7d3db5f",
+      "name": "framework130x2v47s243-haiku55-main128k-35",
+      "kind": "selected",
+      "group": "ch8-main-set",
+      "groups": [
+        "ch8-main-set"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "e0ce05b7ee8b50d6916b597b2b38e7a6a52ab667",
+      "resultManifestSha256": "df9d3130b820ab767eefdcaa70e72cdfee7d9f5f63c6f2cd378e3aa7ee387bf4",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 218,
+      "notEvaluable": 0,
+      "rawBytes": 95521886,
+      "size": 5867097,
+      "parts": [
+        "ch8-main-set/framework130x2v47s243-haiku55-main128k-35-72afb7d3db5f.tar.zst"
+      ],
+      "sha256": "48d8e5bcbf67d15373cd020f2585e4609ca2a195e2eb198bc3e6577933c2f483"
+    },
+    {
+      "experimentId": "framework130x2v47s243-haiku55-main128k2-36-8e712b92c26a",
+      "name": "framework130x2v47s243-haiku55-main128k2-36",
+      "kind": "selected",
+      "group": "ch8-main-set",
+      "groups": [
+        "ch8-main-set"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "e0ce05b7ee8b50d6916b597b2b38e7a6a52ab667",
+      "resultManifestSha256": "f8bcba97dbc75948430b146997e6f3b6efbb13b6a29d62d3a7823b7c28915698",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 220,
+      "notEvaluable": 0,
+      "rawBytes": 94672936,
+      "size": 5823820,
+      "parts": [
+        "ch8-main-set/framework130x2v47s243-haiku55-main128k2-36-8e712b92c26a.tar.zst"
+      ],
+      "sha256": "487d80770d8dcb6e51536a017f0534d243416683cd5780753c396d58a2c75762"
+    },
+    {
+      "experimentId": "framework130x2v47s243-sonnet55-main128k-34-48661e82924b",
+      "name": "framework130x2v47s243-sonnet55-main128k-34",
+      "kind": "selected",
+      "group": "ch8-main-set",
+      "groups": [
+        "ch8-main-set"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "3e4d1b8e8d68764dbb223025425523c7fc16322a",
+      "resultManifestSha256": "ad761a368010b6d14cbcbd584b3aabd112129054aa6e581de7a5207e1b1f4426",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 234,
+      "notEvaluable": 0,
+      "rawBytes": 94669475,
+      "size": 5564083,
+      "parts": [
+        "ch8-main-set/framework130x2v47s243-sonnet55-main128k-34-48661e82924b.tar.zst"
+      ],
+      "sha256": "b29f530777f3428aae46d8959bcfb0a738e6ebebcecb117d11efca01d0b89022"
+    },
+    {
+      "experimentId": "framework130x2v47s243-sonnet55-main128k2-58-4ef3146d8d6b",
+      "name": "framework130x2v47s243-sonnet55-main128k2-58",
+      "kind": "selected",
+      "group": "ch8-main-set",
+      "groups": [
+        "ch8-main-set"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "c9854e3e57ef3f7511a9c1966b14164047871430",
+      "resultManifestSha256": "65a23ace0115b4f7bcd198d3a676971b746da8234db4c837c46e166312ec4498",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 233,
+      "notEvaluable": 0,
+      "rawBytes": 95042923,
+      "size": 5972292,
+      "parts": [
+        "ch8-main-set/framework130x2v47s243-sonnet55-main128k2-58-4ef3146d8d6b.tar.zst"
+      ],
+      "sha256": "f2895ced62f5c177e23bf0e1c1a58fb1f36d0271a0a1320f3c97f9b477705001"
+    },
+    {
+      "experimentId": "framework130x2v47s243-qwen38-27b-main-28-b1e794272cbb",
+      "name": "framework130x2v47s243-qwen38-27b-main-28",
+      "kind": "selected",
+      "group": "ch8-main-set",
+      "groups": [
+        "ch8-main-set"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "8856d96cc3ab267486add6c3112c25baf1298090",
+      "resultManifestSha256": "3a9277b199ba538a8707a18b32035196312008ac41b4157225f756cc0a8aab91",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 224,
+      "notEvaluable": 1,
+      "rawBytes": 193023248,
+      "size": 9701986,
+      "parts": [
+        "ch8-main-set/framework130x2v47s243-qwen38-27b-main-28-b1e794272cbb.tar.zst"
+      ],
+      "sha256": "17fb6dea4474ce2217758faeef84a82e535f70a3f2cac303b4285139671e1cf1"
+    },
+    {
+      "experimentId": "framework130x2v47s243-qwen38-27b-main2-31-60d5bdbfd1d0",
+      "name": "framework130x2v47s243-qwen38-27b-main2-31",
+      "kind": "selected",
+      "group": "ch8-main-set",
+      "groups": [
+        "ch8-main-set"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "8856d96cc3ab267486add6c3112c25baf1298090",
+      "resultManifestSha256": "5fe77de6788320969e19e05ede4e1d845d604ee251c73069bb592f2a9afd30fa",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 222,
+      "notEvaluable": 1,
+      "rawBytes": 146814308,
+      "size": 9732069,
+      "parts": [
+        "ch8-main-set/framework130x2v47s243-qwen38-27b-main2-31-60d5bdbfd1d0.tar.zst"
+      ],
+      "sha256": "4cc2611615ad1424984e591190f0964db5674a20e66fb00c41cb83d6ef573128"
+    },
+    {
+      "experimentId": "framework130x2v47s243-qwen36-27b-main-32-20a17ad60de0",
+      "name": "framework130x2v47s243-qwen36-27b-main-32",
+      "kind": "selected",
+      "group": "ch8-main-set",
+      "groups": [
+        "ch8-main-set"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "8856d96cc3ab267486add6c3112c25baf1298090",
+      "resultManifestSha256": "6469e47a4e6f81809a69c179fdc905b3058b59403e30c08e633e670c9800cf90",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 188,
+      "notEvaluable": 2,
+      "rawBytes": 198771447,
+      "size": 11956431,
+      "parts": [
+        "ch8-main-set/framework130x2v47s243-qwen36-27b-main-32-20a17ad60de0.tar.zst"
+      ],
+      "sha256": "cce233e3e957de665e6f1aacd0fe4462094859d84b604faa1ffad5e1075c4476"
+    },
+    {
+      "experimentId": "framework130x2v47s243-qwen36-27b-main2-33-a0c99b77de51",
+      "name": "framework130x2v47s243-qwen36-27b-main2-33",
+      "kind": "selected",
+      "group": "ch8-main-set",
+      "groups": [
+        "ch8-main-set"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "8856d96cc3ab267486add6c3112c25baf1298090",
+      "resultManifestSha256": "19ae622b0565163b6848bf049485b9c929053a39de41b09d8b29d22c51ca1246",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 189,
+      "notEvaluable": 3,
+      "rawBytes": 196712576,
+      "size": 11569625,
+      "parts": [
+        "ch8-main-set/framework130x2v47s243-qwen36-27b-main2-33-a0c99b77de51.tar.zst"
+      ],
+      "sha256": "ea968746fa209a7c76adecde0df725542056991b084e3c9675d1af78b11746a8"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt61sol-main-nachlauf-26-dd4dc873ff4c",
+      "name": "framework130x2v47s243-gpt61sol-main-nachlauf-26",
+      "kind": "replacement",
+      "group": "ch8-main-set",
+      "groups": [
+        "ch8-main-set"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "8856d96cc3ab267486add6c3112c25baf1298090",
+      "resultManifestSha256": "da88dbabafbe2227b601f8fe746d7fda60732e593d4a28c9162e90d65fd5c803",
+      "runs": 1,
+      "tasks": 1,
+      "passed": 1,
+      "notEvaluable": 0,
+      "rawBytes": 177219,
+      "size": 20306,
+      "parts": [
+        "ch8-main-set/framework130x2v47s243-gpt61sol-main-nachlauf-26-dd4dc873ff4c.tar.zst"
+      ],
+      "sha256": "dc75b00a3836261804a490fcd7510fac9eb916b9914cc320996df8f63edc6970"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt61sol-main2-nachlauf-27-3441ce3a2e6a",
+      "name": "framework130x2v47s243-gpt61sol-main2-nachlauf-27",
+      "kind": "replacement",
+      "group": "ch8-main-set",
+      "groups": [
+        "ch8-main-set"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "8856d96cc3ab267486add6c3112c25baf1298090",
+      "resultManifestSha256": "08ec000e6b80b953bbbd097a4ef63d1c6e3b03daf6194549635a67c7475c31f2",
+      "runs": 1,
+      "tasks": 1,
+      "passed": 1,
+      "notEvaluable": 0,
+      "rawBytes": 1069646,
+      "size": 62615,
+      "parts": [
+        "ch8-main-set/framework130x2v47s243-gpt61sol-main2-nachlauf-27-3441ce3a2e6a.tar.zst"
+      ],
+      "sha256": "c09be8f844c90a2308d34cb71ecd7cf68d20ddee0737fc5b88f20feaf2ca07bb"
+    },
+    {
+      "experimentId": "framework130x2v47s243-haiku55-main-nachlauf-25-96b2b646e8cf",
+      "name": "framework130x2v47s243-haiku55-main-nachlauf-25",
+      "kind": "replacement",
+      "group": "ch8-main-set",
+      "groups": [
+        "ch8-main-set"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "8856d96cc3ab267486add6c3112c25baf1298090",
+      "resultManifestSha256": "58567ff042fd8460c747c0c9a62b9dfee32f28de8ff607a5f20c4b6efeb23373",
+      "runs": 1,
+      "tasks": 1,
+      "passed": 0,
+      "notEvaluable": 0,
+      "rawBytes": 1066490,
+      "size": 50124,
+      "parts": [
+        "ch8-main-set/framework130x2v47s243-haiku55-main-nachlauf-25-96b2b646e8cf.tar.zst"
+      ],
+      "sha256": "6aeef0027826ab0a217782c75f403683f5b9af238d6c5263518f01b5cee3bbeb"
+    },
+    {
+      "experimentId": "frameworkschwer164v34-gpt56luna-main-42-cf17ebefb93c",
+      "name": "frameworkschwer164v34-gpt56luna-main-42",
+      "kind": "selected",
+      "group": "ch8-hard-set",
+      "groups": [
+        "ch8-hard-set"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.4",
+      "status": "success",
+      "harnessGitSha": "c00d58785fa2a20ac42069ff6392e44886a88b5c",
+      "resultManifestSha256": "b854a2b36802e8c4d770baf6ad2707083fd7d590f83a504fa680506c6cd72542",
+      "runs": 164,
+      "tasks": 164,
+      "passed": 133,
+      "notEvaluable": 0,
+      "rawBytes": 254408251,
+      "size": 6988438,
+      "parts": [
+        "ch8-hard-set/frameworkschwer164v34-gpt56luna-main-42-cf17ebefb93c.tar.zst"
+      ],
+      "sha256": "6a89658a204dd38a48b7f81e70141aecdf1b55be443c9adba03bd3d3545d661f"
+    },
+    {
+      "experimentId": "frameworkschwer164v34-gpt56luna-main2-43-170d8e53d930",
+      "name": "frameworkschwer164v34-gpt56luna-main2-43",
+      "kind": "selected",
+      "group": "ch8-hard-set",
+      "groups": [
+        "ch8-hard-set"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.4",
+      "status": "success",
+      "harnessGitSha": "c00d58785fa2a20ac42069ff6392e44886a88b5c",
+      "resultManifestSha256": "77a87eb38cf728d3c58922152d4db3678068835d3a3106b4a0c679fbb9e73bf7",
+      "runs": 164,
+      "tasks": 164,
+      "passed": 135,
+      "notEvaluable": 0,
+      "rawBytes": 211913683,
+      "size": 6952256,
+      "parts": [
+        "ch8-hard-set/frameworkschwer164v34-gpt56luna-main2-43-170d8e53d930.tar.zst"
+      ],
+      "sha256": "c91c2eda50232d87ff184279da92bba99f1e21be6419c985b446e7edacc3b275"
+    },
+    {
+      "experimentId": "frameworkschwer164v34-gpt61sol-main-46-76518c12063c",
+      "name": "frameworkschwer164v34-gpt61sol-main-46",
+      "kind": "selected",
+      "group": "ch8-hard-set",
+      "groups": [
+        "ch8-hard-set"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.4",
+      "status": "success",
+      "harnessGitSha": "c00d58785fa2a20ac42069ff6392e44886a88b5c",
+      "resultManifestSha256": "031dfb654985f505917dafa5416daff7300b9baca850546c738e31dbe7e4291d",
+      "runs": 164,
+      "tasks": 164,
+      "passed": 149,
+      "notEvaluable": 1,
+      "rawBytes": 148631101,
+      "size": 6879697,
+      "parts": [
+        "ch8-hard-set/frameworkschwer164v34-gpt61sol-main-46-76518c12063c.tar.zst"
+      ],
+      "sha256": "936c5a3d95bc5f6468c6a588119abe13e1376704ae030900e1be6361e1c65760"
+    },
+    {
+      "experimentId": "frameworkschwer164v34-gpt61sol-main2-47-d7e4bd6968c9",
+      "name": "frameworkschwer164v34-gpt61sol-main2-47",
+      "kind": "selected",
+      "group": "ch8-hard-set",
+      "groups": [
+        "ch8-hard-set"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.4",
+      "status": "success",
+      "harnessGitSha": "c00d58785fa2a20ac42069ff6392e44886a88b5c",
+      "resultManifestSha256": "ff2c56862023479c7ae02208cea38fa17784e392d5023c738198413e1dff4823",
+      "runs": 164,
+      "tasks": 164,
+      "passed": 148,
+      "notEvaluable": 0,
+      "rawBytes": 141787513,
+      "size": 6890505,
+      "parts": [
+        "ch8-hard-set/frameworkschwer164v34-gpt61sol-main2-47-d7e4bd6968c9.tar.zst"
+      ],
+      "sha256": "6c329b72d863715d3cab4ef6e366022fb0ab6282c7f1775529f43178433d818f"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-haiku55-main128k-60-83bef75474be",
+      "name": "frameworkschwer164v35s153-haiku55-main128k-60",
+      "kind": "selected",
+      "group": "ch8-hard-set",
+      "groups": [
+        "ch8-hard-set"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "e0ce05b7ee8b50d6916b597b2b38e7a6a52ab667",
+      "resultManifestSha256": "23a2b2e8505b0e1a673912da594eaaca9d3b1277429307b64045dd42a0b69083",
+      "runs": 153,
+      "tasks": 153,
+      "passed": 131,
+      "notEvaluable": 0,
+      "rawBytes": 120290441,
+      "size": 6494214,
+      "parts": [
+        "ch8-hard-set/frameworkschwer164v35s153-haiku55-main128k-60-83bef75474be.tar.zst"
+      ],
+      "sha256": "ce91b3104ea6bb331fc415ecbe29e3345e40f9e7a1c55dc17f37227c5eb0a584"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-haiku55-main128k2-61-bc8d6e048101",
+      "name": "frameworkschwer164v35s153-haiku55-main128k2-61",
+      "kind": "selected",
+      "group": "ch8-hard-set",
+      "groups": [
+        "ch8-hard-set"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "54544d66cadb4bdf3ca35f448aa46d71042388fa",
+      "resultManifestSha256": "f155de0ea5d88a75487b22af8fd6d6c99ca91ca434dbe24719b4246787891564",
+      "runs": 153,
+      "tasks": 153,
+      "passed": 129,
+      "notEvaluable": 1,
+      "rawBytes": 122328818,
+      "size": 6524283,
+      "parts": [
+        "ch8-hard-set/frameworkschwer164v35s153-haiku55-main128k2-61-bc8d6e048101.tar.zst"
+      ],
+      "sha256": "e9787f483dd16bac55a73da5ca467d6ad81e052bf7413ee0afeaae3901937b1d"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-sonnet55-main128k-55-c8cd3b0feb3f",
+      "name": "frameworkschwer164v35s153-sonnet55-main128k-55",
+      "kind": "selected",
+      "group": "ch8-hard-set",
+      "groups": [
+        "ch8-hard-set"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "457f9c3753349011faeaabb067b9a0eb34bb28c5",
+      "resultManifestSha256": "eff653dd872ceac28f194cf3d034fedbb58dd84484e8cc82e792c000e02b2aa0",
+      "runs": 153,
+      "tasks": 153,
+      "passed": 153,
+      "notEvaluable": 0,
+      "rawBytes": 112933248,
+      "size": 6192754,
+      "parts": [
+        "ch8-hard-set/frameworkschwer164v35s153-sonnet55-main128k-55-c8cd3b0feb3f.tar.zst"
+      ],
+      "sha256": "12c0814abb17aa4b0c6a58e04c5d6a720b3d38f8725d469408b6781908011318"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-sonnet55-main128k2-97-44c759a74860",
+      "name": "frameworkschwer164v35s153-sonnet55-main128k2-97",
+      "kind": "selected",
+      "group": "ch8-hard-set",
+      "groups": [
+        "ch8-hard-set"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "c9854e3e57ef3f7511a9c1966b14164047871430",
+      "resultManifestSha256": "591d5f33aa0f51907e2f6a21b2d0874e37a67382663308a24b0b4efce60cf803",
+      "runs": 153,
+      "tasks": 153,
+      "passed": 153,
+      "notEvaluable": 0,
+      "rawBytes": 115513117,
+      "size": 6621862,
+      "parts": [
+        "ch8-hard-set/frameworkschwer164v35s153-sonnet55-main128k2-97-44c759a74860.tar.zst"
+      ],
+      "sha256": "4b293f73f145f515f7df5dcac9eb8c2972c5523b3f5bcf42d707c468e52122b7"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-qwen38-27b-main-56-5011375a464d",
+      "name": "frameworkschwer164v35s153-qwen38-27b-main-56",
+      "kind": "selected",
+      "group": "ch8-hard-set",
+      "groups": [
+        "ch8-hard-set"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "500eaa0959312edc3b5354600c56875c19aa3f9d",
+      "resultManifestSha256": "7ba366cb83adabfc0ee790a12b0c53c4bda5b2c010791560b2af6b0767492a35",
+      "runs": 153,
+      "tasks": 153,
+      "passed": 142,
+      "notEvaluable": 1,
+      "rawBytes": 179338636,
+      "size": 9851770,
+      "parts": [
+        "ch8-hard-set/frameworkschwer164v35s153-qwen38-27b-main-56-5011375a464d.tar.zst"
+      ],
+      "sha256": "fda4f913a72e9ab8d6df7d02df4adebfb07f2db9e0905d5ce8ae38aca63d19b4"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-qwen38-27b-main2-57-f73b55292ed8",
+      "name": "frameworkschwer164v35s153-qwen38-27b-main2-57",
+      "kind": "selected",
+      "group": "ch8-hard-set",
+      "groups": [
+        "ch8-hard-set"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "500eaa0959312edc3b5354600c56875c19aa3f9d",
+      "resultManifestSha256": "a4d052d4d328a01afb1bde54c22c587457d0bd50c4cc8af1e5e89a9c2a4faf53",
+      "runs": 153,
+      "tasks": 153,
+      "passed": 142,
+      "notEvaluable": 2,
+      "rawBytes": 184416148,
+      "size": 9905006,
+      "parts": [
+        "ch8-hard-set/frameworkschwer164v35s153-qwen38-27b-main2-57-f73b55292ed8.tar.zst"
+      ],
+      "sha256": "a00d7f60cf64c281f90964c846bda8e68d4a9a388375a15630b75a54a1626f2c"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-qwen36-27b-main-58-0a61d9458827",
+      "name": "frameworkschwer164v35s153-qwen36-27b-main-58",
+      "kind": "selected",
+      "group": "ch8-hard-set",
+      "groups": [
+        "ch8-hard-set"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "500eaa0959312edc3b5354600c56875c19aa3f9d",
+      "resultManifestSha256": "df67a61b0b2e95e1b33e5e2f5a93cca6a187bf2e4bac1f0a9295c9e62a7fac3e",
+      "runs": 153,
+      "tasks": 153,
+      "passed": 108,
+      "notEvaluable": 5,
+      "rawBytes": 212374746,
+      "size": 10979579,
+      "parts": [
+        "ch8-hard-set/frameworkschwer164v35s153-qwen36-27b-main-58-0a61d9458827.tar.zst"
+      ],
+      "sha256": "3f86671760cad375f78a488259f89706fc16ce752f951dac08aac46a000141d4"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-qwen36-27b-main2-59-0a1430225f08",
+      "name": "frameworkschwer164v35s153-qwen36-27b-main2-59",
+      "kind": "selected",
+      "group": "ch8-hard-set",
+      "groups": [
+        "ch8-hard-set"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "500eaa0959312edc3b5354600c56875c19aa3f9d",
+      "resultManifestSha256": "a3307d0655b0911323a1bb81f9b754a6af06cbe761b81a7f5dbdc5986486c8e0",
+      "runs": 153,
+      "tasks": 153,
+      "passed": 106,
+      "notEvaluable": 6,
+      "rawBytes": 281524290,
+      "size": 11102448,
+      "parts": [
+        "ch8-hard-set/frameworkschwer164v35s153-qwen36-27b-main2-59-0a1430225f08.tar.zst"
+      ],
+      "sha256": "a37b3660087428bdebbfb677e99e3812f41eafa7ac4ee815fdb5311ddc22afb9"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-gpt56luna-main3-63-0e0043832ad5",
+      "name": "frameworkschwer164v35s153-gpt56luna-main3-63",
+      "kind": "selected",
+      "group": "ch8-hard-set",
+      "groups": [
+        "ch8-hard-set"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "15216f8ef304495f01b2aaa56242f61286c29697a345e49526c1949e7fc5ec4e",
+      "runs": 153,
+      "tasks": 153,
+      "passed": 128,
+      "notEvaluable": 0,
+      "rawBytes": 136468868,
+      "size": 6373600,
+      "parts": [
+        "ch8-hard-set/frameworkschwer164v35s153-gpt56luna-main3-63-0e0043832ad5.tar.zst"
+      ],
+      "sha256": "1c72695bf0e890212dc480a67c4dc390771b6bfc439cd9cacb11df0652ba2149"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-gpt6luna-main3-64-cbb1889076a2",
+      "name": "frameworkschwer164v35s153-gpt6luna-main3-64",
+      "kind": "selected",
+      "group": "ch8-hard-set",
+      "groups": [
+        "ch8-hard-set"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "16bf4ca222ed26b5854042a15eef0cdfee0e6511ef8b4e85217aebefa5397411",
+      "runs": 153,
+      "tasks": 153,
+      "passed": 133,
+      "notEvaluable": 0,
+      "rawBytes": 152239455,
+      "size": 6340177,
+      "parts": [
+        "ch8-hard-set/frameworkschwer164v35s153-gpt6luna-main3-64-cbb1889076a2.tar.zst"
+      ],
+      "sha256": "622c2c8dd09d8202ed19180ea90ff622408eeeadc481e631ff807e0e72ba8af3"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-gpt61sol-main3-65-e05ce598d80e",
+      "name": "frameworkschwer164v35s153-gpt61sol-main3-65",
+      "kind": "selected",
+      "group": "ch8-hard-set",
+      "groups": [
+        "ch8-hard-set"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "c658e5a7002f09de164b23ed8b1b71d456ede8075fbc99aa0e06df10d32c2e3c",
+      "runs": 153,
+      "tasks": 153,
+      "passed": 152,
+      "notEvaluable": 0,
+      "rawBytes": 112175906,
+      "size": 6258270,
+      "parts": [
+        "ch8-hard-set/frameworkschwer164v35s153-gpt61sol-main3-65-e05ce598d80e.tar.zst"
+      ],
+      "sha256": "2acd9d7d45fd88ec1170d10161b1d8f6a1db5512438d70d6960dccce982ef91a"
+    },
+    {
+      "experimentId": "frameworkschwer164v34-gpt61sol-main-nachlauf-48-261e3d7ab080",
+      "name": "frameworkschwer164v34-gpt61sol-main-nachlauf-48",
+      "kind": "replacement",
+      "group": "ch8-hard-set",
+      "groups": [
+        "ch8-hard-set"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.4",
+      "status": "success",
+      "harnessGitSha": "df5d8897821b42ba7712bd0923e1ccb5ac66f536",
+      "resultManifestSha256": "a25b38106be245e88d6b709d61861a0513ae2ed4c0c6f02f50f5ce778aada986",
+      "runs": 1,
+      "tasks": 1,
+      "passed": 0,
+      "notEvaluable": 0,
+      "rawBytes": 1786570,
+      "size": 82198,
+      "parts": [
+        "ch8-hard-set/frameworkschwer164v34-gpt61sol-main-nachlauf-48-261e3d7ab080.tar.zst"
+      ],
+      "sha256": "a31d8a42b1f6de7a0ca95674f22488c4483d1a2a791d5e6a00ddb241e300c31a"
+    },
+    {
+      "experimentId": "frameworkschwer164v35-gpt56luna-main-nachlauf-49-4f0beaa3e1ae",
+      "name": "frameworkschwer164v35-gpt56luna-main-nachlauf-49",
+      "kind": "replacement",
+      "group": "ch8-hard-set",
+      "groups": [
+        "ch8-hard-set"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "500eaa0959312edc3b5354600c56875c19aa3f9d",
+      "resultManifestSha256": "31eaa24571985fdc260fc48f767ae79323c2ab82d82d0436a973b05e3c6b2ef0",
+      "runs": 7,
+      "tasks": 7,
+      "passed": 5,
+      "notEvaluable": 0,
+      "rawBytes": 6741489,
+      "size": 309082,
+      "parts": [
+        "ch8-hard-set/frameworkschwer164v35-gpt56luna-main-nachlauf-49-4f0beaa3e1ae.tar.zst"
+      ],
+      "sha256": "356758267d01b3780bd0e79eff4037ab3118e227c2b4c22ff7979e3d9fe547a5"
+    },
+    {
+      "experimentId": "frameworkschwer164v35-gpt56luna-main2-nachlauf-50-597ac639971f",
+      "name": "frameworkschwer164v35-gpt56luna-main2-nachlauf-50",
+      "kind": "replacement",
+      "group": "ch8-hard-set",
+      "groups": [
+        "ch8-hard-set"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "500eaa0959312edc3b5354600c56875c19aa3f9d",
+      "resultManifestSha256": "da396c86f8ffaebbbf6b6af748bc9c0b81e599a6956d909f9ed75d3ed08e29dc",
+      "runs": 7,
+      "tasks": 7,
+      "passed": 7,
+      "notEvaluable": 0,
+      "rawBytes": 5849440,
+      "size": 287160,
+      "parts": [
+        "ch8-hard-set/frameworkschwer164v35-gpt56luna-main2-nachlauf-50-597ac639971f.tar.zst"
+      ],
+      "sha256": "a0810c0b3e540b853b181e4e12297027f1281c5bcbfd646c60f6a56f3fefee2b"
+    },
+    {
+      "experimentId": "frameworkschwer164v35-gpt61sol-main-nachlauf-51-d20e0a51b382",
+      "name": "frameworkschwer164v35-gpt61sol-main-nachlauf-51",
+      "kind": "replacement",
+      "group": "ch8-hard-set",
+      "groups": [
+        "ch8-hard-set"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "500eaa0959312edc3b5354600c56875c19aa3f9d",
+      "resultManifestSha256": "bca2be69e6917937d2faf7dea7e97ddf9f11be81735fd65d7633c882d2e37334",
+      "runs": 7,
+      "tasks": 7,
+      "passed": 7,
+      "notEvaluable": 0,
+      "rawBytes": 5498031,
+      "size": 310529,
+      "parts": [
+        "ch8-hard-set/frameworkschwer164v35-gpt61sol-main-nachlauf-51-d20e0a51b382.tar.zst"
+      ],
+      "sha256": "9ffab491e9ce51a9aabb1bff70c39cae4a679582eda4a8d34c48594cbfb4e213"
+    },
+    {
+      "experimentId": "frameworkschwer164v35-gpt61sol-main2-nachlauf-52-105ef9f5d6c6",
+      "name": "frameworkschwer164v35-gpt61sol-main2-nachlauf-52",
+      "kind": "replacement",
+      "group": "ch8-hard-set",
+      "groups": [
+        "ch8-hard-set"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "500eaa0959312edc3b5354600c56875c19aa3f9d",
+      "resultManifestSha256": "451ead4ece0a0bd8128b1e67093d75eb53a74e9b2bb6911e2e221025e338f0de",
+      "runs": 7,
+      "tasks": 7,
+      "passed": 7,
+      "notEvaluable": 0,
+      "rawBytes": 5561057,
+      "size": 318706,
+      "parts": [
+        "ch8-hard-set/frameworkschwer164v35-gpt61sol-main2-nachlauf-52-105ef9f5d6c6.tar.zst"
+      ],
+      "sha256": "d352dbbddc131b8549579565cec4aa48109c2b8ac938118b596c9426012f4ee3"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-haiku55-main128k2-nachlauf-62-7c9f735961d6",
+      "name": "frameworkschwer164v35s153-haiku55-main128k2-nachlauf-62",
+      "kind": "replacement",
+      "group": "ch8-hard-set",
+      "groups": [
+        "ch8-hard-set"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "b1ec13794abdb9660c537c502e10899b678392de",
+      "resultManifestSha256": "d7e00da5b7533874afd863cc3fc0d770ae85b0539f72ca06220efe330518f271",
+      "runs": 1,
+      "tasks": 1,
+      "passed": 1,
+      "notEvaluable": 0,
+      "rawBytes": 307505,
+      "size": 30372,
+      "parts": [
+        "ch8-hard-set/frameworkschwer164v35s153-haiku55-main128k2-nachlauf-62-7c9f735961d6.tar.zst"
+      ],
+      "sha256": "3ae45797564081b57b3845c6ae8b4a351fa0032fcd650608bc3a99fe49458f8b"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt6luna-ablref-40-08766db60900",
+      "name": "framework130x2v47s243-gpt6luna-ablref-40",
+      "kind": "selected",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "7e1a1485addac60ff4f25c07ddeef45c45ddbacc3f4bf9acdaa47805237f4d46",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 213,
+      "notEvaluable": 1,
+      "rawBytes": 113155050,
+      "size": 5747560,
+      "parts": [
+        "ch8-ablation/framework130x2v47s243-gpt6luna-ablref-40-08766db60900.tar.zst"
+      ],
+      "sha256": "071ea8b4705b45ac0d5ef7bdcaff2a15f444779421a6ac9c9cbbb889ba7ba9a9"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt6luna-abltest-41-fee17f22e95d",
+      "name": "framework130x2v47s243-gpt6luna-abltest-41",
+      "kind": "selected",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "a90cf581e73f1448cc2d388c9a7c103c5f6d9202b9a581b2d0316e3b86f2d63f",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 180,
+      "notEvaluable": 0,
+      "rawBytes": 158994992,
+      "size": 6125816,
+      "parts": [
+        "ch8-ablation/framework130x2v47s243-gpt6luna-abltest-41-fee17f22e95d.tar.zst"
+      ],
+      "sha256": "2d0d915a6fa973f21a323704e78ab041a5ff91ecdcf096f25b0343406bf3a7cb"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt6luna-abltest2-44-e9829c07838f",
+      "name": "framework130x2v47s243-gpt6luna-abltest2-44",
+      "kind": "selected",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "d11384298cf86ef2584d8a1ed0a51f8c7fc92716730de133a92f01ee768f3e09",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 184,
+      "notEvaluable": 0,
+      "rawBytes": 141131940,
+      "size": 6089005,
+      "parts": [
+        "ch8-ablation/framework130x2v47s243-gpt6luna-abltest2-44-e9829c07838f.tar.zst"
+      ],
+      "sha256": "0d863863eb90a4d30ea6ff06bf5bad57848a880fef76e66c1d35f275bba7c348"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt6luna-abltest3-47-70b9f084f62b",
+      "name": "framework130x2v47s243-gpt6luna-abltest3-47",
+      "kind": "selected",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "8759a6f47950729c3ebfea7d7704ef87276ca2ffed0d54834624b5526212860d",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 183,
+      "notEvaluable": 0,
+      "rawBytes": 148108013,
+      "size": 6116937,
+      "parts": [
+        "ch8-ablation/framework130x2v47s243-gpt6luna-abltest3-47-70b9f084f62b.tar.zst"
+      ],
+      "sha256": "fb945c92be5aa7e40f0c50ad668a7634d58dfe7658a406cd39593f1e4acc5092"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt6luna-ablthink-42-ca0e45993ac0",
+      "name": "framework130x2v47s243-gpt6luna-ablthink-42",
+      "kind": "selected",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "3b476c78e7891155bfbd5ff9df825c8f39b92ce56c250eb7bded0bfc26ec7109",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 193,
+      "notEvaluable": 2,
+      "rawBytes": 126251530,
+      "size": 5990654,
+      "parts": [
+        "ch8-ablation/framework130x2v47s243-gpt6luna-ablthink-42-ca0e45993ac0.tar.zst"
+      ],
+      "sha256": "f139166023751411840371e3bb7abab3399547ddba23b47176811cc52a93e602"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt6luna-ablthink2-45-c219b467e666",
+      "name": "framework130x2v47s243-gpt6luna-ablthink2-45",
+      "kind": "selected",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "5e8bf801c867421b9b5c2fa16bef4cfb2ad0d89fea87e099a0d8ac60e4b91f3f",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 192,
+      "notEvaluable": 0,
+      "rawBytes": 131554084,
+      "size": 6033845,
+      "parts": [
+        "ch8-ablation/framework130x2v47s243-gpt6luna-ablthink2-45-c219b467e666.tar.zst"
+      ],
+      "sha256": "2d004fffa8d6252349cb6f4f77f2bf748aac55ba19eae0006fea4b4651bc0be6"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt6luna-ablthink3-48-10524e1283cb",
+      "name": "framework130x2v47s243-gpt6luna-ablthink3-48",
+      "kind": "selected",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "17cf020ec8ee42b878e8fcb261e4f1f3af8cee547903395b50df03402fae8379",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 192,
+      "notEvaluable": 0,
+      "rawBytes": 137001511,
+      "size": 5984153,
+      "parts": [
+        "ch8-ablation/framework130x2v47s243-gpt6luna-ablthink3-48-10524e1283cb.tar.zst"
+      ],
+      "sha256": "aad155d24b15ca887ae3993156a179da4d931ce3c876f34ad5a345fefdf38492"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt6luna-ablbase-43-d72be35e921b",
+      "name": "framework130x2v47s243-gpt6luna-ablbase-43",
+      "kind": "selected",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "a344b71fb7fa317efce9942de961813be15b0500906fe99f11b3d8aed0bf2dd3",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 165,
+      "notEvaluable": 1,
+      "rawBytes": 215849741,
+      "size": 6339696,
+      "parts": [
+        "ch8-ablation/framework130x2v47s243-gpt6luna-ablbase-43-d72be35e921b.tar.zst"
+      ],
+      "sha256": "72e6117d64ff1df1acdcbce02b9933ec0e9115a2a46acc172dd15cb20de7eef8"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt6luna-ablbase2-46-5134e4f1fe67",
+      "name": "framework130x2v47s243-gpt6luna-ablbase2-46",
+      "kind": "selected",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "e913d524cbc48e10f63e9e2e10c141e17e4d48d898542fbcd904879f33d8fffa",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 168,
+      "notEvaluable": 2,
+      "rawBytes": 161872146,
+      "size": 6253477,
+      "parts": [
+        "ch8-ablation/framework130x2v47s243-gpt6luna-ablbase2-46-5134e4f1fe67.tar.zst"
+      ],
+      "sha256": "4b06b74e20aa873a047557e86bf8b7ec1f324180a0287c4cf6107e64269e75f9"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt6luna-ablbase3-49-73181ef5911f",
+      "name": "framework130x2v47s243-gpt6luna-ablbase3-49",
+      "kind": "selected",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "cc3c6bdc25e23ecf11ed99e43ed24449e91c1eb447fa40ea56fa63044b036d5f",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 165,
+      "notEvaluable": 0,
+      "rawBytes": 178962235,
+      "size": 6355416,
+      "parts": [
+        "ch8-ablation/framework130x2v47s243-gpt6luna-ablbase3-49-73181ef5911f.tar.zst"
+      ],
+      "sha256": "479210ea2ccc50061fb9668a2ea4c03b4a47287d77d4dbe513d246346d8db722"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt6luna-ablctx-54-6f219af8fbdd",
+      "name": "framework130x2v47s243-gpt6luna-ablctx-54",
+      "kind": "selected",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "fd88427ea007a53b84f47ea6854534ced861e8f483df1310e80fac8fc1f257ae",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 217,
+      "notEvaluable": 0,
+      "rawBytes": 113010714,
+      "size": 5731474,
+      "parts": [
+        "ch8-ablation/framework130x2v47s243-gpt6luna-ablctx-54-6f219af8fbdd.tar.zst"
+      ],
+      "sha256": "e340fb0a45e876edada0c32ac516bbece04b34b799efea016a0b61b391871ee0"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt6luna-ablctx2-55-116b264f5392",
+      "name": "framework130x2v47s243-gpt6luna-ablctx2-55",
+      "kind": "selected",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "c211a4bc9f08e2b1863aaf4a37c980e1f3e8a783eb13d2cdc2dd2962188c828a",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 221,
+      "notEvaluable": 0,
+      "rawBytes": 123220369,
+      "size": 5750315,
+      "parts": [
+        "ch8-ablation/framework130x2v47s243-gpt6luna-ablctx2-55-116b264f5392.tar.zst"
+      ],
+      "sha256": "eedde6fac1ac9b152daf1e2a64baa22b45a94bba1b10748b0815ae6d5cb65743"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt6luna-ablctx3-56-cf3207cbec1c",
+      "name": "framework130x2v47s243-gpt6luna-ablctx3-56",
+      "kind": "selected",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "213b16b219f98cbbdf5aad58745881c1a85f53c39f301c6e9a746ddbbdf7f191",
+      "runs": 243,
+      "tasks": 243,
+      "passed": 217,
+      "notEvaluable": 0,
+      "rawBytes": 125105485,
+      "size": 5706120,
+      "parts": [
+        "ch8-ablation/framework130x2v47s243-gpt6luna-ablctx3-56-cf3207cbec1c.tar.zst"
+      ],
+      "sha256": "64a0dd6c99a2abe64782968e10773c2bf7e5fcb284f10c1c2714e5b22c9cf71d"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-gpt6luna-ablref-66-e44116e7c34e",
+      "name": "frameworkschwer164v35s153-gpt6luna-ablref-66",
+      "kind": "selected",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "f164056fc80ca01cc2def8ce7a0515b62afe4fc5648d9cb8a52b88cc36ad11fe",
+      "runs": 153,
+      "tasks": 153,
+      "passed": 133,
+      "notEvaluable": 2,
+      "rawBytes": 133250501,
+      "size": 6226528,
+      "parts": [
+        "ch8-ablation/frameworkschwer164v35s153-gpt6luna-ablref-66-e44116e7c34e.tar.zst"
+      ],
+      "sha256": "b8372c6ce20f0d82c5ee5b99bf8ab6db77b21a4aed0bee418f3539ddb515fce6"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-gpt6luna-abltest-67-a456eb724531",
+      "name": "frameworkschwer164v35s153-gpt6luna-abltest-67",
+      "kind": "selected",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "d2a2ca66adf7d35b271dd42212268d8f284a03081b3e972eeb4b9aa1ded50f46",
+      "runs": 153,
+      "tasks": 153,
+      "passed": 96,
+      "notEvaluable": 1,
+      "rawBytes": 169129160,
+      "size": 6658056,
+      "parts": [
+        "ch8-ablation/frameworkschwer164v35s153-gpt6luna-abltest-67-a456eb724531.tar.zst"
+      ],
+      "sha256": "8c0f7f5c652a5dfe2a0f34160e0653ae343fb7ac41e414878aae21e132e8ada1"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-gpt6luna-abltest2-70-6a2ad1529e49",
+      "name": "frameworkschwer164v35s153-gpt6luna-abltest2-70",
+      "kind": "selected",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "fb0e70c7ef806501f13c5099f1e337f7014a9c3c5eb58101be6fe17af4aea411",
+      "runs": 153,
+      "tasks": 153,
+      "passed": 94,
+      "notEvaluable": 0,
+      "rawBytes": 178694719,
+      "size": 6660005,
+      "parts": [
+        "ch8-ablation/frameworkschwer164v35s153-gpt6luna-abltest2-70-6a2ad1529e49.tar.zst"
+      ],
+      "sha256": "e3e65d939960c2abb16e01a819a2b61adc8e0daff05ca92e0fa109dc317797fa"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-gpt6luna-abltest3-73-a01b695ba81f",
+      "name": "frameworkschwer164v35s153-gpt6luna-abltest3-73",
+      "kind": "selected",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "5f6fca53b3a9a4d333f5cb5f4c5622bb0d4fded8f3f24baf7aa972e056b87749",
+      "runs": 153,
+      "tasks": 153,
+      "passed": 101,
+      "notEvaluable": 0,
+      "rawBytes": 189357033,
+      "size": 6637061,
+      "parts": [
+        "ch8-ablation/frameworkschwer164v35s153-gpt6luna-abltest3-73-a01b695ba81f.tar.zst"
+      ],
+      "sha256": "013f3ba0880b02c3208b8570bea1f3347981a1c5f232d5035a75074d700c9a1f"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-gpt6luna-ablthink-68-0b22da2eef5d",
+      "name": "frameworkschwer164v35s153-gpt6luna-ablthink-68",
+      "kind": "selected",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "6433faeef8ae96cdd5f8c8ca6e8de761ee864a3ffe6547adf08e14869c3ef2f5",
+      "runs": 153,
+      "tasks": 153,
+      "passed": 109,
+      "notEvaluable": 1,
+      "rawBytes": 154561179,
+      "size": 6562182,
+      "parts": [
+        "ch8-ablation/frameworkschwer164v35s153-gpt6luna-ablthink-68-0b22da2eef5d.tar.zst"
+      ],
+      "sha256": "2a171799edd99a1a42df76bdb91451b9c9569e3a33ecd51a573cd6b95e87be3c"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-gpt6luna-ablthink2-71-e8d679b3f49a",
+      "name": "frameworkschwer164v35s153-gpt6luna-ablthink2-71",
+      "kind": "selected",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "45fb06ce1ff0dec3532263b16d295bd4164c1dac05fbfa75e1a31d4dacf8d523",
+      "runs": 153,
+      "tasks": 153,
+      "passed": 107,
+      "notEvaluable": 1,
+      "rawBytes": 165245863,
+      "size": 6633299,
+      "parts": [
+        "ch8-ablation/frameworkschwer164v35s153-gpt6luna-ablthink2-71-e8d679b3f49a.tar.zst"
+      ],
+      "sha256": "1ecce569511ad94b8b6e24225218690f1a51c2eb56da9a147fbed68014061238"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-gpt6luna-ablthink3-74-ca84efa37303",
+      "name": "frameworkschwer164v35s153-gpt6luna-ablthink3-74",
+      "kind": "selected",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "cfc8764d96d50ad267b17a335157fb1b88794fb554da6c0594b66bf90997bf61",
+      "runs": 153,
+      "tasks": 153,
+      "passed": 104,
+      "notEvaluable": 1,
+      "rawBytes": 166119688,
+      "size": 6639069,
+      "parts": [
+        "ch8-ablation/frameworkschwer164v35s153-gpt6luna-ablthink3-74-ca84efa37303.tar.zst"
+      ],
+      "sha256": "d91475291610db29dc29619daf73d5f024eae6a4fc8fb5d255af66a88360fef3"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-gpt6luna-ablbase-69-c15dce8eff15",
+      "name": "frameworkschwer164v35s153-gpt6luna-ablbase-69",
+      "kind": "selected",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "31e73a2f3b7117d8d93db67b65f725e3b8ff41854894f711cd8572c6a55e82c1",
+      "runs": 153,
+      "tasks": 153,
+      "passed": 39,
+      "notEvaluable": 59,
+      "rawBytes": 145779567,
+      "size": 5946895,
+      "parts": [
+        "ch8-ablation/frameworkschwer164v35s153-gpt6luna-ablbase-69-c15dce8eff15.tar.zst"
+      ],
+      "sha256": "59b0abc6a40fa50efaf02f5b56ca16579f0d3355981cb015ca5ced2afffe0348"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-gpt6luna-ablbase2-72-76f0b2be9193",
+      "name": "frameworkschwer164v35s153-gpt6luna-ablbase2-72",
+      "kind": "selected",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "77ab43a7fbcac9163018b457e3dbeb404407bb4e74448c620465f460fca50676",
+      "runs": 153,
+      "tasks": 153,
+      "passed": 74,
+      "notEvaluable": 0,
+      "rawBytes": 310829209,
+      "size": 7036240,
+      "parts": [
+        "ch8-ablation/frameworkschwer164v35s153-gpt6luna-ablbase2-72-76f0b2be9193.tar.zst"
+      ],
+      "sha256": "abffaf87dcae36e19859d2b2185f7b5c3140aeee1b5cae4c1f1c2742dc5040f6"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-gpt6luna-ablbase3-75-dad41ae83610",
+      "name": "frameworkschwer164v35s153-gpt6luna-ablbase3-75",
+      "kind": "selected",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "b9ad664e280a955c6bd019451d6371f9736cba965baad85751413ab642129588",
+      "runs": 153,
+      "tasks": 153,
+      "passed": 81,
+      "notEvaluable": 1,
+      "rawBytes": 179627417,
+      "size": 6886938,
+      "parts": [
+        "ch8-ablation/frameworkschwer164v35s153-gpt6luna-ablbase3-75-dad41ae83610.tar.zst"
+      ],
+      "sha256": "0491f9c31a1dc0a07266a4ec99ea31e9e8b4e1edddcf4302785b569268053c6e"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-gpt6luna-ablctx-84-05dec1573590",
+      "name": "frameworkschwer164v35s153-gpt6luna-ablctx-84",
+      "kind": "selected",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "2f429d9efb9b8be8843960af62cfa5fb8ba56927aaca2b2fdb63eec067e05625",
+      "runs": 153,
+      "tasks": 153,
+      "passed": 131,
+      "notEvaluable": 0,
+      "rawBytes": 132759975,
+      "size": 6309349,
+      "parts": [
+        "ch8-ablation/frameworkschwer164v35s153-gpt6luna-ablctx-84-05dec1573590.tar.zst"
+      ],
+      "sha256": "04624463e611fbe5252cce04c006773d680d87b256998252057ca417970ff861"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-gpt6luna-ablctx2-85-aead77a4ee0a",
+      "name": "frameworkschwer164v35s153-gpt6luna-ablctx2-85",
+      "kind": "selected",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "f4b8a10094be92089340a6d68f024c8dc03d52d4fad81c0e3a6ed8d75293afa2",
+      "runs": 153,
+      "tasks": 153,
+      "passed": 128,
+      "notEvaluable": 0,
+      "rawBytes": 136506028,
+      "size": 6344632,
+      "parts": [
+        "ch8-ablation/frameworkschwer164v35s153-gpt6luna-ablctx2-85-aead77a4ee0a.tar.zst"
+      ],
+      "sha256": "1cde1fa8dcaff5742d2dc887b4b8971ac5382c6995efe089022fd7125e77cf93"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-gpt6luna-ablctx3-86-88168acc1460",
+      "name": "frameworkschwer164v35s153-gpt6luna-ablctx3-86",
+      "kind": "selected",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "ff3b25652230b48c66945117e4d01c6c1eb2c8b8df56714b977c002e2f7d7ff0",
+      "runs": 153,
+      "tasks": 153,
+      "passed": 133,
+      "notEvaluable": 0,
+      "rawBytes": 151591982,
+      "size": 6342835,
+      "parts": [
+        "ch8-ablation/frameworkschwer164v35s153-gpt6luna-ablctx3-86-88168acc1460.tar.zst"
+      ],
+      "sha256": "1ffd392ad115a9eb65e3dcbfbeea37db56d69b9d4ed296927e11696f5236cf23"
+    },
+    {
+      "experimentId": "versionen187v7v2-gpt6luna-novis-24-a3c9894dfbe3",
+      "name": "versionen187v7v2-gpt6luna-novis-24",
+      "kind": "selected",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "versionen-v7-hauptmenge-20261015-v2",
+      "status": "success",
+      "harnessGitSha": "ce6be2589ad0e475deed600e6f12099c0dc52476",
+      "resultManifestSha256": "014df71352900c50c4755518544436f823429d5b132707d63e1729eb59783606",
+      "runs": 187,
+      "tasks": 187,
+      "passed": 159,
+      "notEvaluable": 1,
+      "rawBytes": 113364007,
+      "size": 4651030,
+      "parts": [
+        "ch8-ablation/versionen187v7v2-gpt6luna-novis-24-a3c9894dfbe3.tar.zst"
+      ],
+      "sha256": "4d3eaf0d827ea8c8d2fa5c127765241b977560ef756da4d51874eb39496da9f8"
+    },
+    {
+      "experimentId": "versionen187v7v2-gpt6luna-novis2-25-0adcd1978355",
+      "name": "versionen187v7v2-gpt6luna-novis2-25",
+      "kind": "selected",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "versionen-v7-hauptmenge-20261015-v2",
+      "status": "success",
+      "harnessGitSha": "ce6be2589ad0e475deed600e6f12099c0dc52476",
+      "resultManifestSha256": "07575deab3dea18e364d8d1be4f63ed726bc2013acfd285034962fcc8a9a388e",
+      "runs": 187,
+      "tasks": 187,
+      "passed": 155,
+      "notEvaluable": 0,
+      "rawBytes": 121588800,
+      "size": 4717800,
+      "parts": [
+        "ch8-ablation/versionen187v7v2-gpt6luna-novis2-25-0adcd1978355.tar.zst"
+      ],
+      "sha256": "37bd07c41fcfe058c6659382035b30c3978b5af7cdd630233e8be3c9e0b3eeb7"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-qwen38-27b-temp00-01-3fdc87194aa6",
+      "name": "framework130x2v47s65x2-qwen38-27b-temp00-01",
+      "kind": "selected",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "8856d96cc3ab267486add6c3112c25baf1298090",
+      "resultManifestSha256": "7eba0a2f8e814429650b70c559fd0793985fcdb7251b56f20e3b0e9c003e914c",
+      "runs": 122,
+      "tasks": 122,
+      "passed": 117,
+      "notEvaluable": 1,
+      "rawBytes": 79404193,
+      "size": 4487795,
+      "parts": [
+        "ch8-ablation/framework130x2v47s65x2-qwen38-27b-temp00-01-3fdc87194aa6.tar.zst"
+      ],
+      "sha256": "dde87e504c50373b7036632f9113dd30b79ebb16f47bce16bd02a99a6e3dd5f2"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-qwen38-27b-temp00r2-05-e937c2901b62",
+      "name": "framework130x2v47s65x2-qwen38-27b-temp00r2-05",
+      "kind": "selected",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "8856d96cc3ab267486add6c3112c25baf1298090",
+      "resultManifestSha256": "ee8976c40de9b7831f31a78c59318defba6cb6cfef6ab93bd4cafe1da877ce9a",
+      "runs": 122,
+      "tasks": 122,
+      "passed": 117,
+      "notEvaluable": 0,
+      "rawBytes": 63139785,
+      "size": 4483324,
+      "parts": [
+        "ch8-ablation/framework130x2v47s65x2-qwen38-27b-temp00r2-05-e937c2901b62.tar.zst"
+      ],
+      "sha256": "817e6984be754a62b8b66cf3c9e355bc7de210caeec5003a19762b8b9060cd67"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-qwen38-27b-temp03-02-ae08c348cc32",
+      "name": "framework130x2v47s65x2-qwen38-27b-temp03-02",
+      "kind": "selected",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "8856d96cc3ab267486add6c3112c25baf1298090",
+      "resultManifestSha256": "d6d9072ee3881b98f9ab7e380ea02a0ef6c01a62da9e6e97ed57bb08d37a7520",
+      "runs": 122,
+      "tasks": 122,
+      "passed": 115,
+      "notEvaluable": 0,
+      "rawBytes": 70468008,
+      "size": 4739278,
+      "parts": [
+        "ch8-ablation/framework130x2v47s65x2-qwen38-27b-temp03-02-ae08c348cc32.tar.zst"
+      ],
+      "sha256": "130d7a35e47df68e5b07a3bc77e3fcde798b36bd851d13a13cc9c95cad9b3b1e"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-qwen38-27b-temp03r2-06-d0a195844965",
+      "name": "framework130x2v47s65x2-qwen38-27b-temp03r2-06",
+      "kind": "selected",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "8856d96cc3ab267486add6c3112c25baf1298090",
+      "resultManifestSha256": "e618bb605d3a92dda7550bcf2314c95c7a40889edc56f57d729c5166b5502735",
+      "runs": 122,
+      "tasks": 122,
+      "passed": 113,
+      "notEvaluable": 1,
+      "rawBytes": 66952120,
+      "size": 4759373,
+      "parts": [
+        "ch8-ablation/framework130x2v47s65x2-qwen38-27b-temp03r2-06-d0a195844965.tar.zst"
+      ],
+      "sha256": "d00d407bc0d64629dbeb7f50f72dc310a35b1ffd388ef33bb29995a09bcda191"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-qwen38-27b-temp10-04-3447b40ff26c",
+      "name": "framework130x2v47s65x2-qwen38-27b-temp10-04",
+      "kind": "selected",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "8856d96cc3ab267486add6c3112c25baf1298090",
+      "resultManifestSha256": "cc29d601fca8e65567d4585f0c4a06676c3032012c819a0205dc8d48a9714253",
+      "runs": 122,
+      "tasks": 122,
+      "passed": 115,
+      "notEvaluable": 1,
+      "rawBytes": 74350576,
+      "size": 4834293,
+      "parts": [
+        "ch8-ablation/framework130x2v47s65x2-qwen38-27b-temp10-04-3447b40ff26c.tar.zst"
+      ],
+      "sha256": "bebdc6e736925737431b7dd301611cdddd2978ebdd1440d9685cf22142716c30"
+    },
+    {
+      "experimentId": "framework130x2v47s65x2-qwen38-27b-temp10r2-08-80f1a0f88527",
+      "name": "framework130x2v47s65x2-qwen38-27b-temp10r2-08",
+      "kind": "selected",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "8856d96cc3ab267486add6c3112c25baf1298090",
+      "resultManifestSha256": "e8731a9f5970fdf7db6a6a07fd66fa3c3b3cff62862b9bc0394d427ea7d520ce",
+      "runs": 122,
+      "tasks": 122,
+      "passed": 117,
+      "notEvaluable": 1,
+      "rawBytes": 64984728,
+      "size": 4505395,
+      "parts": [
+        "ch8-ablation/framework130x2v47s65x2-qwen38-27b-temp10r2-08-80f1a0f88527.tar.zst"
+      ],
+      "sha256": "1baca9fc590170b888696bb3ece30b260fce028f2f6fa9bef5a6921b0849937d"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt6luna-ablbase-nachlauf-51-d11c78732de8",
+      "name": "framework130x2v47s243-gpt6luna-ablbase-nachlauf-51",
+      "kind": "replacement",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "106f38a985a35bc312934618f30c96be916e8c5de161345df4b2fa9ccb91239c",
+      "runs": 1,
+      "tasks": 1,
+      "passed": 0,
+      "notEvaluable": 0,
+      "rawBytes": 785858,
+      "size": 29591,
+      "parts": [
+        "ch8-ablation/framework130x2v47s243-gpt6luna-ablbase-nachlauf-51-d11c78732de8.tar.zst"
+      ],
+      "sha256": "953b246a9a261635408364174c39924407bdaa3f89f1f026135f7ead6bfdba54"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt6luna-ablbase2-nachlauf-52-a39541da2f04",
+      "name": "framework130x2v47s243-gpt6luna-ablbase2-nachlauf-52",
+      "kind": "replacement",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "cfd731752b757f52fe7b36bf980d916baff5cc0df1f91eb65cc104667a0e29a9",
+      "runs": 2,
+      "tasks": 2,
+      "passed": 1,
+      "notEvaluable": 0,
+      "rawBytes": 2281815,
+      "size": 90646,
+      "parts": [
+        "ch8-ablation/framework130x2v47s243-gpt6luna-ablbase2-nachlauf-52-a39541da2f04.tar.zst"
+      ],
+      "sha256": "f9d0a587b1c457e28e77e5f9ed7078ad6e3eac07cadff3e0dab505fe2c9fb6d9"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt6luna-ablref-nachlauf-50-e54d8bbf204c",
+      "name": "framework130x2v47s243-gpt6luna-ablref-nachlauf-50",
+      "kind": "replacement",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "a205aa6811e53c12d51d27734e9ae8ea66cb27e05d9746c1316859f9fe9c00fc",
+      "runs": 1,
+      "tasks": 1,
+      "passed": 1,
+      "notEvaluable": 0,
+      "rawBytes": 465435,
+      "size": 31680,
+      "parts": [
+        "ch8-ablation/framework130x2v47s243-gpt6luna-ablref-nachlauf-50-e54d8bbf204c.tar.zst"
+      ],
+      "sha256": "9f97edb9322c61c4d931ad9abcd4d34e923db3bc773247f684c44c195371f85a"
+    },
+    {
+      "experimentId": "framework130x2v47s243-gpt6luna-ablthink-nachlauf-53-b51022d5535e",
+      "name": "framework130x2v47s243-gpt6luna-ablthink-nachlauf-53",
+      "kind": "replacement",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-130x2-20261008-v4.7",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "e790ca657cd87660b7a64b02419f492b0c49a0c259c98dabbe550324662a2ae9",
+      "runs": 2,
+      "tasks": 2,
+      "passed": 2,
+      "notEvaluable": 0,
+      "rawBytes": 839969,
+      "size": 49919,
+      "parts": [
+        "ch8-ablation/framework130x2v47s243-gpt6luna-ablthink-nachlauf-53-b51022d5535e.tar.zst"
+      ],
+      "sha256": "3942ecf28268061acf8eb18165604fc7f1bd38658c21d48e28cdbf337e684fcc"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-gpt6luna-ablbase-nachlauf-76-a1d95693e61f",
+      "name": "frameworkschwer164v35s153-gpt6luna-ablbase-nachlauf-76",
+      "kind": "replacement",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "2a7ba03b34b9bf2944d46e2967155bf19d91858ec458b372867fb352e7c03103",
+      "runs": 58,
+      "tasks": 58,
+      "passed": 35,
+      "notEvaluable": 0,
+      "rawBytes": 39551173,
+      "size": 1472927,
+      "parts": [
+        "ch8-ablation/frameworkschwer164v35s153-gpt6luna-ablbase-nachlauf-76-a1d95693e61f.tar.zst"
+      ],
+      "sha256": "6e0d4904fd87d108d367e1d1356c85630b62077b1bb4580fa263342ff82c4256"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-gpt6luna-ablbase-nachlauf2-77-fffe1c8e7c73",
+      "name": "frameworkschwer164v35s153-gpt6luna-ablbase-nachlauf2-77",
+      "kind": "replacement",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "ae6c2dda5a7fc4c0e84fc77f24a64165c8ed4d45bbc6dfb96f8f4781e6bc91bc",
+      "runs": 1,
+      "tasks": 1,
+      "passed": 0,
+      "notEvaluable": 0,
+      "rawBytes": 7611571,
+      "size": 78221,
+      "parts": [
+        "ch8-ablation/frameworkschwer164v35s153-gpt6luna-ablbase-nachlauf2-77-fffe1c8e7c73.tar.zst"
+      ],
+      "sha256": "dea21fe1ecef632f6d5931e5688bbc2e2377439e36d9fb96676e74195100a3d7"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-gpt6luna-ablbase3-nachlauf-78-26f21d1132fd",
+      "name": "frameworkschwer164v35s153-gpt6luna-ablbase3-nachlauf-78",
+      "kind": "replacement",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "d5faa900714c11e7685c01df78bcea059900ceffdd890a4218a86f3893628a9c",
+      "runs": 1,
+      "tasks": 1,
+      "passed": 0,
+      "notEvaluable": 0,
+      "rawBytes": 1451941,
+      "size": 63776,
+      "parts": [
+        "ch8-ablation/frameworkschwer164v35s153-gpt6luna-ablbase3-nachlauf-78-26f21d1132fd.tar.zst"
+      ],
+      "sha256": "ff339fcbeec35f9976b9a3b5112b9f58404320bb1cbf4f5926c3ddcb29ccf4ca"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-gpt6luna-ablref-nachlauf-79-730097ef6267",
+      "name": "frameworkschwer164v35s153-gpt6luna-ablref-nachlauf-79",
+      "kind": "replacement",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "989bad30ee4d4d39840d71a597aa7ec5a20c5413e19b382af762c613b1cc344a",
+      "runs": 2,
+      "tasks": 2,
+      "passed": 0,
+      "notEvaluable": 0,
+      "rawBytes": 3621033,
+      "size": 112523,
+      "parts": [
+        "ch8-ablation/frameworkschwer164v35s153-gpt6luna-ablref-nachlauf-79-730097ef6267.tar.zst"
+      ],
+      "sha256": "2df65fd9fd3ceb09025dbec0fbd877a64747943bfeb10753a3f65c8cec2eba23"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-gpt6luna-abltest-nachlauf-80-090e02acb0a3",
+      "name": "frameworkschwer164v35s153-gpt6luna-abltest-nachlauf-80",
+      "kind": "replacement",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "d2ba5f15e2a322d788756d8dd4cb668212755bbb372427326a62463dd5962323",
+      "runs": 1,
+      "tasks": 1,
+      "passed": 1,
+      "notEvaluable": 0,
+      "rawBytes": 1652682,
+      "size": 87956,
+      "parts": [
+        "ch8-ablation/frameworkschwer164v35s153-gpt6luna-abltest-nachlauf-80-090e02acb0a3.tar.zst"
+      ],
+      "sha256": "c5c65373b2850f1570c17fce270d53fcea6554faaec794a535063947f31556b4"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-gpt6luna-ablthink-nachlauf-83-871c51a58a68",
+      "name": "frameworkschwer164v35s153-gpt6luna-ablthink-nachlauf-83",
+      "kind": "replacement",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "ab42faa6f92e8d6d9c03a63e242458070d1dbc5ff4649aa2934df09c32d6522c",
+      "runs": 1,
+      "tasks": 1,
+      "passed": 1,
+      "notEvaluable": 0,
+      "rawBytes": 472641,
+      "size": 36601,
+      "parts": [
+        "ch8-ablation/frameworkschwer164v35s153-gpt6luna-ablthink-nachlauf-83-871c51a58a68.tar.zst"
+      ],
+      "sha256": "ee2ef0c2f68ea56d90eff4cbfe1f91af7d5fcdbbfde40576d1a692f45223b713"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-gpt6luna-ablthink2-nachlauf-81-54fee01fa12e",
+      "name": "frameworkschwer164v35s153-gpt6luna-ablthink2-nachlauf-81",
+      "kind": "replacement",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "6868697ad95302d7fbda026b3d885a4cff85eaa0c59732230c83776da14bb983",
+      "runs": 1,
+      "tasks": 1,
+      "passed": 1,
+      "notEvaluable": 0,
+      "rawBytes": 248018,
+      "size": 24139,
+      "parts": [
+        "ch8-ablation/frameworkschwer164v35s153-gpt6luna-ablthink2-nachlauf-81-54fee01fa12e.tar.zst"
+      ],
+      "sha256": "5a78705744f006baa27c5156efa0b82a9d6bcee117b02ee9fb52fa85f2cfecba"
+    },
+    {
+      "experimentId": "frameworkschwer164v35s153-gpt6luna-ablthink3-nachlauf-82-0f1fcfac726e",
+      "name": "frameworkschwer164v35s153-gpt6luna-ablthink3-nachlauf-82",
+      "kind": "replacement",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "status": "success",
+      "harnessGitSha": "8a0c9683dee86fa4220fd57419192b2e58e94d53",
+      "resultManifestSha256": "d42687d63cd44b2c58100f1b2e10bcae402384eaafc231d62d6e8541d2b7d27e",
+      "runs": 1,
+      "tasks": 1,
+      "passed": 1,
+      "notEvaluable": 0,
+      "rawBytes": 461786,
+      "size": 34359,
+      "parts": [
+        "ch8-ablation/frameworkschwer164v35s153-gpt6luna-ablthink3-nachlauf-82-0f1fcfac726e.tar.zst"
+      ],
+      "sha256": "58e795c5c1f520aa04ebe134e762849328fb1b112904de00d4736254213d4d87"
+    },
+    {
+      "experimentId": "versionen187v7v2-gpt6luna-novis-nachlauf-32-c66dfa6f2781",
+      "name": "versionen187v7v2-gpt6luna-novis-nachlauf-32",
+      "kind": "replacement",
+      "group": "ch8-ablation",
+      "groups": [
+        "ch8-ablation"
+      ],
+      "datasetId": "versionen-v7-hauptmenge-20261015-v2",
+      "status": "success",
+      "harnessGitSha": "ce6be2589ad0e475deed600e6f12099c0dc52476",
+      "resultManifestSha256": "d666faecbe08eb1469bae5a552f1ab845497ad8952ede780cb9f9fa0d090e6c2",
+      "runs": 1,
+      "tasks": 1,
+      "passed": 1,
+      "notEvaluable": 0,
+      "rawBytes": 687588,
+      "size": 31819,
+      "parts": [
+        "ch8-ablation/versionen187v7v2-gpt6luna-novis-nachlauf-32-c66dfa6f2781.tar.zst"
+      ],
+      "sha256": "0a1e827171076f9f593134d5ea3b4164b7f3bd65b729c57898db699adef73417"
+    },
+    {
+      "experimentId": "versionen187v7v2-gpt56luna-main-01-8183e16f009a",
+      "name": "versionen187v7v2-gpt56luna-main-01",
+      "kind": "selected",
+      "group": "ch8-version-migrations",
+      "groups": [
+        "ch8-version-migrations"
+      ],
+      "datasetId": "versionen-v7-hauptmenge-20261015-v2",
+      "status": "success",
+      "harnessGitSha": "ce6be2589ad0e475deed600e6f12099c0dc52476",
+      "resultManifestSha256": "1b556784d5c0ed398a28330519171c06776bfd78ca3085c48aa0476d7e160483",
+      "runs": 187,
+      "tasks": 187,
+      "passed": 177,
+      "notEvaluable": 0,
+      "rawBytes": 94012309,
+      "size": 4479018,
+      "parts": [
+        "ch8-version-migrations/versionen187v7v2-gpt56luna-main-01-8183e16f009a.tar.zst"
+      ],
+      "sha256": "ebbf484f8233c8c29924100c22e2b39876ff758649de8a89e7361db21f973d4d"
+    },
+    {
+      "experimentId": "versionen187v7v2-gpt56luna-main2-02-0510e41751de",
+      "name": "versionen187v7v2-gpt56luna-main2-02",
+      "kind": "selected",
+      "group": "ch8-version-migrations",
+      "groups": [
+        "ch8-version-migrations"
+      ],
+      "datasetId": "versionen-v7-hauptmenge-20261015-v2",
+      "status": "success",
+      "harnessGitSha": "ce6be2589ad0e475deed600e6f12099c0dc52476",
+      "resultManifestSha256": "15d81a76b1b07fe94516e6a50ec2a96cbe52f45a257f6908dc5801a3e9cb721d",
+      "runs": 187,
+      "tasks": 187,
+      "passed": 177,
+      "notEvaluable": 0,
+      "rawBytes": 100019797,
+      "size": 4602669,
+      "parts": [
+        "ch8-version-migrations/versionen187v7v2-gpt56luna-main2-02-0510e41751de.tar.zst"
+      ],
+      "sha256": "7fba660b6a1fbee892700555b866149f4ea16219e8b6e7cd8f3ce0203b275fd8"
+    },
+    {
+      "experimentId": "versionen187v7v2-gpt6luna-main-01-507cc65d6ce7",
+      "name": "versionen187v7v2-gpt6luna-main-01",
+      "kind": "selected",
+      "group": "ch8-version-migrations",
+      "groups": [
+        "ch8-version-migrations"
+      ],
+      "datasetId": "versionen-v7-hauptmenge-20261015-v2",
+      "status": "success",
+      "harnessGitSha": "ce6be2589ad0e475deed600e6f12099c0dc52476",
+      "resultManifestSha256": "5f8f0d28491242088e8b1ee5dc80c1a583a65ab7cd88aac18e4e919df3e42d76",
+      "runs": 187,
+      "tasks": 187,
+      "passed": 177,
+      "notEvaluable": 0,
+      "rawBytes": 117803673,
+      "size": 4629662,
+      "parts": [
+        "ch8-version-migrations/versionen187v7v2-gpt6luna-main-01-507cc65d6ce7.tar.zst"
+      ],
+      "sha256": "cf72caf28e2fd5fa1a13383c79dd1d2e1ff43245dad5dd30543d6e9d981f632e"
+    },
+    {
+      "experimentId": "versionen187v7v2-gpt6luna-main2-02-5053df2bb903",
+      "name": "versionen187v7v2-gpt6luna-main2-02",
+      "kind": "selected",
+      "group": "ch8-version-migrations",
+      "groups": [
+        "ch8-version-migrations"
+      ],
+      "datasetId": "versionen-v7-hauptmenge-20261015-v2",
+      "status": "success",
+      "harnessGitSha": "ce6be2589ad0e475deed600e6f12099c0dc52476",
+      "resultManifestSha256": "6b2bbef1a72ee282e89f5f53ba25bbf853fcfa38ee32df0fd24a09b6ac55979b",
+      "runs": 187,
+      "tasks": 187,
+      "passed": 174,
+      "notEvaluable": 0,
+      "rawBytes": 109129194,
+      "size": 4606885,
+      "parts": [
+        "ch8-version-migrations/versionen187v7v2-gpt6luna-main2-02-5053df2bb903.tar.zst"
+      ],
+      "sha256": "d8f027c869112951dcbfb7f0c1574bb13caea75dbb014103eab81e7980f75801"
+    },
+    {
+      "experimentId": "versionen187v7v2-gpt61sol-main-01-6615954e5153",
+      "name": "versionen187v7v2-gpt61sol-main-01",
+      "kind": "selected",
+      "group": "ch8-version-migrations",
+      "groups": [
+        "ch8-version-migrations"
+      ],
+      "datasetId": "versionen-v7-hauptmenge-20261015-v2",
+      "status": "success",
+      "harnessGitSha": "ce6be2589ad0e475deed600e6f12099c0dc52476",
+      "resultManifestSha256": "41011dd73f00a86e1994eec9faf85d91202664fdb12bc4912ed14f23db5d4899",
+      "runs": 187,
+      "tasks": 187,
+      "passed": 183,
+      "notEvaluable": 0,
+      "rawBytes": 70243152,
+      "size": 4361049,
+      "parts": [
+        "ch8-version-migrations/versionen187v7v2-gpt61sol-main-01-6615954e5153.tar.zst"
+      ],
+      "sha256": "8c4ee00e4695e16c86c09eb287f147dfe7e140c5be7ba20e3d3e76b674e78714"
+    },
+    {
+      "experimentId": "versionen187v7v2-gpt61sol-main2-02-ac13f4f61ed9",
+      "name": "versionen187v7v2-gpt61sol-main2-02",
+      "kind": "selected",
+      "group": "ch8-version-migrations",
+      "groups": [
+        "ch8-version-migrations"
+      ],
+      "datasetId": "versionen-v7-hauptmenge-20261015-v2",
+      "status": "success",
+      "harnessGitSha": "ce6be2589ad0e475deed600e6f12099c0dc52476",
+      "resultManifestSha256": "c2e9fa01887f5f2210b2a9be134d5a43fc9c70b936f56272f2efb57f836777d5",
+      "runs": 187,
+      "tasks": 187,
+      "passed": 183,
+      "notEvaluable": 0,
+      "rawBytes": 70118873,
+      "size": 4343833,
+      "parts": [
+        "ch8-version-migrations/versionen187v7v2-gpt61sol-main2-02-ac13f4f61ed9.tar.zst"
+      ],
+      "sha256": "e026eda8f943078b0aa761377ae72f54fbdf150f01c40e69a1e596a96cad579c"
+    },
+    {
+      "experimentId": "versionen187v7v2-qwen36-27b-main-01-b488af1bd31d",
+      "name": "versionen187v7v2-qwen36-27b-main-01",
+      "kind": "selected",
+      "group": "ch8-version-migrations",
+      "groups": [
+        "ch8-version-migrations"
+      ],
+      "datasetId": "versionen-v7-hauptmenge-20261015-v2",
+      "status": "success",
+      "harnessGitSha": "ce6be2589ad0e475deed600e6f12099c0dc52476",
+      "resultManifestSha256": "3b498368171f8fac8fdb735308896e39ee3fe1faff720dab8691af810eb2966e",
+      "runs": 187,
+      "tasks": 187,
+      "passed": 166,
+      "notEvaluable": 1,
+      "rawBytes": 161204739,
+      "size": 7637727,
+      "parts": [
+        "ch8-version-migrations/versionen187v7v2-qwen36-27b-main-01-b488af1bd31d.tar.zst"
+      ],
+      "sha256": "57decddedc9071678b27155732375381cc74d2c2d023dcb37d77253c31d70c87"
+    },
+    {
+      "experimentId": "versionen187v7v2-qwen36-27b-main2-02-05a3ce7cd76c",
+      "name": "versionen187v7v2-qwen36-27b-main2-02",
+      "kind": "selected",
+      "group": "ch8-version-migrations",
+      "groups": [
+        "ch8-version-migrations"
+      ],
+      "datasetId": "versionen-v7-hauptmenge-20261015-v2",
+      "status": "success",
+      "harnessGitSha": "ce6be2589ad0e475deed600e6f12099c0dc52476",
+      "resultManifestSha256": "0eaa5ce422097843c4c2439fbbf5b5ffbb486c13cb167a02a0003afb1c439872",
+      "runs": 187,
+      "tasks": 187,
+      "passed": 168,
+      "notEvaluable": 0,
+      "rawBytes": 139773311,
+      "size": 7484533,
+      "parts": [
+        "ch8-version-migrations/versionen187v7v2-qwen36-27b-main2-02-05a3ce7cd76c.tar.zst"
+      ],
+      "sha256": "015faebd446665c63743ef9a5b7c000a98d157f85b87d2ecea331f07d3ab2a18"
+    },
+    {
+      "experimentId": "versionen187v7v2-qwen38-27b-main-01-67ba949d80ef",
+      "name": "versionen187v7v2-qwen38-27b-main-01",
+      "kind": "selected",
+      "group": "ch8-version-migrations",
+      "groups": [
+        "ch8-version-migrations"
+      ],
+      "datasetId": "versionen-v7-hauptmenge-20261015-v2",
+      "status": "success",
+      "harnessGitSha": "ce6be2589ad0e475deed600e6f12099c0dc52476",
+      "resultManifestSha256": "73b12d07391d6a4f0b9c48879999c31169263452fd96c12e1c9a6aabe5fade66",
+      "runs": 187,
+      "tasks": 187,
+      "passed": 176,
+      "notEvaluable": 0,
+      "rawBytes": 112042787,
+      "size": 6792348,
+      "parts": [
+        "ch8-version-migrations/versionen187v7v2-qwen38-27b-main-01-67ba949d80ef.tar.zst"
+      ],
+      "sha256": "4b7604495126ed6788d4b372dca6911e7a8c94f47294e0c98e6410201146ec32"
+    },
+    {
+      "experimentId": "versionen187v7v2-qwen38-27b-main2-02-99e47f786840",
+      "name": "versionen187v7v2-qwen38-27b-main2-02",
+      "kind": "selected",
+      "group": "ch8-version-migrations",
+      "groups": [
+        "ch8-version-migrations"
+      ],
+      "datasetId": "versionen-v7-hauptmenge-20261015-v2",
+      "status": "success",
+      "harnessGitSha": "ce6be2589ad0e475deed600e6f12099c0dc52476",
+      "resultManifestSha256": "97fdc2fd15d164962e2e1b9693489e5f85ee4794f64309018ef41d3e468a2846",
+      "runs": 187,
+      "tasks": 187,
+      "passed": 177,
+      "notEvaluable": 0,
+      "rawBytes": 102971012,
+      "size": 6571063,
+      "parts": [
+        "ch8-version-migrations/versionen187v7v2-qwen38-27b-main2-02-99e47f786840.tar.zst"
+      ],
+      "sha256": "86ad44c15295f3cf1210c1c1d011aef3ec7875e9211318831953b4842fc50728"
+    },
+    {
+      "experimentId": "versionen187v7v2-haiku55-main128k-01-1dd999050b1c",
+      "name": "versionen187v7v2-haiku55-main128k-01",
+      "kind": "selected",
+      "group": "ch8-version-migrations",
+      "groups": [
+        "ch8-version-migrations"
+      ],
+      "datasetId": "versionen-v7-hauptmenge-20261015-v2",
+      "status": "success",
+      "harnessGitSha": "ce6be2589ad0e475deed600e6f12099c0dc52476",
+      "resultManifestSha256": "6f6a03a22bc8e57d3f977443823a61a5c0ed7839dbdf1fb8a802a6bdeec9b991",
+      "runs": 187,
+      "tasks": 187,
+      "passed": 161,
+      "notEvaluable": 0,
+      "rawBytes": 89560212,
+      "size": 4986701,
+      "parts": [
+        "ch8-version-migrations/versionen187v7v2-haiku55-main128k-01-1dd999050b1c.tar.zst"
+      ],
+      "sha256": "388a5446043b49e1892d8bded2e001f74029d055043cdfdf633ec29b64ed408c"
+    },
+    {
+      "experimentId": "versionen187v7v2-haiku55-main128k2-02-19f9ba6b6e89",
+      "name": "versionen187v7v2-haiku55-main128k2-02",
+      "kind": "selected",
+      "group": "ch8-version-migrations",
+      "groups": [
+        "ch8-version-migrations"
+      ],
+      "datasetId": "versionen-v7-hauptmenge-20261015-v2",
+      "status": "success",
+      "harnessGitSha": "ce6be2589ad0e475deed600e6f12099c0dc52476",
+      "resultManifestSha256": "e61710219b9beb2e4e4e4ba1acc6c849f73737ae77a701bea0af599d4bbc2198",
+      "runs": 187,
+      "tasks": 187,
+      "passed": 152,
+      "notEvaluable": 0,
+      "rawBytes": 90133316,
+      "size": 5023123,
+      "parts": [
+        "ch8-version-migrations/versionen187v7v2-haiku55-main128k2-02-19f9ba6b6e89.tar.zst"
+      ],
+      "sha256": "3f22c42ac929b039f566b77fba597ed354867ae110ba9d6de91f91d0776a1059"
+    },
+    {
+      "experimentId": "versionen187v7v2-sonnet55-main128k-01-db699d89e45c",
+      "name": "versionen187v7v2-sonnet55-main128k-01",
+      "kind": "selected",
+      "group": "ch8-version-migrations",
+      "groups": [
+        "ch8-version-migrations"
+      ],
+      "datasetId": "versionen-v7-hauptmenge-20261015-v2",
+      "status": "success",
+      "harnessGitSha": "ce6be2589ad0e475deed600e6f12099c0dc52476",
+      "resultManifestSha256": "41676f9b81bf0e857a7bf7b774157a7b547eebea708b1d65eb5fb7cae8b3ad0c",
+      "runs": 187,
+      "tasks": 187,
+      "passed": 187,
+      "notEvaluable": 0,
+      "rawBytes": 70993567,
+      "size": 4435279,
+      "parts": [
+        "ch8-version-migrations/versionen187v7v2-sonnet55-main128k-01-db699d89e45c.tar.zst"
+      ],
+      "sha256": "d287c894233a917da2e8bd2d774f9827155c7b39eefde5b658598e3152e4afaf"
+    },
+    {
+      "experimentId": "versionen187v7v2-sonnet55-main128k2-02-822eeb4f2fb1",
+      "name": "versionen187v7v2-sonnet55-main128k2-02",
+      "kind": "selected",
+      "group": "ch8-version-migrations",
+      "groups": [
+        "ch8-version-migrations"
+      ],
+      "datasetId": "versionen-v7-hauptmenge-20261015-v2",
+      "status": "success",
+      "harnessGitSha": "ce6be2589ad0e475deed600e6f12099c0dc52476",
+      "resultManifestSha256": "3f34c5a04df0f14c97242433220f04a96aac254d8ab7ffeb0065d547ed52ab14",
+      "runs": 187,
+      "tasks": 187,
+      "passed": 187,
+      "notEvaluable": 0,
+      "rawBytes": 69063137,
+      "size": 4411083,
+      "parts": [
+        "ch8-version-migrations/versionen187v7v2-sonnet55-main128k2-02-822eeb4f2fb1.tar.zst"
+      ],
+      "sha256": "e02fcab8673ad59455344699675e93bb3a1ff125549833c4c29220aad5ef9ccc"
+    },
+    {
+      "experimentId": "frameworkwholelibvav-gpt6luna-spike-01-0d55a3b5f423",
+      "name": "frameworkwholelibvav-gpt6luna-spike-01",
+      "kind": "selected",
+      "group": "app-whole-library",
+      "groups": [
+        "app-whole-library"
+      ],
+      "datasetId": "framework-wholelib-vav-20261108-v1",
+      "status": "success",
+      "harnessGitSha": "0436720b1bdef30aa14d99b6fe2abe9f056fce70",
+      "resultManifestSha256": "f4649f4a9e8a84a1b7c30b6ced5ea015cdd5fd7da52973eef2f5cb9922781a6b",
+      "runs": 24,
+      "tasks": 8,
+      "passed": 24,
+      "notEvaluable": 0,
+      "rawBytes": 5901463,
+      "size": 103010,
+      "parts": [
+        "app-whole-library/frameworkwholelibvav-gpt6luna-spike-01-0d55a3b5f423.tar.zst"
+      ],
+      "sha256": "cce98bcfd3bb9188d40e3ee9eaabb02fcf6ba8c1f242bc344dd66fa916fea919"
+    },
+    {
+      "experimentId": "frameworkwholelibvav-gpt6luna-bottomup-02-d3f3a5413936",
+      "name": "frameworkwholelibvav-gpt6luna-bottomup-02",
+      "kind": "selected",
+      "group": "app-whole-library",
+      "groups": [
+        "app-whole-library"
+      ],
+      "datasetId": "framework-wholelib-vav-bottomup-20261108-v1",
+      "status": "success",
+      "harnessGitSha": "5666e98d417a69376c346ed8a2ff38b2cd04af79",
+      "resultManifestSha256": "25d5ba0271ab37ee8496f8ce47a307019029864931d21381393115c91823e548",
+      "runs": 3,
+      "tasks": 1,
+      "passed": 3,
+      "notEvaluable": 0,
+      "rawBytes": 858555,
+      "size": 33952,
+      "parts": [
+        "app-whole-library/frameworkwholelibvav-gpt6luna-bottomup-02-d3f3a5413936.tar.zst"
+      ],
+      "sha256": "46526b07379ddba74032bb8dfb8c2e8cff6742aafaa5d2a348be5b0436ae8dea"
+    }
+  ],
+  "missing": []
+}

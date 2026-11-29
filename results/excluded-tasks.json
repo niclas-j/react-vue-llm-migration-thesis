@@ -1,0 +1,219 @@
+{
+  "schemaVersion": "excluded-tasks-v1",
+  "description": "Tasks the thesis analysis drops from every denominator as dataset defects: their tests cannot be passed by any faithful migration. A run is excluded when its task is listed in a defect and its dataset id matches one of the defect's dataset patterns (null = every dataset), unless an exception for the task matches the dataset id. Patterns use SQL LIKE syntax: % matches any sequence, _ exactly one character, case-insensitive.",
+  "defects": [
+    {
+      "id": "snapshot-reference-missing",
+      "reason": "Snapshot assertions without a stored .snap reference; the tests cannot pass in any arm.",
+      "datasets": null,
+      "tasks": [
+        "DTStack__dt-react-component__Button__react-to-vue",
+        "DTStack__dt-react-component__Drawer__react-to-vue",
+        "DTStack__dt-react-component__MarkdownRender__react-to-vue",
+        "DTStack__dt-react-component__Pagination__react-to-vue",
+        "DTStack__dt-react-component__TinyTag__react-to-vue",
+        "JaredReisinger__react-crossword__Empty__react-to-vue",
+        "JaredReisinger__react-crossword__Simple__react-to-vue",
+        "web-ridge__react-native-paper-dates__AutoSizer__react-to-vue",
+        "DTStack__dt-react-component__Input__react-to-vue",
+        "DTStack__dt-react-component__Popconfirm__react-to-vue",
+        "DTStack__dt-react-component__Welcome__react-to-vue",
+        "akinncar__react-native-mask-text__MaskedTextInput__react-to-vue",
+        "DTStack__dt-react-component__ImageComponent__react-to-vue",
+        "DTStack__dt-react-component__SendColored__react-to-vue",
+        "chatch__stellarexplorer__TitleWithJSONButton__react-to-vue"
+      ]
+    },
+    {
+      "id": "harness-provisioning",
+      "reason": "Workspace initialization overwrote the sealed target or left a stub with the old extension; the model output was never loaded or the typecheck failed before any test.",
+      "datasets": null,
+      "tasks": ["bradgarropy__bradgarropy.com__Icon__react-to-vue"]
+    },
+    {
+      "id": "harness-provisioning-fw50",
+      "reason": "Workspace initialization overwrote the sealed target on the fw50 datasets only; the task passes on other datasets.",
+      "datasets": ["framework-50x2-%"],
+      "tasks": ["lewkamtao__lew-ui__utils__vue-to-react"]
+    },
+    {
+      "id": "test-scaffold-mock-reset",
+      "reason": "A module-wide spy without mock reset in the target test scaffold; call-count assertions contradict each other (at most 10 of 13 tests can pass).",
+      "datasets": null,
+      "tasks": ["OperationCode__front-end__MultiStepForm__react-to-vue"]
+    },
+    {
+      "id": "reference-feature-change",
+      "reason": "Version task whose reference commit contains non-migration behaviour changes checked by the test oracle (at most 5 of 7 tests can pass).",
+      "datasets": null,
+      "tasks": ["politico_vue-accessible-selects__S2_src_SelectMulti.vue_SelectMulti"]
+    },
+    {
+      "id": "e2e-only-specs",
+      "reason": "Target tests are end-to-end specs only (Playwright/Cypress), which the harness's unit test runner cannot execute.",
+      "datasets": null,
+      "tasks": [
+        "malekim__v-idle__app__vue-to-react",
+        "wtchnm__Vitamin__app__react-to-vue",
+        "Uninen__vite-ts-tailwind-starter__app__vue-to-react"
+      ]
+    },
+    {
+      "id": "test-port-invalid",
+      "reason": "The ported test code does not reproduce the original test setup (mock server, fake clock, router) and could not be resealed without a new port.",
+      "datasets": null,
+      "tasks": [
+        "frappe__frappe-ui__useAction__vue-to-react",
+        "malekim__v-idle__vidle__vue-to-react",
+        "vinicius73__vue-page-title__lib__vue-to-react"
+      ]
+    },
+    {
+      "id": "test-port-unsatisfiable",
+      "reason": "The ported tests contain assertions that cannot hold in the target framework or under jsdom (React ref as Vue attribute, empty-container assertion, colour literal against normalized rgb(), vi.mock factory without a needed export).",
+      "datasets": null,
+      "tasks": [
+        "chintan9__plyr-react__Plyr__react-to-vue",
+        "soywod__react-pin-field__PinField__react-to-vue",
+        "googlemaps__react-wrapper__Wrapper__react-to-vue",
+        "react-component__drawer__Drawer__react-to-vue",
+        "react-component__upload__Upload__react-to-vue",
+        "oasisprotocol__wallet__useParaTimes__react-to-vue"
+      ]
+    },
+    {
+      "id": "snapshot-reference-helper",
+      "reason": "The snapshot assertion sits in a migrated test helper (createSnapshotTest) without a .snap reference; the tests cannot pass in any arm.",
+      "datasets": null,
+      "tasks": [
+        "OperationCode__front-end__Nav__react-to-vue",
+        "OperationCode__front-end__Container__react-to-vue"
+      ]
+    },
+    {
+      "id": "browser-layout-tests",
+      "reason": "The tests measure real layout sizes (ResizeObserver) in Vitest browser mode; they cannot pass under jsdom.",
+      "datasets": null,
+      "tasks": ["ZeeCoder__use-resize-observer__useResizeObserver__react-to-vue"]
+    },
+    {
+      "id": "test-port-private-contract",
+      "reason": "The ported test provides its own replacement store keyed by a test-local symbol or a locally rebuilt store, or calls a provide contract without a provider; a faithful migration cannot share that contract.",
+      "datasets": null,
+      "tasks": [
+        "jotaijs__jotai-devtools__useAtomsSnapshot__react-to-vue",
+        "jotaijs__jotai-devtools__useGotoAtomsSnapshot__react-to-vue",
+        "antdv-next__antdv-next__util__vue-to-react"
+      ]
+    },
+    {
+      "id": "test-port-store-spy",
+      "reason": "The test environment pinned happy-dom 15 and the ported test applied spy matchers to a store action without a spy; resealed from dataset version 4.6 on.",
+      "datasets": [
+        "framework-130x2-________-v1",
+        "framework-130x2-________-v2",
+        "framework-130x2-________-v3",
+        "framework-130x2-________-v4",
+        "framework-130x2-________-v4.1",
+        "framework-130x2-________-v4.2",
+        "framework-130x2-________-v4.3",
+        "framework-130x2-________-v4.4",
+        "framework-130x2-________-v4.5"
+      ],
+      "tasks": ["mutoe__vue3-realworld-example-app__Login__vue-to-react"]
+    },
+    {
+      "id": "harness-provisioning-hard-v3",
+      "reason": "Hard-set task whose test environment is incomplete in the workspace: fixtures behind require.context are missing (Recipe).",
+      "datasets": ["framework-schwer-vorlaeufig-20261008-v3.%"],
+      "tasks": ["alfg__opendrinks__Recipe__vue-to-react"]
+    },
+    {
+      "id": "harness-provisioning-hard-v35",
+      "reason": "Hard-set task whose test environment is incomplete in the workspace: fixtures behind require.context are missing (Favorites).",
+      "datasets": ["framework-schwer-vorlaeufig-20261008-v3.%"],
+      "tasks": ["alfg__opendrinks__Favorites__vue-to-react"]
+    },
+    {
+      "id": "test-port-invalid-hard-v3",
+      "reason": "Hard-set tasks whose ported tests do not reproduce the original: injected values without a provider, calls of non-existent exports, contradictory expectations.",
+      "datasets": ["framework-schwer-vorlaeufig-20261008-v3.%"],
+      "tasks": [
+        "MelihAltintas__vue3-openlayers__useLayer__vue-to-react",
+        "spider-hand__GeoguessMaster__CreateGameFormComponent__vue-to-react",
+        "spider-hand__GeoGuessMaster__CreateGameFormComponent__vue-to-react",
+        "sumcumo__vue-datepicker__PickerDay__vue-to-react"
+      ]
+    },
+    {
+      "id": "test-port-unsatisfiable-hard-v3",
+      "reason": "Hard-set tasks whose ported tests contain assertions that cannot hold in the target framework (component ref as inner element, renderer internals of a custom renderer).",
+      "datasets": ["framework-schwer-vorlaeufig-20261008-v3.%"],
+      "tasks": [
+        "Sage__carbon__RadioButtonGroup__react-to-vue",
+        "Ceereals__vue-pdf__dom__vue-to-react"
+      ]
+    },
+    {
+      "id": "harness-provisioning-setup-file",
+      "reason": "The test setup file was not transferred into the workspace; fixture libraries return empty values the assertions rely on.",
+      "datasets": ["framework-schwer-vorlaeufig-20261008-v3.%", "framework-130x2-%"],
+      "tasks": ["mrdjohnson__llm-x__ModelAndPersonaDisplay__react-to-vue"]
+    },
+    {
+      "id": "harness-provisioning-main-set",
+      "reason": "Main-set tasks whose test environment is incomplete in the workspace: a setup file with the broker mock was not transferred, a peer dependency of a needed library is not installed.",
+      "datasets": ["framework-130x2-%"],
+      "tasks": [
+        "VictorHAS__mqtt-react-hooks__Connector__react-to-vue",
+        "mutativejs__use-travel__useTravelStore__react-to-vue"
+      ]
+    },
+    {
+      "id": "test-port-invalid-main-set",
+      "reason": "Main-set tasks whose ported tests do not reproduce the original: props merged instead of replaced, a render without the prop the original sets, queries that cannot hit the root element.",
+      "datasets": ["framework-130x2-%"],
+      "tasks": [
+        "Doist__reactist__Avatar__react-to-vue",
+        "wsfe__vue-tree__TreeSearch__vue-to-react",
+        "alioguzhan__react-editext__EdiText__react-to-vue"
+      ]
+    },
+    {
+      "id": "test-port-unsatisfiable-main-set",
+      "reason": "Main-set tasks whose ported tests contain assertions that cannot hold in the target framework or under jsdom (Vue placeholder comment from the React renderer, undefined instead of null, colour literal against normalized rgb()).",
+      "datasets": ["framework-130x2-%"],
+      "tasks": [
+        "empathyco__x__base-teleport__vue-to-react",
+        "yourtion__vue-json-ui-editor__JsonEditor__vue-to-react",
+        "react-component__tooltip__Tooltip__react-to-vue",
+        "react-component__trigger__UniqueProvider__react-to-vue"
+      ]
+    }
+  ],
+  "exceptions": [
+    {
+      "task": "OperationCode__front-end__MultiStepForm__react-to-vue",
+      "datasets": [
+        "framework-schwer-vorlaeufig-20261008-v3.3",
+        "framework-schwer-vorlaeufig-20261008-v3.4",
+        "framework-schwer-vorlaeufig-20261008-v3.5"
+      ],
+      "reason": "Passes on the hard-set seal in six of six runs (13/13 tests)."
+    },
+    {
+      "task": "vinicius73__vue-page-title__lib__vue-to-react",
+      "datasets": [
+        "framework-schwer-vorlaeufig-20261008-v3.3",
+        "framework-schwer-vorlaeufig-20261008-v3.4",
+        "framework-schwer-vorlaeufig-20261008-v3.5"
+      ],
+      "reason": "Passes on the hard-set seal in six of six runs (8/8 tests)."
+    },
+    {
+      "task": "politico_vue-accessible-selects__S2_src_SelectMulti.vue_SelectMulti",
+      "datasets": ["versionen-v7-hauptmenge-%"],
+      "reason": "Passes on the v7 version main set in 16 of 17 runs (7/7 tests)."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "schemaVersion": "experiment-execution-policy-v1",
+  "vpsDefaultConcurrency": 6,
+  "effectiveRule": "min(configuredConcurrency, independentTaskCount)",
+  "evidence": "docs/konzepte/2026-07-20-experimentlauf-parallelitaetsbenchmark.md"
+}

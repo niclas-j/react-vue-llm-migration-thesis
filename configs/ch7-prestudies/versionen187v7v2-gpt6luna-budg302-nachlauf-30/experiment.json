@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "experiment-config-v2",
+  "name": "versionen187v7v2-gpt6luna-budg302-nachlauf-30",
+  "description": "Nachlauf von versionen187v7v2-gpt6luna-budg302-21 auf 9 Tasks: provider error at the first model request (usage-policy rejection or upstream stream error), not evaluable",
+  "dataset": {
+    "id": "versionen-v7-hauptmenge-20261015-v2",
+    "bundleSha256": null
+  },
+  "prompt": {
+    "path": "prompt.json",
+    "sha256": "f10cc30d1d5143e2a398108b3526a46cb1a099d1033c4bcdbb3ef32614230a3e"
+  },
+  "treatment": {
+    "provider": "openai-compatible",
+    "model": "gpt-6-luna"
+  },
+  "tuning": {
+    "temperature": 0.6,
+    "thinking": "enabled",
+    "reasoningEffort": "low",
+    "maxOutputTokens": 65536,
+    "budgetN": 30,
+    "budgetM": 30
+  },
+  "execution": {
+    "repetitions": 1,
+    "concurrency": 10,
+    "ordering": "task-major-rotating",
+    "scheduling": "largest-first",
+    "seed": "versionen-v7-hauptmenge-20261015-v1",
+    "requestTimeoutMs": 600000,
+    "llmMaxAttempts": 10,
+    "llmBackoffBaseMs": 10000,
+    "llmBackoffMaxMs": 300000,
+    "llmRetryMaxWaitMs": 1200000,
+    "llmBackoffJitter": "equal",
+    "stopOnFailure": false,
+    "taskSubset": [
+      "FortAwesome_vue-fontawesome__S2_src_components_FontAwesomeIcon.js_FontAwesomeIcon",
+      "habx_ui-core__S2_src_FloatingButton_FloatingButton.tsx_FloatingButton",
+      "Wlada_vue-carousel-3d__S2_src_carousel-3d_Carousel3d.vue_Carousel3d",
+      "grapoza_vue-tree__S2_src_components_TreeView.vue_TreeView",
+      "habx_ui-core__S2_src_ExpansionPanelItem_ControlledExpansionPanelItem.tsx_ControlledExpansionPanelItem",
+      "pmndrs_react-ogl__S2_src_Canvas.tsx_Canvas",
+      "NYPL_nypl-design-system__S2_src_components_Image_Image.tsx_Image",
+      "SAP_inquirer-gui__S2_src_Form.vue_Form",
+      "strapi_design-system__S2_packages_strapi-design-system_src_Select_MultiSelect.tsx_MultiSelect"
+    ]
+  },
+  "harness": {
+    "testVisibility": "none",
+    "testfileStallTermination": "off",
+    "moduleClosureFeedback": "on",
+    "degenerationReroll": "once",
+    "repairResponseFormat": "search-replace",
+    "typecheckScope": "solution-linked",
+    "workspaceFidelity": "on",
+    "repairContext": "conversation",
+    "failureContextFiles": "off",
+    "failureStackFrames": "workspace",
+    "stagnationTermination": "off",
+    "editErrorFeedback": "detailed",
+    "installedPackages": "prompt",
+    "testRunTimeoutMs": 120000,
+    "testRunStallMs": 30000,
+    "environmentStubs": "prompt",
+    "versionTypecheck": "per-round",
+    "versionBuild": "record"
+  }
+}

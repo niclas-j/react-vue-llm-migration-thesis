@@ -1,0 +1,28 @@
+{
+  "archives": [
+    {
+      "id": "solidjs-transfer",
+      "description": "Results of the transfer of the procedure to SolidJS: per-task outcomes, tables and triage of the four directions between SolidJS and React or Vue and their hidden re-check",
+      "files": 18,
+      "rawBytes": 551598,
+      "size": 31193,
+      "parts": [
+        "solidjs-transfer.tar.zst"
+      ],
+      "sha256": "6c4c90257db937566cc89a5f06d2f9b11786d4f736af0ae58db7b8c82c7f3459",
+      "contentSha256": "d6ff5bb906f180dea4c2e3e650776aa5fac424aca81076ffa49845fdbb391abe"
+    },
+    {
+      "id": "solidjs-transfer-runs",
+      "description": "Run records of the transfer to SolidJS: prompts, transcripts, raw responses, call records, results and migrated workspaces of every porting and migration run, the extraction and selection records of the SolidJS source tasks and the hidden re-check; tasks from SolidJS repositories without a permissive license as metadata only",
+      "files": 27908,
+      "rawBytes": 210097722,
+      "size": 6689477,
+      "parts": [
+        "solidjs-transfer-runs.tar.zst"
+      ],
+      "sha256": "9a90325ee936e59b12d0956c50912aa1f8544049ff7c0af91c09fe51aa7c17ad",
+      "contentSha256": "8717bf015b33c34327efd2245460e5c7152ec680215b8f845714774a1e5d4d17"
+    }
+  ]
+}

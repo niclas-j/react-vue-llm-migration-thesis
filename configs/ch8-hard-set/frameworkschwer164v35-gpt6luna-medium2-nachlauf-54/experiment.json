@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "experiment-config-v2",
+  "name": "frameworkschwer164v35-gpt6luna-medium2-nachlauf-54",
+  "description": "Nachlauf von frameworkschwer164v33-gpt6luna-medium2-05 auf 7 Tasks: Dataset repair v3.5: seven seals with a defective test port or test setup were repaired by data patch (decisions/notizen/2026-10-12-datensatz-schwer-v35.md). Rerun of exactly the tasks whose seal changed, on dataset v3.5, with the configuration of the original run.",
+  "dataset": {
+    "id": "framework-schwer-vorlaeufig-20261008-v3.5",
+    "bundleSha256": "f7c41c41feb912a380d5f9f1084a4fdb02a0e637139861363d9415992100bb81"
+  },
+  "prompt": {
+    "path": "prompt.json",
+    "sha256": "f962a5a8be61d496b7b925eae689c4b3ba07e564c4f3b0246aeacce4e50f8b35"
+  },
+  "treatment": {
+    "provider": "openai-compatible",
+    "model": "gpt-6-luna"
+  },
+  "tuning": {
+    "temperature": 0.6,
+    "thinking": "enabled",
+    "reasoningEffort": "medium",
+    "maxOutputTokens": 65536,
+    "budgetN": 20,
+    "budgetM": 20
+  },
+  "execution": {
+    "repetitions": 1,
+    "concurrency": 10,
+    "ordering": "task-major-rotating",
+    "scheduling": "largest-first",
+    "seed": "framework-130x2-20260929-v4.1",
+    "requestTimeoutMs": 600000,
+    "llmMaxAttempts": 10,
+    "llmBackoffBaseMs": 10000,
+    "llmBackoffMaxMs": 300000,
+    "llmRetryMaxWaitMs": 1200000,
+    "llmBackoffJitter": "equal",
+    "stopOnFailure": false,
+    "taskSubset": [
+      "Doist__reactist__PasswordField__react-to-vue",
+      "element-plus__element-plus__radio-group__vue-to-react",
+      "moollaza__repo-remover__TokenFormSection__react-to-vue",
+      "Onion-L__onionl-ui__index.ts__vue-to-react",
+      "OWASP__threat-dragon__MainDashboard__vue-to-react",
+      "sumcumo__vue-datepicker__PickerYear__vue-to-react",
+      "Trendyol__react-carousel__Carousel__react-to-vue"
+    ]
+  },
+  "harness": {
+    "testVisibility": "always",
+    "importExtensionRewrite": "on",
+    "testfileStallTermination": "off",
+    "moduleClosureFeedback": "on",
+    "jsxExtensionRename": "on",
+    "degenerationReroll": "once",
+    "repairResponseFormat": "search-replace",
+    "typecheckScope": "solution-linked",
+    "workspaceFidelity": "on",
+    "repairContext": "conversation",
+    "failureContextFiles": "off",
+    "failureStackFrames": "workspace",
+    "stagnationTermination": "off",
+    "editErrorFeedback": "detailed",
+    "installedPackages": "prompt",
+    "testRunTimeoutMs": 120000,
+    "testRunStallMs": 30000,
+    "environmentStubs": "prompt"
+  }
+}

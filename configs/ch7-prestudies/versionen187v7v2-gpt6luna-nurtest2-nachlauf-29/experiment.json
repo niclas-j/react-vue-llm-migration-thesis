@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "experiment-config-v2",
+  "name": "versionen187v7v2-gpt6luna-nurtest2-nachlauf-29",
+  "description": "Nachlauf von versionen187v7v2-gpt6luna-nurtest2-20 auf 9 Tasks: provider error at the first model request (usage-policy rejection or upstream stream error), not evaluable",
+  "dataset": {
+    "id": "versionen-v7-hauptmenge-20261015-v2",
+    "bundleSha256": null
+  },
+  "prompt": {
+    "path": "prompt.json",
+    "sha256": "f10cc30d1d5143e2a398108b3526a46cb1a099d1033c4bcdbb3ef32614230a3e"
+  },
+  "treatment": {
+    "provider": "openai-compatible",
+    "model": "gpt-6-luna"
+  },
+  "tuning": {
+    "temperature": 0.6,
+    "thinking": "enabled",
+    "reasoningEffort": "low",
+    "maxOutputTokens": 65536,
+    "budgetN": 20,
+    "budgetM": 20
+  },
+  "execution": {
+    "repetitions": 1,
+    "concurrency": 10,
+    "ordering": "task-major-rotating",
+    "scheduling": "largest-first",
+    "seed": "versionen-v7-hauptmenge-20261015-v1",
+    "requestTimeoutMs": 600000,
+    "llmMaxAttempts": 10,
+    "llmBackoffBaseMs": 10000,
+    "llmBackoffMaxMs": 300000,
+    "llmRetryMaxWaitMs": 1200000,
+    "llmBackoffJitter": "equal",
+    "stopOnFailure": false,
+    "taskSubset": [
+      "ktsn_vue-designer__S2_src_view_components_Renderer.vue_Renderer",
+      "openedx_paragon__S2_src_Form_FormControlDecoratorGroup.jsx_FormControlDecoratorGroup",
+      "ContentSquare_readapt__S2_apps_chrome-extension_src_features_textProfileEditDropdown_ui_TextProfileEditDropdown.vue_TextProfileEditDropdown",
+      "danielroe_vue-sanity__S1_src_index.ts_useSanityClient",
+      "grapoza_vue-tree__S2_src_components_TreeView.vue_TreeView",
+      "NYPL_nypl-design-system__S2_src_components_Image_Image.tsx_Image",
+      "habx_ui-core__S2_src_Breadcrumb_Breadcrumb.tsx_Breadcrumb",
+      "youzan_zent__S2_packages_zent_src_button_Directive.tsx_ButtonDirective",
+      "yourtion_vue-json-ui-editor__S2_src_JsonEditor.vue_JsonEditor"
+    ]
+  },
+  "harness": {
+    "testVisibility": "tests-only",
+    "testfileStallTermination": "off",
+    "moduleClosureFeedback": "on",
+    "degenerationReroll": "once",
+    "repairResponseFormat": "search-replace",
+    "typecheckScope": "solution-linked",
+    "workspaceFidelity": "on",
+    "repairContext": "conversation",
+    "failureContextFiles": "off",
+    "failureStackFrames": "workspace",
+    "stagnationTermination": "off",
+    "editErrorFeedback": "detailed",
+    "installedPackages": "prompt",
+    "testRunTimeoutMs": 120000,
+    "testRunStallMs": 30000,
+    "environmentStubs": "prompt",
+    "versionTypecheck": "per-round",
+    "versionBuild": "record"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "experiment-config-v2",
+  "name": "frameworkschwer164v35s153-gpt6luna-agentfix-nachlauf-95",
+  "description": "Nachlauf von frameworkschwer164v35s153-gpt6luna-agentfix-91 auf 6 Tasks: provider error (connection terminated or usage-policy rejection), not evaluable",
+  "dataset": {
+    "id": "framework-schwer-vorlaeufig-20261008-v3.5",
+    "bundleSha256": "f7c41c41feb912a380d5f9f1084a4fdb02a0e637139861363d9415992100bb81"
+  },
+  "prompt": {
+    "path": "prompt.json",
+    "sha256": "3fa84bd320ce5cb73dd47ad84462cb688af54fdb20aa45added81c189b2f5dfc"
+  },
+  "treatment": {
+    "provider": "openai-compatible",
+    "model": "gpt-6-luna"
+  },
+  "tuning": {
+    "temperature": 0.6,
+    "thinking": "enabled",
+    "reasoningEffort": "medium",
+    "maxOutputTokens": 65536,
+    "budgetN": 20,
+    "budgetM": 20
+  },
+  "execution": {
+    "repetitions": 1,
+    "concurrency": 10,
+    "ordering": "task-major-rotating",
+    "scheduling": "largest-first",
+    "seed": "framework-130x2-20260929-v4.1",
+    "requestTimeoutMs": 600000,
+    "llmMaxAttempts": 10,
+    "llmBackoffBaseMs": 10000,
+    "llmBackoffMaxMs": 300000,
+    "llmRetryMaxWaitMs": 1200000,
+    "llmBackoffJitter": "equal",
+    "stopOnFailure": false,
+    "taskSubset": [
+      "4Catalyzer__found__Link__react-to-vue",
+      "dromru__react-photoswipe-gallery__src__react-to-vue",
+      "DTStack__dt-react-component__NotFound__react-to-vue",
+      "QdabuliuQ__easy-resume__SectionHeaderType11TitleRow__react-to-vue",
+      "Razee4315__Paperling__ThemeProvider__react-to-vue",
+      "zosmaai__zosma-cowork__SettingsPage__react-to-vue"
+    ]
+  },
+  "harness": {
+    "testVisibility": "none",
+    "importExtensionRewrite": "on",
+    "moduleClosureFeedback": "on",
+    "jsxExtensionRename": "on",
+    "typecheckScope": "solution-linked",
+    "workspaceFidelity": "on",
+    "failureStackFrames": "workspace",
+    "installedPackages": "prompt",
+    "testRunTimeoutMs": 120000,
+    "testRunStallMs": 30000,
+    "environmentStubs": "prompt",
+    "solverMode": "tool-loop",
+    "agentCheckBudget": "rounds",
+    "agentMaxTurns": 200,
+    "agentFinishTool": "off",
+    "agentTestBudget": "states",
+    "agentMissingOutputHint": "always"
+  }
+}

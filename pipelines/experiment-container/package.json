@@ -1,0 +1,30 @@
+{
+  "name": "@masterarbeit/experiment-container",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Providerneutraler Container-Entrypoint für versiegelte Experiment- und Result-Bundles",
+  "scripts": {
+    "dataset:package": "tsx src/dataset-workflow.ts package",
+    "experiment:re-exec": "tsx src/dataset-workflow.ts re-exec",
+    "experiment:gold-check": "tsx src/dataset-workflow.ts gold-check",
+    "experiment:refinalize": "tsx src/cli.ts refinalize-result",
+    "experiment:feasibility": "tsx src/feasibility-check.ts",
+    "dataset:repair": "tsx src/dataset-repair.ts",
+    "experiment:run": "tsx src/dataset-workflow.ts run",
+    "mock:vllm": "tsx src/mock-vllm-manager.ts",
+    "run": "tsx src/cli.ts",
+    "smoke:experiment": "./scripts/local-experiment-smoke.sh",
+    "smoke:local": "./scripts/local-smoke.sh",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "tsx": "^4.19.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.10"
+  }
+}

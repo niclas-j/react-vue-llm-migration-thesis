@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "experiment-config-v2",
+  "name": "framework130x2v47s65x2-gpt6luna-basis-fortsetzung-10",
+  "description": "Continuation of framework130x2v47s65x2-gpt6luna-basis-01 to N=30, M=30 for 33 run(s) by replay: Call budget raised from 20 to 30 for the runs that ended at the call budget without passing, so that both replicates of the budget calibration are reported at 30 calls. testfileStallTermination off, testRunTimeoutMs 120000 and testRunStallMs 30000 as in the second replicate and its follow-up run.",
+  "dataset": {
+    "id": "framework-130x2-20261008-v4.7",
+    "bundleSha256": "efe3da092e320c4aff1014c38ed90b4c77f6a58bea736ec2c9ec7172ed62274c"
+  },
+  "prompt": {
+    "path": "prompt.json",
+    "sha256": "f962a5a8be61d496b7b925eae689c4b3ba07e564c4f3b0246aeacce4e50f8b35"
+  },
+  "treatment": {
+    "provider": "openai-compatible",
+    "model": "gpt-6-luna"
+  },
+  "tuning": {
+    "temperature": 0.6,
+    "thinking": "enabled",
+    "reasoningEffort": "low",
+    "maxOutputTokens": 65536,
+    "budgetN": 30,
+    "budgetM": 30
+  },
+  "execution": {
+    "repetitions": 1,
+    "concurrency": 10,
+    "ordering": "task-major-rotating",
+    "scheduling": "largest-first",
+    "seed": "framework-130x2-20260929-v4.1",
+    "requestTimeoutMs": 600000,
+    "llmMaxAttempts": 10,
+    "llmBackoffBaseMs": 10000,
+    "llmBackoffMaxMs": 300000,
+    "llmRetryMaxWaitMs": 1200000,
+    "llmBackoffJitter": "equal",
+    "stopOnFailure": false,
+    "taskSubset": [
+      "07akioni__vueuc__src__vue-to-react",
+      "4Catalyzer__found__Link__react-to-vue",
+      "AceDataCloud__Nexior__ModelSelector__vue-to-react",
+      "Razee4315__Paperling__MarkdownPreview__react-to-vue",
+      "SAP__inquirer-gui__OutputTabLink__vue-to-react",
+      "Temzasse__react-modal-sheet__src__react-to-vue",
+      "Tencent__tdesign-mobile-vue__result__vue-to-react",
+      "Trendyol__react-carousel__Navigation__react-to-vue",
+      "bazingaedward__monaco-editor-vue3__useCodeEditor__vue-to-react",
+      "bony2023__react-terminal__ReactTerminal__react-to-vue",
+      "coders-tm__vue-number-format__src__vue-to-react",
+      "consta-design-system__uikit__useHover__react-to-vue",
+      "cvara__rxdb-hooks__Provider__react-to-vue",
+      "feige996__unibest__useRequest__vue-to-react",
+      "geoql__v-maplibre__VMap__vue-to-react",
+      "graphieros__vue-data-ui__useObjectBindings__vue-to-react",
+      "hrynko__vue-pdf-embed__VuePdfEmbed__vue-to-react",
+      "infeng__react-viewer__ViewerCanvas__react-to-vue",
+      "inokawa__react-native-react-bridge__useWebViewMessage__react-to-vue",
+      "kevinfarrugia__react-glider__GliderComponent__react-to-vue",
+      "koordinates__xstate-tree__TestRoutingContext__react-to-vue",
+      "kyeotic__raviger__useNavigationPrompt__react-to-vue",
+      "lewhunt__react-tv-player__TVPlayerUI__react-to-vue",
+      "olliethedev__ui-builder__DraggableNewComponent__react-to-vue",
+      "olliethedev__ui-builder__DropZone__react-to-vue",
+      "prismaneui__prismane__Link__react-to-vue",
+      "react-component__color-picker__ColorBlock__react-to-vue",
+      "simonguo__react-code-view__ErrorBoundary__react-to-vue",
+      "sparksuite__react-accessible-dropdown-menu-hook__useDropdownMenu__react-to-vue",
+      "taroify__taroify__FixedView__react-to-vue",
+      "ui-router__react__UIView__react-to-vue",
+      "vue-leaflet__vue-leaflet__LControlAttribution__vue-to-react",
+      "wagtail__draftail__DraftailEditor__react-to-vue"
+    ],
+    "replay": {
+      "bundleSha256": "93c743ac38d380dea9d9e80c0e73406bd1a072e74ce6d2db0d597a4dad108497",
+      "sourceExperiment": "framework130x2v47s65x2-gpt6luna-basis-01"
+    }
+  },
+  "harness": {
+    "testVisibility": "none",
+    "importExtensionRewrite": "on",
+    "testfileStallTermination": "off",
+    "moduleClosureFeedback": "on",
+    "jsxExtensionRename": "on",
+    "degenerationReroll": "once",
+    "repairResponseFormat": "search-replace",
+    "typecheckScope": "solution-linked",
+    "workspaceFidelity": "on",
+    "repairContext": "conversation",
+    "failureContextFiles": "off",
+    "failureStackFrames": "workspace",
+    "stagnationTermination": "off",
+    "editErrorFeedback": "detailed",
+    "installedPackages": "prompt",
+    "testRunTimeoutMs": 120000,
+    "testRunStallMs": 30000
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "datasets": [
+    {
+      "id": "framework-130x2-20261008-v4.7",
+      "description": "Framework migration main set: 130 tasks per direction (React to Vue, Vue to React), each with a sealed, ported test suite.",
+      "strand": "framework",
+      "tasks": 260,
+      "rawBytes": 222767701,
+      "size": 12404190,
+      "parts": [
+        "framework-130x2-20261008-v4.7.tar.zst"
+      ],
+      "sha256": "58fef75cdf3589419006335c80c516119c4d3c2f6ec5bf2ceb283ee0dc2b8db8",
+      "bundleSha256": "efe3da092e320c4aff1014c38ed90b4c77f6a58bea736ec2c9ec7172ed62274c"
+    },
+    {
+      "id": "framework-schwer-vorlaeufig-20261008-v3.3",
+      "description": "Framework migration hard set (\"schwer\" = hard), revision v3.3: 88 React-to-Vue and 76 Vue-to-React tasks with sealed, ported test suites.",
+      "strand": "framework",
+      "tasks": 164,
+      "rawBytes": 153521280,
+      "size": 8579250,
+      "parts": [
+        "framework-schwer-vorlaeufig-20261008-v3.3.tar.zst"
+      ],
+      "sha256": "a11f86c96c233df0e157b4e3d00647cb1aaa92cfcad8a75753ba4758df3f014c",
+      "bundleSha256": "e2cb3f9b8b523f02a5b9b1998162bc84e752f5204bd8c0f03bc4b492289ceb70"
+    },
+    {
+      "id": "framework-schwer-vorlaeufig-20261008-v3.4",
+      "description": "Hard set, revision v3.4: v3.3 with resealed tasks (see `repair.json` in the bundle).",
+      "strand": "framework",
+      "tasks": 164,
+      "rawBytes": 153702233,
+      "size": 8608144,
+      "parts": [
+        "framework-schwer-vorlaeufig-20261008-v3.4.tar.zst"
+      ],
+      "sha256": "e7c430a7bc9d38747fc53819c90800f5675c953883c24d893b97acc4961499cd",
+      "bundleSha256": "f5029e17146104f66bf004c382881517a7ca72d67a9d757b8b3e08c2011ec779"
+    },
+    {
+      "id": "framework-schwer-vorlaeufig-20261008-v3.5",
+      "description": "Hard set, revision v3.5: v3.4 with resealed tasks (see `repair.json` in the bundle).",
+      "strand": "framework",
+      "tasks": 164,
+      "rawBytes": 153868327,
+      "size": 8622219,
+      "parts": [
+        "framework-schwer-vorlaeufig-20261008-v3.5.tar.zst"
+      ],
+      "sha256": "81ff059b6fd36d83b27e0645bbdfefb149c278248c57506f6477f49bbe7b54d3",
+      "bundleSha256": "f7c41c41feb912a380d5f9f1084a4fdb02a0e637139861363d9415992100bb81"
+    },
+    {
+      "id": "framework-wholelib-vav-20261108-v1",
+      "description": "Whole-library exploration (appendix): the 8 Vue-to-React tasks of the library vue-audio-visual with sealed, ported test suites.",
+      "strand": "framework",
+      "tasks": 8,
+      "rawBytes": 15969656,
+      "size": 1083933,
+      "parts": [
+        "framework-wholelib-vav-20261108-v1.tar.zst"
+      ],
+      "sha256": "0ca85f92f0f4e0d47889f5bc2b2d42f96f06c9c5db1af0bbdbc92f15085568f8",
+      "bundleSha256": "93d9aff319c49fa3a97b3ea78afc5cd1382f71e017b5b16d0d3fe3ab03315e3d"
+    },
+    {
+      "id": "framework-wholelib-vav-bottomup-20261108-v1",
+      "description": "Whole-library exploration, bottom-up step: the useAVMedia task of vue-audio-visual with the shared files useCanvasContext.ts and useProps/utils.ts fixed as given helper modules.",
+      "strand": "framework",
+      "tasks": 1,
+      "rawBytes": 13532993,
+      "size": 1021564,
+      "parts": [
+        "framework-wholelib-vav-bottomup-20261108-v1.tar.zst"
+      ],
+      "sha256": "db60bb9b4cef96d007a4253059101e469c30ed49f51c05ee93aa41bf55898107",
+      "bundleSha256": "631cb6319b55005ec8268c6bc91de962ab8c7ca08e1ba1be3ac5cd855d761c8a"
+    },
+    {
+      "id": "versionen-v7-hauptmenge-20261015-v2",
+      "description": "Version migration main set (\"versionen\" = versions): Vue 2 to Vue 3 and React 17 to React 18 tasks with reference migrations and their test suites.",
+      "strand": "version",
+      "tasks": 187,
+      "rawBytes": 610654966,
+      "size": 318991749,
+      "parts": [
+        "versionen-v7-hauptmenge-20261015-v2.tar.zst.part-00",
+        "versionen-v7-hauptmenge-20261015-v2.tar.zst.part-01",
+        "versionen-v7-hauptmenge-20261015-v2.tar.zst.part-02",
+        "versionen-v7-hauptmenge-20261015-v2.tar.zst.part-03"
+      ],
+      "sha256": "7cd1cc31e9fb2d9dffcdd927ff45d5d6581471f6d8b99a81e08eee409581c150",
+      "bundleSha256": "9ea1eea5100c771002a54d9ac2b35f307ab9df6697836648fb51ce1cca9a07cc"
+    }
+  ]
+}

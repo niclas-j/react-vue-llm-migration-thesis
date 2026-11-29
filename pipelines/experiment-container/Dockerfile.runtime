@@ -1,0 +1,29 @@
+# Unterste Schicht: Node-Laufzeit, Systempakete und Laufzeitnutzer, ohne Harness-Code. Das Tag
+# masterarbeit-runtime:<sha256(diese Datei)[0:12]> ist der Cache (scripts/ensure-runtime-image.sh);
+# nur eine Aenderung dieses Rezepts baut sie neu.
+FROM node:24-bookworm-slim
+
+ENV CI=true \
+    RESULT_STORE_AUTO_INGEST=0
+
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends \
+       ca-certificates \
+       gzip \
+       git \
+       make \
+       g++ \
+       procps \
+       python3 \
+       tar \
+       tini \
+       xz-utils \
+       zstd \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN groupadd --gid 10001 experiment \
+    && useradd --uid 10001 --gid experiment --create-home --shell /usr/sbin/nologin experiment \
+    && mkdir -p /run /results /work \
+    && chown -R experiment:experiment /run /results /work
+
+WORKDIR /app

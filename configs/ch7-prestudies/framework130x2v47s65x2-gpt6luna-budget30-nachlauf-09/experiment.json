@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "experiment-config-v2",
+  "name": "framework130x2v47s65x2-gpt6luna-budget30-nachlauf-09",
+  "description": "Nachlauf von framework130x2v47s65x2-gpt6luna-budget30-06 auf 2 Tasks: Test run of the model's solution hung until the 600 s limit in every round (blocked event loop) or the provider retry did not return; original stopped. Rerun with testRunTimeoutMs 120000 and testRunStallMs 30000.",
+  "dataset": {
+    "id": "framework-130x2-20261008-v4.7",
+    "bundleSha256": "efe3da092e320c4aff1014c38ed90b4c77f6a58bea736ec2c9ec7172ed62274c"
+  },
+  "prompt": {
+    "path": "prompt.json",
+    "sha256": "f962a5a8be61d496b7b925eae689c4b3ba07e564c4f3b0246aeacce4e50f8b35"
+  },
+  "treatment": {
+    "provider": "openai-compatible",
+    "model": "gpt-6-luna"
+  },
+  "tuning": {
+    "temperature": 0.6,
+    "thinking": "enabled",
+    "reasoningEffort": "low",
+    "maxOutputTokens": 65536,
+    "budgetN": 30,
+    "budgetM": 30
+  },
+  "execution": {
+    "repetitions": 1,
+    "concurrency": 10,
+    "ordering": "task-major-rotating",
+    "scheduling": "largest-first",
+    "seed": "framework-130x2-20260929-v4.1",
+    "requestTimeoutMs": 600000,
+    "llmMaxAttempts": 10,
+    "llmBackoffBaseMs": 10000,
+    "llmBackoffMaxMs": 300000,
+    "llmRetryMaxWaitMs": 1200000,
+    "llmBackoffJitter": "equal",
+    "stopOnFailure": false,
+    "taskSubset": [
+      "cvara__rxdb-hooks__Provider__react-to-vue",
+      "single-spa__single-spa-vue__app__vue-to-react"
+    ]
+  },
+  "harness": {
+    "testVisibility": "none",
+    "importExtensionRewrite": "on",
+    "testfileStallTermination": "off",
+    "moduleClosureFeedback": "on",
+    "jsxExtensionRename": "on",
+    "degenerationReroll": "once",
+    "repairResponseFormat": "search-replace",
+    "typecheckScope": "solution-linked",
+    "workspaceFidelity": "on",
+    "repairContext": "conversation",
+    "failureContextFiles": "off",
+    "failureStackFrames": "workspace",
+    "stagnationTermination": "off",
+    "editErrorFeedback": "detailed",
+    "installedPackages": "prompt",
+    "testRunTimeoutMs": 120000,
+    "testRunStallMs": 30000
+  }
+}

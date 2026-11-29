@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "experiment-config-v2",
+  "name": "frameworkschwer164v34-gpt6luna-high2-nachlauf-13",
+  "description": "Nachlauf von frameworkschwer164v33-gpt6luna-high2-07 auf 10 Tasks: Dataset repair v3.4: ten seals with a defective test port or test setup were repaired by data patch (decisions/notizen/2026-10-11-datensatz-schwer-v34.md). Rerun of exactly the tasks whose seal changed, on dataset v3.4, with the configuration of the original run.",
+  "dataset": {
+    "id": "framework-schwer-vorlaeufig-20261008-v3.4",
+    "bundleSha256": "f5029e17146104f66bf004c382881517a7ca72d67a9d757b8b3e08c2011ec779"
+  },
+  "prompt": {
+    "path": "prompt.json",
+    "sha256": "f962a5a8be61d496b7b925eae689c4b3ba07e564c4f3b0246aeacce4e50f8b35"
+  },
+  "treatment": {
+    "provider": "openai-compatible",
+    "model": "gpt-6-luna"
+  },
+  "tuning": {
+    "temperature": 0.6,
+    "thinking": "enabled",
+    "reasoningEffort": "high",
+    "maxOutputTokens": 65536,
+    "budgetN": 20,
+    "budgetM": 20
+  },
+  "execution": {
+    "repetitions": 1,
+    "concurrency": 10,
+    "ordering": "task-major-rotating",
+    "scheduling": "largest-first",
+    "seed": "framework-130x2-20260929-v4.1",
+    "requestTimeoutMs": 600000,
+    "llmMaxAttempts": 10,
+    "llmBackoffBaseMs": 10000,
+    "llmBackoffMaxMs": 300000,
+    "llmRetryMaxWaitMs": 1200000,
+    "llmBackoffJitter": "equal",
+    "stopOnFailure": false,
+    "taskSubset": [
+      "geoql__v-maplibre__VControlLayer__vue-to-react",
+      "moollaza__repo-remover__ConfirmationModal__react-to-vue",
+      "rancher-sandbox__rancher-desktop__SystemPreferences__vue-to-react",
+      "react-component__trigger__UniqueProvider__react-to-vue",
+      "taroify__taroify__number-keyboard__react-to-vue",
+      "terrestris__react-geo__BackgroundLayerChooser__react-to-vue",
+      "trussworks__react-uswds__ModalToggleButton__react-to-vue",
+      "WeBankFinTech__fes-design__preview__vue-to-react",
+      "wsfe__vue-tree__TreeSearch__vue-to-react",
+      "wsfe__vue-tree__Tree__vue-to-react"
+    ]
+  },
+  "harness": {
+    "testVisibility": "always",
+    "importExtensionRewrite": "on",
+    "testfileStallTermination": "off",
+    "moduleClosureFeedback": "on",
+    "jsxExtensionRename": "on",
+    "degenerationReroll": "once",
+    "repairResponseFormat": "search-replace",
+    "typecheckScope": "solution-linked",
+    "workspaceFidelity": "on",
+    "repairContext": "conversation",
+    "failureContextFiles": "off",
+    "failureStackFrames": "workspace",
+    "stagnationTermination": "off",
+    "editErrorFeedback": "detailed",
+    "installedPackages": "prompt",
+    "testRunTimeoutMs": 120000,
+    "testRunStallMs": 30000,
+    "environmentStubs": "prompt"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "@masterarbeit/result-store",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Kanonischer, externer SQLite-Ergebnisspeicher der Masterarbeit",
+  "scripts": {
+    "db:init": "bun src/cli.ts init",
+    "db:generate": "drizzle-kit generate",
+    "db:import": "bun src/cli.ts import",
+    "db:ingest-bundle": "bun src/cli.ts ingest-bundle",
+    "db:ingest-corpus": "bun src/cli.ts ingest-corpus",
+    "db:verify": "bun src/cli.ts verify",
+    "db:backup": "bun src/cli.ts backup",
+    "db:checkpoint": "bun src/cli.ts checkpoint",
+    "db:compact": "bun src/cli.ts compact",
+    "db:status": "bun src/cli.ts status",
+    "db:studio": "drizzle-kit studio",
+    "categorize-run": "bun src/cli.ts categorize-run",
+    "categorize-runs": "bun src/cli.ts categorize-runs",
+    "annotate-thinking": "bun src/cli.ts annotate-thinking",
+    "test": "vitest run",
+    "test:bundle": "bun test src/result-bundle-ingestion.bun.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@babel/parser": "^8.0.4",
+    "@vue/compiler-sfc": "^3.5.42",
+    "drizzle-orm": "^0.45.2"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.2",
+    "@types/node": "^22.10.2",
+    "better-sqlite3": "^13.0.1",
+    "drizzle-kit": "^0.31.10",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.10"
+  }
+}

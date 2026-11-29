@@ -1,0 +1,16 @@
+{
+  "archives": [
+    {
+      "id": "mutation-analysis",
+      "description": "Mutation analysis of the sealed target tests and the original source tests on the main set, for the passed runs of experiment framework130x2v47s243-gpt61sol-main-21: per-task Stryker reports, summaries and the paired comparison",
+      "files": 1325,
+      "rawBytes": 80125348,
+      "size": 3948812,
+      "parts": [
+        "mutation-analysis.tar.zst"
+      ],
+      "sha256": "8d3fffff32e751f60d8c60b8c486516f977534a64adc8c8f230e2113189dd81f",
+      "contentSha256": "f75f9b73bb40ba2d6933bb398dff94d6496cf132106eda9301109aaa02bbf3aa"
+    }
+  ]
+}

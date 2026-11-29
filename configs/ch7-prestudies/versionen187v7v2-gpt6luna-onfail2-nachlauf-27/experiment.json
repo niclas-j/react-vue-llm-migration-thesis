@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "experiment-config-v2",
+  "name": "versionen187v7v2-gpt6luna-onfail2-nachlauf-27",
+  "description": "Nachlauf von versionen187v7v2-gpt6luna-onfail2-18 auf 6 Tasks: provider error at the first model request (usage-policy rejection or upstream stream error), not evaluable",
+  "dataset": {
+    "id": "versionen-v7-hauptmenge-20261015-v2",
+    "bundleSha256": null
+  },
+  "prompt": {
+    "path": "prompt.json",
+    "sha256": "f10cc30d1d5143e2a398108b3526a46cb1a099d1033c4bcdbb3ef32614230a3e"
+  },
+  "treatment": {
+    "provider": "openai-compatible",
+    "model": "gpt-6-luna"
+  },
+  "tuning": {
+    "temperature": 0.6,
+    "thinking": "enabled",
+    "reasoningEffort": "low",
+    "maxOutputTokens": 65536,
+    "budgetN": 20,
+    "budgetM": 20
+  },
+  "execution": {
+    "repetitions": 1,
+    "concurrency": 10,
+    "ordering": "task-major-rotating",
+    "scheduling": "largest-first",
+    "seed": "versionen-v7-hauptmenge-20261015-v1",
+    "requestTimeoutMs": 600000,
+    "llmMaxAttempts": 10,
+    "llmBackoffBaseMs": 10000,
+    "llmBackoffMaxMs": 300000,
+    "llmRetryMaxWaitMs": 1200000,
+    "llmBackoffJitter": "equal",
+    "stopOnFailure": false,
+    "taskSubset": [
+      "alfg_opendrinks__S2_src_views_Random.vue_Random",
+      "kestra-io_kestra__S2_ui_src_components_graph_TreeNode.vue_TreeNode",
+      "lijim_monks-and-mages__S2_src_client_components_CenterPromptBox_CenterPromptBox.tsx_CenterPromptBox",
+      "oleksiikhr_vue-stripe-menu__S2_src_components_Menu.vue_Menu",
+      "grapoza_vue-tree__S2_src_components_TreeView.vue_TreeView",
+      "pmndrs_react-ogl__S2_src_Canvas.tsx_Canvas"
+    ]
+  },
+  "harness": {
+    "testVisibility": "on-failure",
+    "testfileStallTermination": "off",
+    "moduleClosureFeedback": "on",
+    "degenerationReroll": "once",
+    "repairResponseFormat": "search-replace",
+    "typecheckScope": "solution-linked",
+    "workspaceFidelity": "on",
+    "repairContext": "conversation",
+    "failureContextFiles": "off",
+    "failureStackFrames": "workspace",
+    "stagnationTermination": "off",
+    "editErrorFeedback": "detailed",
+    "installedPackages": "prompt",
+    "testRunTimeoutMs": 120000,
+    "testRunStallMs": 30000,
+    "environmentStubs": "prompt",
+    "versionTypecheck": "per-round",
+    "versionBuild": "record"
+  }
+}

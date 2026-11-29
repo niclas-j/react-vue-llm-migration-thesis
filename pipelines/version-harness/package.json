@@ -1,0 +1,52 @@
+{
+  "name": "version-harness",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Versions-Migrations-Harness (Vue 2->3, React 17->18): testbasierte Evaluation LLM-gestuetzter Versions-Migrationen auf Symbol-Ebene S1-S4. Orakel sind die Nachher-Tests des echten Migrations-Repos (keine Test-Portierung noetig). LLM-Wrapper aus ../harness/shared, Symbol-Discovery aus ../extractor/src.",
+  "scripts": {
+    "discover": "tsx src/discover.ts",
+    "discover:prs": "tsx src/discover-prs.ts",
+    "discover:package-history": "tsx src/discover-package-history.ts",
+    "validate": "tsx src/validate.ts",
+    "symbols": "tsx src/symbols.ts",
+    "static-gates": "tsx src/static-gates-cli.ts",
+    "language-census": "tsx src/language-census.ts",
+    "peer-snapshot": "tsx src/peer-snapshot.ts",
+    "batch": "tsx src/batch.ts",
+    "timing:report": "tsx src/timing-report.ts",
+    "sample": "tsx src/sample.ts",
+    "dataset:index": "tsx src/build-dataset-index.ts",
+    "corpus:refresh": "tsx src/refresh-corpus.ts",
+    "result-store:ingest-corpus": "bun ../result-store/src/cli.ts ingest-corpus",
+    "result-store:checkpoint": "bun ../result-store/src/cli.ts checkpoint",
+    "context:build": "tsx src/build-guide-context.ts",
+    "run": "tsx src/run.ts",
+    "tests:synthesize": "tsx src/synthesize-tests.ts",
+    "test-synthesis": "tsx src/test-synthesis/cli.ts",
+    "test-synthesis-overlay": "tsx src/test-synthesis/overlay-cli.ts",
+    "run:batch": "tsx src/run-batch.ts",
+    "run:matrix": "tsx src/run-matrix.ts",
+    "artifacts:promote": "tsx src/promote-artifacts.ts",
+    "perf:eligibility": "tsx src/internal/performance/benchmark-eligibility.ts",
+    "perf:experiment-runtime": "tsx src/internal/performance/benchmark-experiment-runtime.ts",
+    "perf:tekton": "tsx src/internal/performance/benchmark-tekton.ts",
+    "test": "vitest run",
+    "test:unit": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "test-synthesis-extra-tests": "tsx src/test-synthesis/extra-tests-cli.ts"
+  },
+  "dependencies": {
+    "@vue/compiler-sfc": "^3.5.13",
+    "semver": "^7.8.5",
+    "ts-morph": "^25.0.1",
+    "tsx": "^4.19.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/semver": "^7.8.0",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.10"
+  }
+}

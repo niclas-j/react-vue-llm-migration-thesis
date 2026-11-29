@@ -1,0 +1,16 @@
+{
+  "archives": [
+    {
+      "id": "corpus-funnel",
+      "description": "Candidate, eligibility, porting and sealing records behind the corpus funnel of the framework sets and the version set, with the subset file and the version-set draw",
+      "files": 40925,
+      "rawBytes": 615038554,
+      "size": 15876672,
+      "parts": [
+        "corpus-funnel.tar.zst"
+      ],
+      "sha256": "7c78a90962469009a27ec687ec4f86105af3b2855ed222b61f755542d6b513b1",
+      "contentSha256": "ff55095d3bcbd93c067c4b811c3220f678e39e4f67851f55ad0c954e6941965d"
+    }
+  ]
+}

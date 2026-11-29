@@ -1,0 +1,43 @@
+{
+  "description": "Vue 2 to 3 tree pair for the static gates G0-G6 (decisions/version-eligibility-v7.md).",
+  "before": {
+    "package.json": "{\n  \"name\": \"app\",\n  \"dependencies\": {\n    \"vue\": \"^2.6.14\",\n    \"vuex\": \"^3.6.2\",\n    \"@vue/composition-api\": \"^1.7.0\",\n    \"codap-formulas-vue2\": \"^1.0.0\",\n    \"lodash\": \"^4.17.0\",\n    \"moment\": \"^2.29.0\"\n  },\n  \"devDependencies\": {\n    \"@vue/test-utils\": \"^1.3.0\",\n    \"jest\": \"^27.0.0\"\n  }\n}\n",
+    "tsconfig.json": "{\n  \"compilerOptions\": {\n    \"baseUrl\": \".\",\n    \"paths\": {\n      \"@/*\": [\n        \"src/*\"\n      ]\n    }\n  }\n}\n",
+    "src/components/Hello.vue": "<template>\n  <p>{{ text }}</p>\n  <p>{{ name }}</p>\n</template>\n\n<script setup lang=\"ts\">\nimport { greet } from '@/utils/greet'\nimport { defineProps } from '@vue/composition-api'\nconst props = defineProps<{ name: string }>()\nconst text = greet(props.name)\n</script>\n",
+    "src/utils/greet.ts": "export const greet = (name: string) => `Hello ${name}`;\n",
+    "src/widgets/Old.ts": "import { format } from './format';\n\nexport const old = () => format('x');\n",
+    "src/widgets/format.ts": "export const format = (value: string) => `[${value}]`;\n",
+    "src/lib/index.ts": "export * from './math';\n",
+    "src/lib/math.ts": "export const add = (a: number, b: number) => a + b;\nexport const sub = (a: number, b: number) => a - b;\n",
+    "src/consumer.ts": "import { add } from './lib';\n\nexport const total = add(1, 2);\n",
+    "src/components/Badge.ts": "export function badge() {\n  return 'b';\n}\n",
+    "src/store/index.ts": "import Vuex from 'vuex';\nimport { ref } from '@vue/composition-api';\nimport formulas from 'codap-formulas-vue2';\nimport merge from 'lodash/merge';\nimport moment from 'moment';\nimport * as path from 'path';\n\nexport const store = new Vuex.Store({ state: merge({ now: moment(), formulas, count: ref(0) }, {}) });\nexport const sep = path.sep;\n",
+    "src/misc.ts": "import './nowhere';\nimport logo from './logo.svg';\n\nexport const misc = logo;\n",
+    "src/logo.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\"></svg>\n",
+    "tests/Hello.spec.ts": "import { shallowMount } from '@vue/test-utils';\nimport Hello from '@/components/Hello.vue';\n\ntest('greets', () => {\n  // greets the user\n  const wrapper = shallowMount(Hello, { propsData: { name: 'Ada' } });\n  expect(wrapper.text()).toBe('Hello Ada');\n});\n",
+    "tests/old/Old.spec.ts": "import { old } from '@/widgets/Old';\n\ntest('old', () => {\n  expect(old()).toBe('[x]');\n});\n",
+    "tests/Badge.spec.ts": "import { badge } from '@/components/Badge';\n\ntest('badge', () => {\n  expect(badge()).toBe('b');\n});\n",
+    "tests/consumer.spec.ts": "import { total } from '../src/consumer';\n\ntest('total', () => {\n  expect(total).toBe(3);\n});\n"
+  },
+  "after": {
+    "package.json": "{\n  \"name\": \"app\",\n  \"dependencies\": {\n    \"vue\": \"^3.2.0\",\n    \"pinia\": \"^2.0.0\",\n    \"codap-formulas\": \"^1.0.0\",\n    \"lodash\": \"^4.17.21\",\n    \"moment\": \"^3.0.0\"\n  },\n  \"devDependencies\": {\n    \"@vue/test-utils\": \"^2.0.0\",\n    \"jest\": \"^27.0.0\"\n  },\n  \"jest\": {\n    \"setupFilesAfterEnv\": [\n      \"<rootDir>/tests/custom-setup.ts\"\n    ]\n  }\n}\n",
+    "tsconfig.json": "{\n  \"compilerOptions\": {\n    \"baseUrl\": \".\",\n    \"paths\": {\n      \"@/*\": [\n        \"src/*\"\n      ]\n    }\n  }\n}\n",
+    "src/components/Hello.vue": "<template>\n  <p>{{ text }}</p>\n  <p>{{ name }}</p>\n</template>\n\n<script setup lang=\"ts\">\nimport { greet } from '@/utils/greet'\nconst props = defineProps<{ name: string }>()\nconst text = greet(props.name)\n</script>\n",
+    "src/utils/greet.ts": "export const greet = (name: string) => `Hello ${name}`;\n",
+    "src/widgets/Old.ts": "import { format } from '../shared/format';\n\nexport const old = () => format('x');\n",
+    "src/shared/format.ts": "export const format = (value: string) => `[${value}]`;\n",
+    "src/lib/index.ts": "export * from './math';\nexport const mul = (a: number, b: number) => a * b;\n",
+    "src/lib/math.ts": "export const add = (a: number, b: number) => a + b;\nexport const sub = (a: number, b: number) => a - b;\n",
+    "src/consumer.ts": "import { add, mul } from './lib';\n\nexport const total = add(1, mul(1, 2));\n",
+    "src/components/Badge.ts": "export function badge() {\n  return 'b';\n}\n\nexport function badgeLabel() {\n  return '<span data-testid=\"badge-label\">label</span>';\n}\n",
+    "src/store/index.ts": "import { defineStore } from 'pinia';\n\nexport const useStore = defineStore('main', { state: () => ({ count: 0 }) });\n",
+    "src/misc.ts": "export const misc = 1;\n",
+    "src/setupTests.ts": "export {};\n",
+    "tests/custom-setup.ts": "export {};\n",
+    "tests/Hello.spec.ts": "import { mount } from '@vue/test-utils';\nimport Hello from '@/components/Hello.vue';\n\ntest('greets', () => {\n  const wrapper = mount(Hello, {\n    props: { name: 'Ada' } });\n  expect(wrapper.text()).toBe('Hello Ada');\n});\n",
+    "tests/Old.spec.ts": "import { old } from '@/widgets/Old';\n\ntest('old', () => {\n  expect(old()).toBe('[x]');\n});\n",
+    "tests/Badge.spec.ts": "import { getByTestId } from '@testing-library/dom';\nimport { badge, badgeLabel } from '@/components/Badge';\n\ntest('badge', () => {\n  expect(badge()).toBe('b');\n  document.body.innerHTML = badgeLabel();\n  expect(getByTestId(document.body, 'badge-label').textContent).toBe('label');\n});\n",
+    "tests/consumer.spec.ts": "import { total } from '../src/consumer';\n\ntest('total', () => {\n  expect(total).toBe(3);\n});\n",
+    "tests/Store.spec.ts": "import { useStore } from '@/store';\n\ntest('store', () => {\n  expect(useStore).toBeDefined();\n});\n"
+  }
+}

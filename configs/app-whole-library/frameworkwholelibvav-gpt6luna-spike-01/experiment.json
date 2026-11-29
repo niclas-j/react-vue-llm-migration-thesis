@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "experiment-config-v2",
+  "name": "frameworkwholelibvav-gpt6luna-spike-01",
+  "description": "Exploratory whole-library spike (not a thesis measurement): gpt-6-luna migrates all 8 sealed tasks of staskobzar/vue-audio-visual (5 component exports, useAVMedia, useAudioContext, useCanvasContext), 3 repetitions, same configuration as framework130x2v47rest123-gpt6luna-medium-03; outputs are merged into one React library afterwards.",
+  "dataset": {
+    "id": "framework-wholelib-vav-20261108-v1",
+    "bundleSha256": "93d9aff319c49fa3a97b3ea78afc5cd1382f71e017b5b16d0d3fe3ab03315e3d"
+  },
+  "prompt": {
+    "path": "prompt.json",
+    "sha256": "f962a5a8be61d496b7b925eae689c4b3ba07e564c4f3b0246aeacce4e50f8b35"
+  },
+  "treatment": {
+    "provider": "openai-compatible",
+    "model": "gpt-6-luna"
+  },
+  "tuning": {
+    "temperature": 0.6,
+    "thinking": "enabled",
+    "reasoningEffort": "medium",
+    "maxOutputTokens": 65536,
+    "budgetN": 20,
+    "budgetM": 20
+  },
+  "execution": {
+    "repetitions": 3,
+    "concurrency": 10,
+    "ordering": "task-major-rotating",
+    "scheduling": "largest-first",
+    "seed": "framework-130x2-20260929-v4.1",
+    "requestTimeoutMs": 600000,
+    "llmMaxAttempts": 10,
+    "llmBackoffBaseMs": 10000,
+    "llmBackoffMaxMs": 300000,
+    "llmRetryMaxWaitMs": 1200000,
+    "llmBackoffJitter": "equal",
+    "stopOnFailure": false
+  },
+  "harness": {
+    "testVisibility": "always",
+    "importExtensionRewrite": "on",
+    "testfileStallTermination": "off",
+    "moduleClosureFeedback": "on",
+    "jsxExtensionRename": "on",
+    "degenerationReroll": "once",
+    "repairResponseFormat": "search-replace",
+    "typecheckScope": "solution-linked",
+    "workspaceFidelity": "on",
+    "repairContext": "conversation",
+    "failureContextFiles": "off",
+    "failureStackFrames": "workspace",
+    "stagnationTermination": "off",
+    "editErrorFeedback": "detailed",
+    "installedPackages": "prompt",
+    "testRunTimeoutMs": 120000,
+    "testRunStallMs": 30000,
+    "environmentStubs": "prompt"
+  }
+}

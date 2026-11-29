@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "experiment-config-v2",
+  "name": "frameworkschwer164v33-gpt6luna-low-02",
+  "description": "Reference on the hard dataset, thinking effort low, first replicate: gpt-6-luna on all 164 tasks of framework-schwer v3.3 with the configuration adopted on the light subset (testVisibility always, failureContextFiles off, budget 20/20, environmentStubs prompt, test-run limits 120000/30000); no excludedTasks.",
+  "dataset": {
+    "id": "framework-schwer-vorlaeufig-20261008-v3.3",
+    "bundleSha256": "e2cb3f9b8b523f02a5b9b1998162bc84e752f5204bd8c0f03bc4b492289ceb70"
+  },
+  "prompt": {
+    "path": "prompt.json",
+    "sha256": "f962a5a8be61d496b7b925eae689c4b3ba07e564c4f3b0246aeacce4e50f8b35"
+  },
+  "treatment": {
+    "provider": "openai-compatible",
+    "model": "gpt-6-luna"
+  },
+  "tuning": {
+    "temperature": 0.6,
+    "thinking": "enabled",
+    "reasoningEffort": "low",
+    "maxOutputTokens": 65536,
+    "budgetN": 20,
+    "budgetM": 20
+  },
+  "execution": {
+    "repetitions": 1,
+    "concurrency": 10,
+    "ordering": "task-major-rotating",
+    "scheduling": "largest-first",
+    "seed": "framework-130x2-20260929-v4.1",
+    "requestTimeoutMs": 600000,
+    "llmMaxAttempts": 10,
+    "llmBackoffBaseMs": 10000,
+    "llmBackoffMaxMs": 300000,
+    "llmRetryMaxWaitMs": 1200000,
+    "llmBackoffJitter": "equal",
+    "stopOnFailure": false
+  },
+  "harness": {
+    "testVisibility": "always",
+    "importExtensionRewrite": "on",
+    "testfileStallTermination": "off",
+    "moduleClosureFeedback": "on",
+    "jsxExtensionRename": "on",
+    "degenerationReroll": "once",
+    "repairResponseFormat": "search-replace",
+    "typecheckScope": "solution-linked",
+    "workspaceFidelity": "on",
+    "repairContext": "conversation",
+    "failureContextFiles": "off",
+    "failureStackFrames": "workspace",
+    "stagnationTermination": "off",
+    "editErrorFeedback": "detailed",
+    "installedPackages": "prompt",
+    "testRunTimeoutMs": 120000,
+    "testRunStallMs": 30000,
+    "environmentStubs": "prompt"
+  }
+}

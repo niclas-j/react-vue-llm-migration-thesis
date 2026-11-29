@@ -1,0 +1,10 @@
+{
+  "provider": "deepseek",
+  "model": "deepseek-v4-flash",
+  "temperature": 0,
+  "maxOutputTokens": 65536,
+  "thinking": "enabled",
+  "reasoningEffort": "high",
+  "budgetN": 10,
+  "budgetM": 3
+}

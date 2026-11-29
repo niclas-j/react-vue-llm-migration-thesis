@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "experiment-run-bundle-v2",
+  "experimentId": "lokaler-container-smoke",
+  "createdAt": "2026-07-29T00:00:00.000Z",
+  "harnessGitSha": "0000000000000000000000000000000000000000",
+  "operation": {
+    "kind": "smoke",
+    "mode": "dry-run"
+  },
+  "execution": {
+    "concurrency": 1,
+    "replicate": 1,
+    "shardId": "smoke-1"
+  },
+  "configuration": {
+    "provider": "mock",
+    "externalCalls": false
+  }
+}

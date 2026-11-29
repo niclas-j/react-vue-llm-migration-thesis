@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "model-parameter-catalog-v1",
+  "entries": [
+    {
+      "modelIds": [
+        "deepseek-v4-flash",
+        "deepseek/deepseek-v4-flash"
+      ],
+      "totalParameters": 284000000000,
+      "activeParametersPerToken": 13000000000,
+      "sourceUrl": "https://api-docs.deepseek.com/news/news260424/",
+      "sourceAccessedAt": "2026-08-03"
+    },
+    {
+      "modelIds": [
+        "deepseek-v4-pro",
+        "deepseek/deepseek-v4-pro"
+      ],
+      "totalParameters": 1600000000000,
+      "activeParametersPerToken": 49000000000,
+      "sourceUrl": "https://api-docs.deepseek.com/news/news260424/",
+      "sourceAccessedAt": "2026-08-03"
+    }
+  ]
+}

@@ -1,0 +1,720 @@
+{
+ "ship-studio__ship-studio__SubmitReviewModal__react-to-vue": {
+  "allowedFiles": [
+   "src/components/branches/SubmitReviewModal.vue",
+   "src/components/icons/brand.vue",
+   "src/components/icons/common.vue",
+   "src/components/icons/index.vue",
+   "src/components/primitives/Button.vue",
+   "src/components/primitives/ModalFrame.vue",
+   "src/components/primitives/Spinner.vue",
+   "src/contexts/ToastContext.vue",
+   "src/hooks/useToasts.ts"
+  ],
+  "aliases": [
+   {
+    "prefix": "@/",
+    "target": "src"
+   },
+   {
+    "prefix": "~/",
+    "target": "src"
+   }
+  ],
+  "files": {
+   "src/components/branches/SubmitReviewModal.test.ts": "import { beforeEach, describe, expect, it, vi, afterEach } from 'vitest';\nimport { mount, enableAutoUnmount } from '@vue/test-utils';\nimport SubmitReviewModal from './SubmitReviewModal.vue';\n\nvi.mock('../../lib/branches', () => ({\n  createPullRequest: vi.fn(),\n  mergePullRequest: vi.fn(),\n  switchBranch: vi.fn(),\n  deleteBranch: vi.fn(),\n  getDefaultBaseBranch: vi.fn().mockResolvedValue(null),\n}));\nvi.mock('../../lib/ai', () => ({ generatePRDescription: vi.fn() }));\nvi.mock('../../lib/git', () => ({ commitChanges: vi.fn() }));\nvi.mock('../../lib/analytics', () => ({ trackEvent: vi.fn(), trackError: vi.fn() }));\n\nimport { createPullRequest, getDefaultBaseBranch } from '../../lib/branches';\n\nenableAutoUnmount(afterEach);\n\ndescribe('SubmitReviewModal — PR create error display', () => {\n  const props = {\n    projectPath: '/path/to/project',\n    branchName: 'ptymoshenko/sanity',\n    baseBranches: ['main'],\n    aiAvailable: false,\n    onSuccess: vi.fn(),\n    onClose: vi.fn(),\n  };\n\n  beforeEach(() => {\n    vi.clearAllMocks();\n    // Default-base lookup runs on mount; keep it resolved so the effect no-ops.\n    vi.mocked(getDefaultBaseBranch).mockResolvedValue(null);\n  });\n\n  it('renders a formatted CommandError, never \"[object Object]\"', async () => {\n    // Tauri rejects with a tagged CommandError object (NOT a JS Error) — the\n    // shape that used to stringify to \"[object Object]\".\n    vi.mocked(createPullRequest).mockRejectedValue({\n      type: 'Process',\n      cmd: 'gh pr create',\n      exit_code: 1,\n      stderr: 'a pull request for branch \"ptymoshenko/sanity\" already exists',\n    });\n\n    const wrapper = mount(SubmitReviewModal, {\n      props: {\n        projectPath: props.projectPath,\n        branchName: props.branchName,\n        baseBranches: props.baseBranches,\n        aiAvailable: props.aiAvailable,\n        onSuccess: props.onSuccess,\n      },\n      attrs: { onClose: props.onClose }, attachTo: document.body,\n    });\n\n    const createButton = wrapper\n      .findAll('button')\n      .find((button) => /create pull request/i.test(button.text()));\n\n    await createButton?.trigger('click');\n\n    // A readable, humanized message is surfaced (existing PR case)...\n    await vi.waitFor(() => {\n      expect(wrapper.text()).toMatch(/already an open pull request/i);\n    });\n    // ...and the old broken output is gone.\n    expect(wrapper.text()).not.toMatch(/\\[object Object\\]/);\n  });\n\n  it('handles a bare string rejection too (legacy commands)', async () => {\n    vi.mocked(createPullRequest).mockRejectedValue('gh: not authenticated');\n\n    const wrapper = mount(SubmitReviewModal, {\n      props: {\n        projectPath: props.projectPath,\n        branchName: props.branchName,\n        baseBranches: props.baseBranches,\n        aiAvailable: props.aiAvailable,\n        onSuccess: props.onSuccess,\n      },\n      attrs: { onClose: props.onClose }, attachTo: document.body,\n    });\n\n    const createButton = wrapper\n      .findAll('button')\n      .find((button) => /create pull request/i.test(button.text()));\n\n    await createButton?.trigger('click');\n\n    // Humanized auth message, never \"[object Object]\".\n    await vi.waitFor(() => {\n      expect(wrapper.text()).toMatch(/didn't accept the connection/i);\n    });\n    expect(wrapper.text()).not.toMatch(/\\[object Object\\]/);\n  });\n});\n"
+  },
+  "diagnostics": [
+   {
+    "file": "src/components/branches/SubmitReviewModal.test.ts",
+    "line": 47,
+    "column": 7,
+    "code": "TS2322",
+    "message": "Type '{ projectPath: string; branchName: string; baseBranches: string[]; aiAvailable: boolean; onSuccess: Mock<Procedure>; }' is not assignable to type 'VNodeProps & { __v_isVNode?: undefined; [Symbol.iterator]?: undefined; } & Record<string, any> & { readonly projectPath: string; readonly branchName: string; ... 6 more ...; readonly onClose: () => void; } & AllowedComponentProps & ComponentCustomProps'.",
+    "kat": "C/D-test",
+    "expectedLinked": false
+   },
+   {
+    "file": "src/components/branches/SubmitReviewModal.test.ts",
+    "line": 75,
+    "column": 7,
+    "code": "TS2322",
+    "message": "Type '{ projectPath: string; branchName: string; baseBranches: string[]; aiAvailable: boolean; onSuccess: Mock<Procedure>; }' is not assignable to type 'VNodeProps & { __v_isVNode?: undefined; [Symbol.iterator]?: undefined; } & Record<string, any> & { readonly projectPath: string; readonly branchName: string; ... 6 more ...; readonly onClose: () => void; } & AllowedComponentProps & ComponentCustomProps'.",
+    "kat": "C/D-test",
+    "expectedLinked": false
+   }
+  ]
+ },
+ "react-component__color-picker__ColorBlock__react-to-vue": {
+  "allowedFiles": [
+   "src/ColorPicker.vue",
+   "src/components/ColorBlock.vue",
+   "src/components/Gradient.vue",
+   "src/components/Handler.vue",
+   "src/components/Palette.vue",
+   "src/components/Picker.vue",
+   "src/components/Slider.vue",
+   "src/components/Transform.vue",
+   "src/hooks/useColorDrag.ts",
+   "src/hooks/useColorState.ts",
+   "src/hooks/useComponent.ts",
+   "src/index.vue"
+  ],
+  "aliases": [
+   {
+    "prefix": "@@/",
+    "target": ".dumi/tmp"
+   },
+   {
+    "prefix": "@rc-component/color-picker",
+    "target": "src/index.tsx"
+   },
+   {
+    "prefix": "@/",
+    "target": "src"
+   },
+   {
+    "prefix": "~/",
+    "target": "src"
+   }
+  ],
+  "files": {
+   "tests/components.test.ts": "import { mount } from '@vue/test-utils';\nimport { defineComponent, h, nextTick, type PropType } from 'vue';\nimport { expect } from 'vitest';\nimport ColorPicker, { ColorBlock } from '../src/index.vue';\nimport { defaultColor } from '../src/util';\n\n// `@testing-library/jest-dom` is not available in this bundle, so the two\n// jest-dom matchers used by the suite are provided locally with the same\n// semantics (class-token membership / normalized inline-style comparison).\ndescribe('ColorPicker.Components', () => {\n  beforeEach(() => {\n    vi.useFakeTimers();\n  });\n  afterEach(() => {\n    vi.useRealTimers();\n  });\n\n  it('Should component render correct', async () => {\n    const onColorChange = vi.fn();\n\n    const Slider = defineComponent({\n      name: 'Slider',\n      props: {\n        type: { type: String, required: false },\n        min: { type: Number, required: false },\n        max: { type: Number, required: false },\n        value: { type: Number, required: false },\n        prefixCls: { type: String, required: false },\n        onChange: {\n          type: Function as PropType<(value: number) => void>,\n          required: false,\n        },\n      },\n      setup(props) {\n        return () =>\n          h(\n            'div',\n            {\n              class: `${props.prefixCls}-customize-${props.type}`,\n              onClick: () => {\n                props.onChange?.(33);\n              },\n            },\n            `${props.min}/${props.max}/${props.value}`,\n          );\n      },\n    });\n\n    const wrapper = mount(ColorPicker, {\n      props: {\n        defaultValue: defaultColor,\n        components: {\n          slider: Slider,\n        },\n        onChange: onColorChange,\n      },\n    });\n\n    const container = wrapper.element;\n    const hueEle = container.querySelector(\n      '.rc-color-picker-customize-hue',\n    ) as HTMLElement;\n    const alphaEle = container.querySelector(\n      '.rc-color-picker-customize-alpha',\n    ) as HTMLElement;\n\n    expect(hueEle.textContent).toBe('0/359/215');\n    expect(alphaEle.textContent).toBe('0/100/100');\n\n    // Change to trigger\n    hueEle.click();\n    await nextTick();\n    expect(hueEle.textContent).toBe('0/359/33');\n\n    alphaEle.click();\n    await nextTick();\n    expect(alphaEle.textContent).toBe('0/100/33');\n  });\n\n  it('ColorBlock support innerClassName and innerStyle', () => {\n    const wrapper = mount(ColorBlock, {\n      props: {\n        prefixCls: 'test',\n        color: 'red',\n        innerClassName: 'my-inner-class',\n        innerStyle: { color: '#903' },\n      },\n    });\n\n    const container = wrapper.element;\n    const innerDiv = container.querySelector(\n      '.test-color-block-inner',\n    ) as HTMLElement;\n\n    expect(innerDiv).toHaveClass('my-inner-class');\n    expect(innerDiv).toHaveStyle({ color: '#903' });\n  });\n});\n"
+  },
+  "diagnostics": [
+   {
+    "file": "tests/components.test.ts",
+    "line": 53,
+    "column": 19,
+    "code": "TS2322",
+    "message": "Type 'DefineComponent<ExtractPropTypes<{ type: { type: StringConstructor; required: false; }; min: { type: NumberConstructor; required: false; }; max: { type: NumberConstructor; required: false; }; value: { ...; }; prefixCls: { ...; }; onChange: { ...; }; }>, ... 18 more ..., any>' is not assignable to type 'Component<BaseSliderProps> | undefined'.",
+    "kat": "C/D-test",
+    "expectedLinked": false
+   }
+  ]
+ },
+ "GOODBOY008__r-shell__ConnectionDialog__react-to-vue": {
+  "allowedFiles": [
+   "src/components/connection-dialog.vue",
+   "src/components/ui/button.vue",
+   "src/components/ui/card.vue",
+   "src/components/ui/dialog.vue",
+   "src/components/ui/input.vue",
+   "src/components/ui/label.vue",
+   "src/components/ui/select.vue",
+   "src/components/ui/separator.vue",
+   "src/components/ui/switch.vue",
+   "src/components/ui/tabs.vue"
+  ],
+  "aliases": [
+   {
+    "prefix": "@/",
+    "target": "src"
+   },
+   {
+    "prefix": "~/",
+    "target": "src"
+   },
+   {
+    "prefix": "src/",
+    "target": "src"
+   }
+  ],
+  "files": {
+   "src/__tests__/connection-dialog-folder.test.ts": "/**\n * Tests for ConnectionDialog folder pre-selection via initialFolder prop:\n * - Pre-select folder when initialFolder is provided (new connection from folder context menu)\n * - Ignore initialFolder when editing an existing connection\n * - Default to 'All Connections' when no initialFolder is set\n */\nimport { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';\nimport { enableAutoUnmount, mount } from '@vue/test-utils';\nimport { ConnectionDialog } from '../components/connection-dialog.vue';\n\nvi.mock('@tauri-apps/api/core', () => ({\n  invoke: vi.fn(),\n}));\n\nvi.mock('sonner', () => ({\n  toast: { error: vi.fn(), info: vi.fn(), success: vi.fn() },\n}));\n\nconst mockFolders = [\n  { path: 'All Connections' },\n  { path: 'Work' },\n  { path: 'Personal' },\n  { path: 'Work/ProjectA' },\n];\n\nvi.mock('../lib/connection-storage', () => ({\n  ConnectionStorageManager: {\n    getValidFolders: vi.fn(() => mockFolders),\n  },\n}));\n\nvi.mock('../lib/connection-profiles', () => ({\n  ConnectionProfileManager: {\n    getProfiles: vi.fn(() => []),\n  },\n}));\n\nconst defaultConnection = {\n  name: 'My Server',\n  host: '192.168.1.1',\n  port: 22,\n  username: 'admin',\n  protocol: 'SSH' as const,\n  authMethod: 'password' as const,\n  folder: 'Personal',\n  id: 'conn-1',\n};\n\nenableAutoUnmount(afterEach);\n\nbeforeEach(() => {\n  vi.clearAllMocks();\n});\n\n/**\n * Helper: get the folder select trigger (second combobox - first is protocol).\n * The dialog has two <Select>s: protocol (SSH/Telnet/...) and folder.\n * We query the rendered document and take the second combobox.\n */\nfunction getFolderSelect(): HTMLElement {\n  const combos = document.body.querySelectorAll<HTMLElement>('[role=\"combobox\"]');\n  // combos[0] = protocol select (shows \"SSH\"), combos[1] = folder select\n  return combos[1];\n}\n\ntype ConnectionDialogProps = InstanceType<typeof ConnectionDialog>['$props'];\n\ndescribe('ConnectionDialog folder pre-selection', () => {\n  function renderDialog(props: Partial<ConnectionDialogProps> = {}) {\n    return mount(ConnectionDialog, {\n      attachTo: document.body,\n      props: {\n        open: true,\n        onOpenChange: vi.fn(),\n        onConnect: vi.fn(),\n        editingConnection: null,\n        ...props,\n      },\n    });\n  }\n\n  it('pre-selects the folder when initialFolder is provided', () => {\n    renderDialog({ initialFolder: 'Work' });\n\n    const folderSelect = getFolderSelect();\n    expect(folderSelect.textContent).toContain('Work');\n  });\n\n  it('defaults to \"All Connections\" when no initialFolder is set', () => {\n    renderDialog({ initialFolder: undefined });\n\n    const folderSelect = getFolderSelect();\n    expect(folderSelect.textContent).toContain('All Connections');\n  });\n\n  it('hides the folder select when editing (initialFolder is ignored gracefully)', () => {\n    renderDialog({\n      initialFolder: 'Work',\n      editingConnection: { ...defaultConnection, folder: 'Personal' },\n    });\n\n    // When editing, saveAsConnection is false, so the folder select is not rendered.\n    // Only the protocol select (combobox) should exist.\n    const combos = document.body.querySelectorAll('[role=\"combobox\"]');\n    expect(combos).toHaveLength(1);\n    expect(combos[0].textContent).toContain('SSH');\n  });\n\n  it('uses folder from initialFolder over default \"All Connections\"', () => {\n    renderDialog({ initialFolder: 'Work/ProjectA' });\n\n    const folderSelect = getFolderSelect();\n    expect(folderSelect.textContent).toContain('Work/ProjectA');\n  });\n});\n"
+  },
+  "diagnostics": [
+   {
+    "file": "src/__tests__/connection-dialog-folder.test.ts",
+    "line": 99,
+    "column": 50,
+    "code": "TS2353",
+    "message": "Object literal may only specify known properties, and 'folder' does not exist in type 'ConnectionConfig'.",
+    "kat": "C/D-test",
+    "expectedLinked": false
+   },
+   {
+    "file": "src/__tests__/connection-dialog-folder.test.ts",
+    "line": 76,
+    "column": 9,
+    "code": "TS2322",
+    "message": "Type 'null' is not assignable to type 'Record<string, any> | undefined'.",
+    "kat": "C/D-test",
+    "expectedLinked": false
+   }
+  ]
+ },
+ "kqito__use-tus__useTusStore__react-to-vue": {
+  "allowedFiles": [
+   "src/TusClientProvider/TusClientProvider.vue",
+   "src/TusClientProvider/store/contexts.ts",
+   "src/TusClientProvider/store/tusClientReducer.ts",
+   "src/useTusStore/useTusStore.ts",
+   "src/utils/options/useAutoAbort.ts"
+  ],
+  "aliases": [
+   {
+    "prefix": "@/",
+    "target": "src"
+   },
+   {
+    "prefix": "~/",
+    "target": "src"
+   }
+  ],
+  "files": {
+   "src/TusClientProvider/index.ts": "export { TusClientProvider } from \"./TusClientProvider.vue\";\nexport type { TusClientProviderProps } from \"./TusClientProvider.vue\";\nexport type { DefaultOptions } from \"./types\";\n"
+  },
+  "diagnostics": [
+   {
+    "file": "src/TusClientProvider/index.ts",
+    "line": 1,
+    "column": 10,
+    "code": "TS2724",
+    "message": "'\"./TusClientProvider.vue\"' has no exported member named 'TusClientProvider'. Did you mean 'TusClientProviderProps'?",
+    "kat": "A-modul",
+    "expectedLinked": true
+   }
+  ]
+ },
+ "dm4t2__vue-currency-input__useCurrencyInput__vue-to-react": {
+  "allowedFiles": [
+   "src/api.ts",
+   "src/useCurrencyInput.ts"
+  ],
+  "aliases": [
+   {
+    "prefix": "@/",
+    "target": "src"
+   },
+   {
+    "prefix": "~/",
+    "target": "src"
+   }
+  ],
+  "files": {
+   "src/currencyFormat.ts": "import { escapeRegExp, substringBefore } from './utils'\nimport { CurrencyDisplay, CurrencyInputOptions } from './api'\n\nexport const DECIMAL_SEPARATORS = [\n  ',', // comma\n  '.', // dot\n  '٫', // Persian Momayyez\n  '。' // Chinese dot\n]\nexport const INTEGER_PATTERN = '(0|[1-9]\\\\d*)'\n\nexport default class CurrencyFormat {\n  options: Intl.NumberFormatOptions\n  locale?: string\n  currency?: string\n  digits: string[]\n  decimalSymbol: string | undefined\n  groupingSymbol: string | undefined\n  minusSign: string | undefined\n  minimumFractionDigits: number\n  maximumFractionDigits: number\n  prefix: string\n  negativePrefix: string\n  suffix: string\n  negativeSuffix: string\n\n  constructor(options: CurrencyInputOptions) {\n    const { currency, currencyDisplay, locale, precision, accountingSign, useGrouping } = options\n    this.locale = locale\n    this.options = {\n      currency,\n      useGrouping,\n      style: 'currency',\n      currencySign: accountingSign ? 'accounting' : undefined,\n      currencyDisplay: currencyDisplay !== CurrencyDisplay.hidden ? currencyDisplay : undefined\n    }\n    const numberFormat = new Intl.NumberFormat(locale, this.options)\n    const formatParts = numberFormat.formatToParts(123456)\n\n    this.currency = formatParts.find(({ type }) => type === 'currency')?.value\n    this.digits = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map((i) => i.toLocaleString(locale))\n    this.decimalSymbol = formatParts.find(({ type }) => type === 'decimal')?.value\n    this.groupingSymbol = formatParts.find(({ type }) => type === 'group')?.value\n    this.minusSign = numberFormat.formatToParts(-1).find(({ type }) => type === 'minusSign')?.value\n\n    if (this.decimalSymbol === undefined) {\n      this.minimumFractionDigits = this.maximumFractionDigits = 0\n    } else if (typeof precision === 'number') {\n      this.minimumFractionDigits = this.maximumFractionDigits = precision\n    } else {\n      this.minimumFractionDigits = precision?.min ?? numberFormat.resolvedOptions().minimumFractionDigits\n      this.maximumFractionDigits = precision?.max ?? numberFormat.resolvedOptions().maximumFractionDigits\n    }\n\n    const getPrefix = (str: string) => {\n      return substringBefore(str, this.digits[1])\n    }\n    const getSuffix = (str: string) => {\n      return str.substring(str.lastIndexOf(this.decimalSymbol ? this.digits[0] : this.digits[1]) + 1)\n    }\n\n    this.prefix = getPrefix(numberFormat.format(1))\n    this.suffix = getSuffix(numberFormat.format(1))\n    this.negativePrefix = getPrefix(numberFormat.format(-1))\n    this.negativeSuffix = getSuffix(numberFormat.format(-1))\n  }\n\n  parse(str: string | null): number | null {\n    if (str) {\n      const negative = this.isNegative(str)\n      str = this.normalizeDigits(str)\n      str = this.stripCurrency(str, negative)\n      str = this.stripSignLiterals(str)\n      const fraction = this.decimalSymbol ? `(?:${escapeRegExp(this.decimalSymbol)}(\\\\d*))?` : ''\n      const match = this.stripGroupingSeparator(str).match(new RegExp(`^${INTEGER_PATTERN}${fraction}$`))\n      if (match && this.isValidIntegerFormat(this.decimalSymbol ? str.split(this.decimalSymbol)[0] : str, Number(match[1]))) {\n        return Number(`${negative ? '-' : ''}${this.onlyDigits(match[1])}.${this.onlyDigits(match[2] || '')}`)\n      }\n    }\n    return null\n  }\n\n  isValidIntegerFormat(formattedNumber: string, integerNumber: number): boolean {\n    const options = { ...this.options, minimumFractionDigits: 0 }\n    return [\n      this.stripCurrency(this.normalizeDigits(integerNumber.toLocaleString(this.locale, { ...options, useGrouping: true })), false),\n      this.stripCurrency(this.normalizeDigits(integerNumber.toLocaleString(this.locale, { ...options, useGrouping: false })), false)\n    ].includes(formattedNumber)\n  }\n\n  format(\n    value: number | null,\n    options: Intl.NumberFormatOptions = {\n      minimumFractionDigits: this.minimumFractionDigits,\n      maximumFractionDigits: this.maximumFractionDigits\n    }\n  ): string {\n    return value != null ? value.toLocaleString(this.locale, { ...this.options, ...options }) : ''\n  }\n\n  toFraction(str: string): string {\n    return `${this.digits[0]}${this.decimalSymbol}${this.onlyLocaleDigits(str.substring(1)).substring(0, this.maximumFractionDigits)}`\n  }\n\n  isFractionIncomplete(str: string): boolean {\n    return !!this.normalizeDigits(this.stripGroupingSeparator(str)).match(new RegExp(`^${INTEGER_PATTERN}${escapeRegExp(this.decimalSymbol as string)}$`))\n  }\n\n  isNegative(str: string): boolean {\n    return (\n      str.startsWith(this.negativePrefix) ||\n      (this.minusSign === undefined && (str.startsWith('(') || str.startsWith('-'))) ||\n      (this.minusSign !== undefined && str.replace('-', this.minusSign).startsWith(this.minusSign))\n    )\n  }\n\n  insertCurrency(str: string, negative: boolean): string {\n    return `${negative ? this.negativePrefix : this.prefix}${str}${negative ? this.negativeSuffix : this.suffix}`\n  }\n\n  stripGroupingSeparator(str: string): string {\n    return this.groupingSymbol !== undefined ? str.replace(new RegExp(escapeRegExp(this.groupingSymbol), 'g'), '') : str\n  }\n\n  stripSignLiterals(str: string): string {\n    if (this.minusSign !== undefined) {\n      return str.replace('-', this.minusSign).replace(this.minusSign, '')\n    } else {\n      return str.replace(/[-()]/g, '')\n    }\n  }\n\n  stripCurrency(str: string, negative: boolean): string {\n    return str.replace(negative ? this.negativePrefix : this.prefix, '').replace(negative ? this.negativeSuffix : this.suffix, '')\n  }\n\n  normalizeDecimalSeparator(str: string, from: number): string {\n    DECIMAL_SEPARATORS.forEach((s) => {\n      str = str.substring(0, from) + str.substring(from).replace(s, this.decimalSymbol as string)\n    })\n    return str\n  }\n\n  normalizeDigits(str: string): string {\n    if (this.digits[0] !== '0') {\n      this.digits.forEach((digit, index) => {\n        str = str.replace(new RegExp(digit, 'g'), String(index))\n      })\n    }\n    return str\n  }\n\n  onlyDigits(str: string): string {\n    return this.normalizeDigits(str).replace(/\\D+/g, '')\n  }\n\n  onlyLocaleDigits(str: string): string {\n    return str.replace(new RegExp(`[^${this.digits.join('')}]*`, 'g'), '')\n  }\n}\n"
+  },
+  "diagnostics": [
+   {
+    "file": "src/currencyFormat.ts",
+    "line": 51,
+    "column": 7,
+    "code": "TS2322",
+    "message": "Type 'number | undefined' is not assignable to type 'number'.",
+    "kat": "C/D-fest-src",
+    "expectedLinked": false
+   },
+   {
+    "file": "src/currencyFormat.ts",
+    "line": 52,
+    "column": 7,
+    "code": "TS2322",
+    "message": "Type 'number | undefined' is not assignable to type 'number'.",
+    "kat": "C/D-fest-src",
+    "expectedLinked": false
+   }
+  ]
+ },
+ "devbaji__vue3-google-login__GoogleLogin__vue-to-react": {
+  "allowedFiles": [
+   "src/components/GoogleLogin.tsx",
+   "src/composables/useGoogleSdk.ts",
+   "src/google/client.ts",
+   "src/index.ts",
+   "src/state.ts"
+  ],
+  "aliases": [
+   {
+    "prefix": "@/",
+    "target": "src"
+   },
+   {
+    "prefix": "~/",
+    "target": "src"
+   }
+  ],
+  "files": {
+   "tests/helpers/reset-state.tsx": "import state, { libraryState } from \"@/state\";\nimport config from \"@/config\";\nimport type { Google } from \"@/types\";\n\nexport function resetPluginAndLibraryState(): void {\n  libraryState.apiLoaded = false;\n  libraryState.apiLoadIntitited = false;\n\n  state.clientId = null;\n  state.popupType = \"CODE\";\n  state.prompt = false;\n  state.autoLogin = false;\n  state.idConfiguration = null;\n  Object.assign(state.buttonConfig, config.defaultButtonConfig);\n  state.callback = () => {};\n  state.error = null;\n\n  delete (window as Window & { google?: Google }).google;\n}\n"
+  },
+  "diagnostics": [
+   {
+    "file": "tests/helpers/reset-state.tsx",
+    "line": 18,
+    "column": 10,
+    "code": "TS2790",
+    "message": "The operand of a 'delete' operator must be optional.",
+    "kat": "C/D-test",
+    "expectedLinked": false
+   }
+  ]
+ },
+ "zosmaai__zosma-cowork__MessageInput__react-to-vue": {
+  "allowedFiles": [
+   "src/components/CommandPalette.vue",
+   "src/components/FileMentionPopup.vue",
+   "src/components/FilePreviewChip.vue",
+   "src/components/MessageInput.vue",
+   "src/components/ModelSelector.vue",
+   "src/components/ui/scroll-area.vue",
+   "src/hooks/useFileMention.ts",
+   "src/hooks/usePasteDetection.ts",
+   "src/lib/telemetry.ts"
+  ],
+  "aliases": [
+   {
+    "prefix": "@/",
+    "target": "src"
+   },
+   {
+    "prefix": "~/",
+    "target": "src"
+   },
+   {
+    "prefix": "src/",
+    "target": "src"
+   }
+  ],
+  "files": {
+   "src/components/MessageInput.paste.test.ts": "import { cleanupMocks } from \"@/test/mocks\";\nimport { screen } from \"@testing-library/dom\";\nimport userEvent from \"@testing-library/user-event\";\nimport { afterEach, describe, expect, it, vi } from \"vitest\";\nimport { mount, enableAutoUnmount } from \"@vue/test-utils\";\n\nimport { MessageInput } from \"./MessageInput.vue\";\n\nenableAutoUnmount(afterEach);\n\nconst wrappers: ReturnType<typeof mount>[] = [];\nfunction render(props: Record<string, unknown>) {\n\tconst wrapper = mount(MessageInput, { props, attachTo: document.body });\n\twrappers.push(wrapper);\n\treturn wrapper;\n}\n\ndescribe(\"MessageInput paste detection\", () => {\n\tafterEach(() => {\n\t\tfor (const wrapper of wrappers.splice(0)) wrapper.unmount();\n\t\tcleanupMocks();\n\t});\n\n\tit(\"shows pasted image preview when pasteHandler gets image data\", () => {\n\t\trender({ onSend: vi.fn() });\n\t\t// Component renders with a textarea for input\n\t\texpect(screen.getByRole(\"textbox\")).toBeInTheDocument();\n\t});\n\n\tit(\"includes image data in prompt when sending with pasted image\", async () => {\n\t\tconst onSend = vi.fn();\n\t\trender({ onSend });\n\n\t\tconst textarea = screen.getByRole(\"textbox\");\n\n\t\t// Type some text\n\t\tconst user = (await import(\"@testing-library/user-event\")).default.setup();\n\t\tawait user.type(textarea, \"Check this\");\n\n\t\t// Send\n\t\tconst sendBtn = screen.getByRole(\"button\", { name: /send/i });\n\t\tawait user.click(sendBtn);\n\n\t\texpect(onSend).toHaveBeenCalledWith(\"Check this\");\n\t});\n});\n"
+  },
+  "diagnostics": [
+   {
+    "file": "src/components/MessageInput.paste.test.ts",
+    "line": 13,
+    "column": 40,
+    "code": "TS2322",
+    "message": "Type 'Record<string, unknown>' is not assignable to type 'VNodeProps & { __v_isVNode?: undefined; [Symbol.iterator]?: undefined; } & Record<string, any> & Partial<{ disabled: boolean; modelSelectorOpen: boolean; streaming: boolean; }> & Omit<...>'.",
+    "kat": "C/D-test",
+    "expectedLinked": false
+   }
+  ]
+ },
+ "taroify__taroify__FixedView__react-to-vue": {
+  "allowedFiles": [
+   "src/fixed-view/fixed-view.shared.vue",
+   "src/fixed-view/fixed-view.vue",
+   "src/hooks/index.vue",
+   "src/hooks/use-height.ts",
+   "src/hooks/use-rendered-effect.vue",
+   "src/hooks/use-window-resize.vue",
+   "src/placeholder/use-placeholder.vue",
+   "src/safe-area/safe-area.vue",
+   "src/utils/format/unit.ts",
+   "src/utils/merge-style.ts"
+  ],
+  "aliases": [
+   {
+    "prefix": "@taroify/core",
+    "target": "src/index.ts"
+   },
+   {
+    "prefix": "@taroify/core/",
+    "target": "src"
+   },
+   {
+    "prefix": "@/",
+    "target": "src"
+   },
+   {
+    "prefix": "~/",
+    "target": "src"
+   }
+  ],
+  "files": {
+   "src/fixed-view/__tests__/fixed-view.test.ts": "import { mount } from \"@vue/test-utils\"\nimport { h } from \"vue\"\nimport { beforeEach, describe, expect, it, vi } from \"vitest\"\nimport { prefixClassname } from \"../../styles/index\"\nimport FixedView from \"../fixed-view.vue\"\nimport useHeight from \"../../hooks/use-height\"\n\nvi.mock(\"../../hooks/use-height\", () => ({ default: vi.fn() }))\n\nconst mockedUseHeight = vi.mocked(useHeight)\n\ndescribe(\"<FixedView />\", () => {\n  beforeEach(() => {\n    mockedUseHeight.mockReset()\n  })\n\n  it(\"should keep placeholder height when measurement falls back to zero\", async () => {\n    mockedUseHeight.mockReturnValueOnce(97).mockReturnValueOnce(0)\n\n    const wrapper = mount(FixedView, {\n      props: {\n        position: \"top\",\n        placeholder: true,\n      },\n      slots: {\n        default: () => h(\"span\", \"content\"),\n      },\n    })\n\n    const el = wrapper.find(`.${prefixClassname(\"fixed-view__placeholder\")}`)\n      .element as HTMLElement\n    expect(el.getAttribute(\"style\")).toContain(\"height: 97px\")\n\n    await wrapper.setProps({})\n\n    expect(el.getAttribute(\"style\")).toContain(\"height: 97px\")\n  })\n\n  it(\"should pass safeAreaProps to the safe area\", () => {\n    mockedUseHeight.mockReturnValue(0)\n\n    const wrapper = mount(FixedView, {\n      props: {\n        position: \"bottom\",\n        safeArea: \"bottom\",\n        safeAreaProps: {\n          className: \"custom-safe-area\",\n          style: { backgroundColor: \"transparent\" },\n        },\n      },\n      slots: {\n        default: () => h(\"span\", \"content\"),\n      },\n    })\n\n    const safeArea = wrapper.find(`.${prefixClassname(\"safe-area--bottom\")}`)\n\n    expect(safeArea.classes()).toContain(\"custom-safe-area\")\n    expect(window.getComputedStyle(safeArea.element).backgroundColor).toBe(\n      \"rgba(0, 0, 0, 0)\",\n    )\n  })\n})\n"
+  },
+  "diagnostics": [
+   {
+    "file": "src/fixed-view/__tests__/fixed-view.test.ts",
+    "line": 18,
+    "column": 41,
+    "code": "TS2345",
+    "message": "Argument of type 'number' is not assignable to parameter of type 'Ref<number, number>'.",
+    "kat": "C/D-test",
+    "expectedLinked": false
+   },
+   {
+    "file": "src/fixed-view/__tests__/fixed-view.test.ts",
+    "line": 18,
+    "column": 65,
+    "code": "TS2345",
+    "message": "Argument of type 'number' is not assignable to parameter of type 'Ref<number, number>'.",
+    "kat": "C/D-test",
+    "expectedLinked": false
+   },
+   {
+    "file": "src/fixed-view/__tests__/fixed-view.test.ts",
+    "line": 40,
+    "column": 37,
+    "code": "TS2345",
+    "message": "Argument of type 'number' is not assignable to parameter of type 'Ref<number, number>'.",
+    "kat": "C/D-test",
+    "expectedLinked": false
+   }
+  ]
+ },
+ "ismail9k__vue3-carousel__ARIA__vue-to-react": {
+  "allowedFiles": [
+   "src/components/ARIA/ARIA.ts",
+   "src/components/Carousel/Carousel.types.ts",
+   "src/shared/injectSymbols.ts",
+   "src/shared/slideRegistry.ts"
+  ],
+  "aliases": [
+   {
+    "prefix": "@/",
+    "target": "src"
+   },
+   {
+    "prefix": "rollup/parseAst",
+    "target": "node_modules/rollup/dist/parseAst"
+   },
+   {
+    "prefix": "~/",
+    "target": "src"
+   }
+  ],
+  "files": {
+   "tests/integration/aria.spec.tsx": "import { render } from '@testing-library/react'\nimport { afterEach, describe, expect, it, vi } from 'vitest'\n\nimport {\n  I18N_DEFAULT_CONFIG,\n  injectCarousel,\n  InjectedCarousel,\n} from '@/index'\n\nimport { ARIA } from '../../src/components/ARIA'\n\ndescribe('Aria.ts', () => {\n  const consoleMock = vi.spyOn(console, 'warn').mockImplementation(() => undefined)\n\n  const makeCarouselInject = (): Partial<InjectedCarousel> => {\n    return {\n      config: {\n        i18n: {\n          ...I18N_DEFAULT_CONFIG\n        },\n      },\n      slidesCount: 3,\n      currentSlide: 1,\n    }\n  }\n\n  afterEach(() => {\n    consoleMock.mockReset()\n  })\n\n  it('renders properly with a carousel', async () => {\n    const inject = makeCarouselInject()\n    const { container } = render(\n      <injectCarousel.Provider value={inject}>\n        <ARIA />\n      </injectCarousel.Provider>\n    )\n\n    expect(container.innerHTML).toContain('Item 2 of 3')\n  })\n\n  it(\"doesn't render without a carousel\", async () => {\n    const { container } = render(<ARIA />)\n\n    expect(consoleMock).toHaveBeenCalledOnce()\n    expect(container.innerHTML).toBe('')\n  })\n})\n"
+  },
+  "diagnostics": [
+   {
+    "file": "tests/integration/aria.spec.tsx",
+    "line": 17,
+    "column": 7,
+    "code": "TS2740",
+    "message": "Type '{ i18n: { ariaGallery: \"Gallery\"; ariaNavigateToPage: \"Navigate to page {slideNumber}\"; ariaNavigateToSlide: \"Navigate to slide {slideNumber}\"; ariaNextSlide: \"Navigate to next slide\"; ... 5 more ...; itemXofY: \"Item {currentSlide} of {slidesCount}\"; }; }' is missing the following properties from type 'CarouselConfig': enabled, gap, height, ignoreAnimations, and 5 more.",
+    "kat": "C/D-test",
+    "expectedLinked": false
+   }
+  ]
+ },
+ "VKCOM__VKUI__Input__react-to-vue": {
+  "allowedFiles": [
+   "src/components/AdaptivityProvider/AdaptivityContext.vue",
+   "src/components/AdaptivityProvider/AdaptivityProvider.vue",
+   "src/components/AppRoot/ScrollContext.vue",
+   "src/components/ConfigProvider/ConfigProviderContext.vue",
+   "src/components/ConfigProvider/ConfigProviderOverride.vue",
+   "src/components/ConfigProvider/ConfigProviderSubContexts.vue",
+   "src/components/FormField/FormField.vue",
+   "src/components/Input/Input.vue",
+   "src/components/RootComponent/RootComponent.vue",
+   "src/components/Typography/Text/Text.vue",
+   "src/components/Typography/Typography.vue",
+   "src/components/UnstyledTextField/UnstyledTextField.vue",
+   "src/components/VisuallyHidden/VisuallyHidden.vue",
+   "src/helpers/getMergedSameEventsByProps.ts",
+   "src/helpers/mergeStyle.ts",
+   "src/hooks/useAdaptivity.ts",
+   "src/hooks/useExternRef.ts",
+   "src/hooks/useFocusWithin.ts",
+   "src/hooks/useMergeProps.ts",
+   "src/lib/accessibility.ts",
+   "src/lib/children.ts",
+   "src/lib/dom.vue",
+   "src/lib/useIsomorphicLayoutEffect.ts",
+   "src/lib/utils.ts",
+   "src/testing/utils.vue",
+   "src/types.ts"
+  ],
+  "aliases": [
+   {
+    "prefix": "@vkui-e2e/test",
+    "target": "src/testing/e2e/index.playwright"
+   },
+   {
+    "prefix": "@vkui-e2e/playground-helpers",
+    "target": "src/testing/e2e/index.playground"
+   },
+   {
+    "prefix": "@vkui-e2e/utils",
+    "target": "src/testing/e2e/utils"
+   },
+   {
+    "prefix": "@/",
+    "target": "src"
+   },
+   {
+    "prefix": "~/",
+    "target": "src"
+   }
+  ],
+  "files": {
+   "src/hooks/useFocusVisibleClassName.ts": "import { classNames } from '@vkontakte/vkjs';\nimport type { LiteralUnion } from '../types';\nimport styles from '../styles/focusVisible.module.css';\n\nexport const focusVisiblePresetModeClassNames: Record<'inside' | 'outside', string> = {\n  inside: styles.focusVisibleModeInside,\n  outside: styles.focusVisibleModeOutside,\n};\n\ntype FocusVisiblePresetMode = keyof typeof focusVisiblePresetModeClassNames;\n\nexport type FocusVisibleMode = LiteralUnion<FocusVisiblePresetMode, string>;\n\nconst isPresetMode = (mode: FocusVisibleMode): mode is FocusVisiblePresetMode =>\n  mode === 'inside' || mode === 'outside';\n\nexport interface FocusVisibleModeProps {\n  /**\n   * Стиль аутлайна focus visible. Если передать произвольную строку, она добавится как css-класс при :focus-visible\n   */\n  focusVisibleMode?: FocusVisibleMode | undefined;\n}\n\nexport interface UseFocusVisibleClassNameProps {\n  focusVisible?: boolean | undefined;\n  mode?: FocusVisibleMode | undefined;\n}\n\n/**\n * Используется для проброса классов состояния :focus-visible в компонент.\n *\n * Рулит исключительно классами. Чтобы определить, есть ли фокусное состояние,\n * используйте хуки `useFocusVisible()` и `useFocusWithin()`.\n */\nexport function useFocusVisibleClassName({\n  focusVisible = false,\n  mode = 'inside',\n}: UseFocusVisibleClassNameProps): string {\n  const modeClassName = isPresetMode(mode) ? focusVisiblePresetModeClassNames[mode] : mode;\n\n  const focusVisibleClassNames = classNames(\n    styles.focusVisible,\n    focusVisible && styles.focusVisibleFocused,\n    focusVisible && modeClassName,\n  );\n\n  return focusVisibleClassNames;\n}\n",
+   "src/lib/adaptivity/constants.ts": "import type { ValuesOfObject } from '../../types';\n\n/**\n * Public API.\n * Брейкпоинты на ширину.\n *\n * > Note: Используется порядковый номер вместо значений в пикселях... ¯\\_(ツ)_/¯\n */\nexport const ViewWidth = {\n  SMALL_MOBILE: 1,\n  MOBILE: 2,\n  SMALL_TABLET: 3,\n  TABLET: 4,\n  DESKTOP: 5,\n} as const;\n\nexport type ViewWidthType = ValuesOfObject<typeof ViewWidth>;\n\n/**\n * Public API.\n * Брейкпоинт на высоту.\n *\n * > Note: Используется порядковый номер вместо значений в пикселях... ¯\\_(ツ)_/¯\n */\nexport const ViewHeight = {\n  EXTRA_SMALL: 1,\n  SMALL: 2,\n  MEDIUM: 3,\n};\n\nexport type ViewHeightType = ValuesOfObject<typeof ViewHeight>;\n\n/**\n * Public API.\n * Классы размеров. Заимствованы из гайдлайнов Apple.\n *\n * Ссылки\n * - {@link https://www.figma.com/file/2sQl2eaxsp7RDRdMOeneEC/%F0%9F%92%A0-VKUI-Common-Library-%5BBeta%5D?node-id=3220%3A0 | Figma VKUI – Адаптивность}\n * - {@link https://developer.apple.com/design/human-interface-guidelines/foundations/layout/ | Layout - Foundations - Human Interface Guidelines - Design}\n *\n * @deprecated Since 8.0.0. Будет удалено в **VKUI v10** – используйте `DensityType` (см. https://github.com/VKCOM/VKUI/issues/9015).\n */\nexport const SizeType = {\n  COMPACT: 'compact',\n  REGULAR: 'regular',\n} as const; // TODO [>=10]: константу\n\n/**\n * Public API.\n * Классы размеров. Заимствованы из гайдлайнов Apple.\n *\n * Ссылки\n * - {@link https://www.figma.com/file/2sQl2eaxsp7RDRdMOeneEC/%F0%9F%92%A0-VKUI-Common-Library-%5BBeta%5D?node-id=3220%3A0 | Figma VKUI – Адаптивность}\n * - {@link https://developer.apple.com/design/human-interface-guidelines/foundations/layout/ | Layout - Foundations - Human Interface Guidelines - Design}\n\n */\nexport const DensityType = SizeType;\n\n/**\n * @deprecated Since 8.0.0. Удалить в **VKUI v10** – используйте `DensityType` (см. https://github.com/VKCOM/VKUI/issues/9015).\n * TODO [>=10]: удалить тип\n */\nexport type SizeTypeValues = ValuesOfObject<typeof SizeType>;\n\nexport type DensityTypeValues = ValuesOfObject<typeof DensityType>;\n\nexport const VIEW_WIDTH_TO_CSS_BREAKPOINT_MAP: Record<\n  ViewWidthType,\n  'smallMobileMinus' | 'mobile' | 'smallTablet' | 'tablet' | 'desktopPlus'\n> = {\n  [ViewWidth.SMALL_MOBILE]: 'smallMobileMinus',\n  [ViewWidth.MOBILE]: 'mobile',\n  [ViewWidth.SMALL_TABLET]: 'smallTablet',\n  [ViewWidth.TABLET]: 'tablet',\n  [ViewWidth.DESKTOP]: 'desktopPlus',\n} as const;\n",
+   "src/lib/adaptivity/functions.ts": "import type { Exact } from '../../types';\nimport type { PlatformType } from '../platform';\nimport { BREAKPOINTS } from './breakpoints';\nimport {\n  type SizeTypeValues,\n  VIEW_WIDTH_TO_CSS_BREAKPOINT_MAP,\n  ViewHeight,\n  type ViewHeightType,\n  ViewWidth,\n  type ViewWidthType,\n} from './constants';\nimport type { CSSBreakpointsClassNames, MediaQueries } from './types';\n\n/**\n * @public\n */\nexport function getViewWidthByViewportWidth(viewportWidth: number): ViewWidthType {\n  if (viewportWidth >= BREAKPOINTS.DESKTOP) {\n    return ViewWidth.DESKTOP;\n  }\n  if (viewportWidth >= BREAKPOINTS.TABLET) {\n    return ViewWidth.TABLET;\n  }\n  if (viewportWidth >= BREAKPOINTS.SMALL_TABLET) {\n    return ViewWidth.SMALL_TABLET;\n  }\n  if (viewportWidth >= BREAKPOINTS.MOBILE) {\n    return ViewWidth.MOBILE;\n  }\n  return ViewWidth.SMALL_MOBILE;\n}\n\nexport function getViewWidthByMediaQueries(mediaQueries: MediaQueries): ViewWidthType {\n  /* eslint-disable no-restricted-properties */\n  if (mediaQueries.desktopPlus.matches) {\n    return ViewWidth.DESKTOP;\n  }\n  if (mediaQueries.tablet.matches) {\n    return ViewWidth.TABLET;\n  }\n  if (mediaQueries.smallTablet.matches) {\n    return ViewWidth.SMALL_TABLET;\n  }\n  if (mediaQueries.mobile.matches) {\n    return ViewWidth.MOBILE;\n  }\n  /* eslint-enable no-restricted-properties */\n  return ViewWidth.SMALL_MOBILE;\n}\n\n/**\n * @public\n */\nexport function getViewHeightByViewportHeight(viewportHeight: number): ViewHeightType {\n  if (viewportHeight >= BREAKPOINTS.MEDIUM_HEIGHT) {\n    return ViewHeight.MEDIUM;\n  }\n  if (viewportHeight >= BREAKPOINTS.MOBILE_LANDSCAPE_HEIGHT) {\n    return ViewHeight.SMALL;\n  }\n  return ViewHeight.EXTRA_SMALL;\n}\n\nexport function getViewHeightByMediaQueries(mediaQueries: MediaQueries): ViewHeightType {\n  /* eslint-disable no-restricted-properties */\n  if (mediaQueries.mediumHeight.matches) {\n    return ViewHeight.MEDIUM;\n  }\n  if (mediaQueries.mobileLandscapeHeight.matches) {\n    return ViewHeight.SMALL;\n  }\n  /* eslint-enable no-restricted-properties */\n  return ViewHeight.EXTRA_SMALL;\n}\n\n/**\n * @deprecated Since 8.0.0. см. https://github.com/VKCOM/VKUI/issues/9015\n * TODO [>=10]: #9015 Удалить утилиту.\n */\nexport function getSizeX(viewWidth: ViewWidthType): SizeTypeValues {\n  return viewWidth <= ViewWidth.MOBILE ? 'compact' : 'regular';\n}\n\nexport function isCompactByViewWidth(\n  viewWidth: ViewWidthType | undefined,\n  hasPointer?: boolean,\n): boolean | undefined {\n  return viewWidth !== undefined && viewWidth >= ViewWidth.SMALL_TABLET && hasPointer;\n}\n\nexport function isCompactByViewHeight(viewHeight: ViewHeightType | undefined): boolean {\n  return viewHeight !== undefined && viewHeight <= ViewHeight.EXTRA_SMALL;\n}\n\nexport function getDensity(\n  viewWidth: ViewWidthType,\n  viewHeight: ViewHeightType,\n  hasPointer: boolean,\n): SizeTypeValues {\n  if (isCompactByViewWidth(viewWidth, hasPointer) || isCompactByViewHeight(viewHeight)) {\n    return 'compact';\n  }\n  return 'regular';\n}\n\n/**\n * Проверка на Desktop.\n *\n * Функция гарантировано вернёт `boolean` или `null` в зависимости от условий.\n *\n * Возвращаем `null` в случае, если у нас недостаточно данных, чтобы определить платформу.\n *\n * ⚠️ При передаче 'vkcom' всегда будет возвращать `true`.\n */\nexport function tryToCheckIsDesktop(\n  viewWidth: ViewWidthType,\n  viewHeight: ViewHeightType,\n  hasPointer: undefined | boolean,\n  platform?: PlatformType,\n): boolean;\nexport function tryToCheckIsDesktop(\n  viewWidth: ViewWidthType,\n  viewHeight: undefined,\n  hasPointer: boolean,\n  platform?: PlatformType,\n): boolean;\nexport function tryToCheckIsDesktop(\n  viewWidth: undefined | ViewWidthType,\n  viewHeight: undefined,\n  hasPointer: undefined,\n  platform?: PlatformType,\n): null;\nexport function tryToCheckIsDesktop(\n  viewWidth: undefined,\n  viewHeight: undefined | ViewHeightType,\n  hasPointer: undefined,\n  platform?: PlatformType,\n): null;\nexport function tryToCheckIsDesktop(\n  viewWidth: undefined,\n  viewHeight: undefined,\n  hasPointer: undefined | boolean,\n  platform?: PlatformType,\n): null;\nexport function tryToCheckIsDesktop(\n  viewWidth: undefined | ViewWidthType,\n  viewHeight: undefined | ViewHeightType,\n  hasPointer: undefined | boolean,\n  platform?: PlatformType,\n): null | boolean;\nexport function tryToCheckIsDesktop(\n  viewWidth: undefined | ViewWidthType,\n  viewHeight: undefined | ViewHeightType,\n  hasPointer: undefined | boolean,\n  platform?: PlatformType,\n): null | boolean {\n  // см. https://github.com/VKCOM/VKUI/pull/2473\n  const IS_VKCOM_CRUTCH = platform === 'vkcom';\n\n  if (\n    ((viewWidth === undefined || hasPointer === undefined) &&\n      (viewWidth === undefined || viewHeight === undefined)) ||\n    (hasPointer === undefined && viewHeight === undefined)\n  ) {\n    return IS_VKCOM_CRUTCH ? true : null;\n  }\n\n  const widthIsLikeDesktop = viewWidth >= ViewWidth.SMALL_TABLET;\n  const otherParametersIsLikeDesktop =\n    hasPointer || (viewHeight !== undefined ? viewHeight >= ViewHeight.MEDIUM : false);\n\n  return (widthIsLikeDesktop && otherParametersIsLikeDesktop) || IS_VKCOM_CRUTCH;\n}\n\n/**\n * Конвертирует `viewWidth` в CSS брейкпоинты (см. тесты для наглядности).\n *\n * > Note: используется восклицательный знак (!), чтобы принудить TS поверить, что св-во точно не может быть\n * > `undefined`. Это всё из-за применения `Partial<...>` для объекта.\n */\nexport function viewWidthToClassName<T extends Partial<CSSBreakpointsClassNames>>(\n  breakpointClassNames: Exact<CSSBreakpointsClassNames, T>,\n  viewWidth: ViewWidthType | 'none' = 'none',\n): string | null {\n  if (viewWidth === 'none') {\n    return breakpointClassNames.hasOwnProperty('none')\n      ? // eslint-disable-next-line @typescript-eslint/no-unnecessary-type-assertion\n        breakpointClassNames['none']!\n      : null;\n  }\n\n  const breakpoints: string[] = [];\n  const breakpointName = VIEW_WIDTH_TO_CSS_BREAKPOINT_MAP[viewWidth];\n\n  if (breakpointClassNames.hasOwnProperty(breakpointName)) {\n    // eslint-disable-next-line @typescript-eslint/no-unnecessary-type-assertion\n    breakpoints.push(breakpointClassNames[breakpointName]!);\n  }\n\n  if (viewWidth >= ViewWidth.MOBILE) {\n    if (breakpointClassNames.hasOwnProperty('mobilePlus')) {\n      // eslint-disable-next-line @typescript-eslint/no-unnecessary-type-assertion\n      breakpoints.push(breakpointClassNames['mobilePlus']!);\n    }\n  }\n\n  if (viewWidth >= ViewWidth.SMALL_TABLET) {\n    if (breakpointClassNames.hasOwnProperty('smallTabletPlus')) {\n      // eslint-disable-next-line @typescript-eslint/no-unnecessary-type-assertion\n      breakpoints.push(breakpointClassNames['smallTabletPlus']!);\n    }\n  } else {\n    if (breakpointClassNames.hasOwnProperty('smallTabletMinus')) {\n      // eslint-disable-next-line @typescript-eslint/no-unnecessary-type-assertion\n      breakpoints.push(breakpointClassNames['smallTabletMinus']!);\n    }\n  }\n\n  if (viewWidth >= ViewWidth.TABLET) {\n    if (breakpointClassNames.hasOwnProperty('tabletPlus')) {\n      // eslint-disable-next-line @typescript-eslint/no-unnecessary-type-assertion\n      breakpoints.push(breakpointClassNames['tabletPlus']!);\n    }\n  } else {\n    if (breakpointClassNames.hasOwnProperty('tabletMinus')) {\n      // eslint-disable-next-line @typescript-eslint/no-unnecessary-type-assertion\n      breakpoints.push(breakpointClassNames['tabletMinus']!);\n    }\n  }\n\n  return breakpoints.length > 0 ? breakpoints.join(' ') : null;\n}\n",
+   "src/lib/adaptivity/types.ts": "import type { ValuesOfObject } from '../../types';\nimport type { DensityType } from './constants';\n\nexport type CSSBreakpoints =\n  | 'desktopPlus'\n  | 'tabletPlus'\n  | 'tablet'\n  | 'tabletMinus'\n  | 'smallTabletPlus'\n  | 'smallTablet'\n  | 'smallTabletMinus'\n  | 'mobilePlus'\n  | 'mobile'\n  | 'smallMobileMinus';\n\nexport type CSSBreakpointsClassNames = Record<CSSBreakpoints | 'none', string>;\n\n/**\n * JS брейкпоинты выделены в отдельный тип, т.к. на данный момент нужны не все брейкпоинты, что используются в\n * адаптивности через CSS, а также имеются свои тонкости по типу `mobileLandscapeHeight`.\n */\nexport type JSBreakpoints =\n  | 'desktopPlus'\n  | 'tablet'\n  | 'smallTabletPlus'\n  | 'smallTablet'\n  | 'mobile'\n  | 'mediumHeight'\n  | 'mobileLandscapeHeight';\n\nexport type MediaQueries = Record<JSBreakpoints, MediaQueryList>;\n\ntype DensityTypeValue = ValuesOfObject<typeof DensityType>;\n\n/**\n * Используется в `packages/vkui/scripts/generateCSSCustomMedias.mjs`, который отвечает за генерацию\n * `packages/vkui/styles/customMedias.generated.css`.\n */\nexport type CSSCustomMedias = Record<\n  | `--density-${DensityTypeValue}`\n  | `--viewWidth-${CSSBreakpoints}`\n  | '--hover-has'\n  | '--hover-has-not'\n  | '--pointer-has'\n  | '--pointer-has-not'\n  | '--reduce-motion'\n  | '--desktop'\n  | '--mobile',\n  string\n>;\n"
+  },
+  "diagnostics": [
+   {
+    "file": "src/hooks/useFocusVisibleClassName.ts",
+    "line": 12,
+    "column": 32,
+    "code": "TS2315",
+    "message": "Type 'LiteralUnion' is not generic.",
+    "kat": "B-typdecl-fest",
+    "expectedLinked": true
+   },
+   {
+    "file": "src/lib/adaptivity/constants.ts",
+    "line": 17,
+    "column": 29,
+    "code": "TS2315",
+    "message": "Type 'ValuesOfObject' is not generic.",
+    "kat": "B-typdecl-fest",
+    "expectedLinked": true
+   },
+   {
+    "file": "src/lib/adaptivity/constants.ts",
+    "line": 31,
+    "column": 30,
+    "code": "TS2315",
+    "message": "Type 'ValuesOfObject' is not generic.",
+    "kat": "B-typdecl-fest",
+    "expectedLinked": true
+   },
+   {
+    "file": "src/lib/adaptivity/constants.ts",
+    "line": 63,
+    "column": 30,
+    "code": "TS2315",
+    "message": "Type 'ValuesOfObject' is not generic.",
+    "kat": "B-typdecl-fest",
+    "expectedLinked": true
+   },
+   {
+    "file": "src/lib/adaptivity/constants.ts",
+    "line": 65,
+    "column": 33,
+    "code": "TS2315",
+    "message": "Type 'ValuesOfObject' is not generic.",
+    "kat": "B-typdecl-fest",
+    "expectedLinked": true
+   },
+   {
+    "file": "src/lib/adaptivity/functions.ts",
+    "line": 182,
+    "column": 25,
+    "code": "TS2315",
+    "message": "Type 'Exact' is not generic.",
+    "kat": "B-typdecl-fest",
+    "expectedLinked": true
+   },
+   {
+    "file": "src/lib/adaptivity/types.ts",
+    "line": 33,
+    "column": 25,
+    "code": "TS2315",
+    "message": "Type 'ValuesOfObject' is not generic.",
+    "kat": "B-typdecl-fest",
+    "expectedLinked": true
+   }
+  ]
+ },
+ "VKCOM__VKUI__Header__react-to-vue": {
+  "allowedFiles": [
+   "src/components/AdaptivityProvider/AdaptivityContext.vue",
+   "src/components/AdaptivityProvider/AdaptivityProvider.vue",
+   "src/components/AppRoot/ScrollContext.vue",
+   "src/components/ConfigProvider/ConfigProvider.vue",
+   "src/components/ConfigProvider/ConfigProviderContext.vue",
+   "src/components/ConfigProvider/ConfigProviderOverride.vue",
+   "src/components/ConfigProvider/ConfigProviderSubContexts.vue",
+   "src/components/Header/Header.vue",
+   "src/components/RootComponent/RootComponent.vue",
+   "src/components/Typography/Caption/Caption.vue",
+   "src/components/Typography/Footnote/Footnote.vue",
+   "src/components/Typography/Headline/Headline.vue",
+   "src/components/Typography/Paragraph/Paragraph.vue",
+   "src/components/Typography/Subhead/Subhead.vue",
+   "src/components/Typography/Title/Title.vue",
+   "src/components/Typography/Typography.vue",
+   "src/helpers/mergeStyle.ts",
+   "src/hooks/useAdaptivity.ts",
+   "src/hooks/useAutoDetectDirection.ts",
+   "src/hooks/useMediaQueryMatch.ts",
+   "src/lib/accessibility.ts",
+   "src/lib/children.ts",
+   "src/lib/dom.vue",
+   "src/lib/tokens/TokensClassProvider.vue",
+   "src/lib/tokens/useTokenClassName.ts",
+   "src/lib/useIsomorphicLayoutEffect.ts",
+   "src/lib/utils.ts",
+   "src/testing/utils.vue",
+   "src/types.ts"
+  ],
+  "aliases": [
+   {
+    "prefix": "@vkui-e2e/test",
+    "target": "src/testing/e2e/index.playwright"
+   },
+   {
+    "prefix": "@vkui-e2e/playground-helpers",
+    "target": "src/testing/e2e/index.playground"
+   },
+   {
+    "prefix": "@vkui-e2e/utils",
+    "target": "src/testing/e2e/utils"
+   },
+   {
+    "prefix": "@/",
+    "target": "src"
+   },
+   {
+    "prefix": "~/",
+    "target": "src"
+   }
+  ],
+  "files": {
+   "src/lib/adaptivity/constants.ts": "import type { ValuesOfObject } from '../../types';\n\n/**\n * Public API.\n * Брейкпоинты на ширину.\n *\n * > Note: Используется порядковый номер вместо значений в пикселях... ¯\\_(ツ)_/¯\n */\nexport const ViewWidth = {\n  SMALL_MOBILE: 1,\n  MOBILE: 2,\n  SMALL_TABLET: 3,\n  TABLET: 4,\n  DESKTOP: 5,\n} as const;\n\nexport type ViewWidthType = ValuesOfObject<typeof ViewWidth>;\n\n/**\n * Public API.\n * Брейкпоинт на высоту.\n *\n * > Note: Используется порядковый номер вместо значений в пикселях... ¯\\_(ツ)_/¯\n */\nexport const ViewHeight = {\n  EXTRA_SMALL: 1,\n  SMALL: 2,\n  MEDIUM: 3,\n};\n\nexport type ViewHeightType = ValuesOfObject<typeof ViewHeight>;\n\n/**\n * Public API.\n * Классы размеров. Заимствованы из гайдлайнов Apple.\n *\n * Ссылки\n * - {@link https://www.figma.com/file/2sQl2eaxsp7RDRdMOeneEC/%F0%9F%92%A0-VKUI-Common-Library-%5BBeta%5D?node-id=3220%3A0 | Figma VKUI – Адаптивность}\n * - {@link https://developer.apple.com/design/human-interface-guidelines/foundations/layout/ | Layout - Foundations - Human Interface Guidelines - Design}\n *\n * @deprecated Since 8.0.0. Будет удалено в **VKUI v10** – используйте `DensityType` (см. https://github.com/VKCOM/VKUI/issues/9015).\n */\nexport const SizeType = {\n  COMPACT: 'compact',\n  REGULAR: 'regular',\n} as const; // TODO [>=10]: константу\n\n/**\n * Public API.\n * Классы размеров. Заимствованы из гайдлайнов Apple.\n *\n * Ссылки\n * - {@link https://www.figma.com/file/2sQl2eaxsp7RDRdMOeneEC/%F0%9F%92%A0-VKUI-Common-Library-%5BBeta%5D?node-id=3220%3A0 | Figma VKUI – Адаптивность}\n * - {@link https://developer.apple.com/design/human-interface-guidelines/foundations/layout/ | Layout - Foundations - Human Interface Guidelines - Design}\n\n */\nexport const DensityType = SizeType;\n\n/**\n * @deprecated Since 8.0.0. Удалить в **VKUI v10** – используйте `DensityType` (см. https://github.com/VKCOM/VKUI/issues/9015).\n * TODO [>=10]: удалить тип\n */\nexport type SizeTypeValues = ValuesOfObject<typeof SizeType>;\n\nexport type DensityTypeValues = ValuesOfObject<typeof DensityType>;\n\nexport const VIEW_WIDTH_TO_CSS_BREAKPOINT_MAP: Record<\n  ViewWidthType,\n  'smallMobileMinus' | 'mobile' | 'smallTablet' | 'tablet' | 'desktopPlus'\n> = {\n  [ViewWidth.SMALL_MOBILE]: 'smallMobileMinus',\n  [ViewWidth.MOBILE]: 'mobile',\n  [ViewWidth.SMALL_TABLET]: 'smallTablet',\n  [ViewWidth.TABLET]: 'tablet',\n  [ViewWidth.DESKTOP]: 'desktopPlus',\n} as const;\n",
+   "src/lib/adaptivity/functions.ts": "import type { Exact } from '../../types';\nimport type { PlatformType } from '../platform';\nimport { BREAKPOINTS } from './breakpoints';\nimport {\n  type SizeTypeValues,\n  VIEW_WIDTH_TO_CSS_BREAKPOINT_MAP,\n  ViewHeight,\n  type ViewHeightType,\n  ViewWidth,\n  type ViewWidthType,\n} from './constants';\nimport type { CSSBreakpointsClassNames, MediaQueries } from './types';\n\n/**\n * @public\n */\nexport function getViewWidthByViewportWidth(viewportWidth: number): ViewWidthType {\n  if (viewportWidth >= BREAKPOINTS.DESKTOP) {\n    return ViewWidth.DESKTOP;\n  }\n  if (viewportWidth >= BREAKPOINTS.TABLET) {\n    return ViewWidth.TABLET;\n  }\n  if (viewportWidth >= BREAKPOINTS.SMALL_TABLET) {\n    return ViewWidth.SMALL_TABLET;\n  }\n  if (viewportWidth >= BREAKPOINTS.MOBILE) {\n    return ViewWidth.MOBILE;\n  }\n  return ViewWidth.SMALL_MOBILE;\n}\n\nexport function getViewWidthByMediaQueries(mediaQueries: MediaQueries): ViewWidthType {\n  /* eslint-disable no-restricted-properties */\n  if (mediaQueries.desktopPlus.matches) {\n    return ViewWidth.DESKTOP;\n  }\n  if (mediaQueries.tablet.matches) {\n    return ViewWidth.TABLET;\n  }\n  if (mediaQueries.smallTablet.matches) {\n    return ViewWidth.SMALL_TABLET;\n  }\n  if (mediaQueries.mobile.matches) {\n    return ViewWidth.MOBILE;\n  }\n  /* eslint-enable no-restricted-properties */\n  return ViewWidth.SMALL_MOBILE;\n}\n\n/**\n * @public\n */\nexport function getViewHeightByViewportHeight(viewportHeight: number): ViewHeightType {\n  if (viewportHeight >= BREAKPOINTS.MEDIUM_HEIGHT) {\n    return ViewHeight.MEDIUM;\n  }\n  if (viewportHeight >= BREAKPOINTS.MOBILE_LANDSCAPE_HEIGHT) {\n    return ViewHeight.SMALL;\n  }\n  return ViewHeight.EXTRA_SMALL;\n}\n\nexport function getViewHeightByMediaQueries(mediaQueries: MediaQueries): ViewHeightType {\n  /* eslint-disable no-restricted-properties */\n  if (mediaQueries.mediumHeight.matches) {\n    return ViewHeight.MEDIUM;\n  }\n  if (mediaQueries.mobileLandscapeHeight.matches) {\n    return ViewHeight.SMALL;\n  }\n  /* eslint-enable no-restricted-properties */\n  return ViewHeight.EXTRA_SMALL;\n}\n\n/**\n * @deprecated Since 8.0.0. см. https://github.com/VKCOM/VKUI/issues/9015\n * TODO [>=10]: #9015 Удалить утилиту.\n */\nexport function getSizeX(viewWidth: ViewWidthType): SizeTypeValues {\n  return viewWidth <= ViewWidth.MOBILE ? 'compact' : 'regular';\n}\n\nexport function isCompactByViewWidth(\n  viewWidth: ViewWidthType | undefined,\n  hasPointer?: boolean,\n): boolean | undefined {\n  return viewWidth !== undefined && viewWidth >= ViewWidth.SMALL_TABLET && hasPointer;\n}\n\nexport function isCompactByViewHeight(viewHeight: ViewHeightType | undefined): boolean {\n  return viewHeight !== undefined && viewHeight <= ViewHeight.EXTRA_SMALL;\n}\n\nexport function getDensity(\n  viewWidth: ViewWidthType,\n  viewHeight: ViewHeightType,\n  hasPointer: boolean,\n): SizeTypeValues {\n  if (isCompactByViewWidth(viewWidth, hasPointer) || isCompactByViewHeight(viewHeight)) {\n    return 'compact';\n  }\n  return 'regular';\n}\n\n/**\n * Проверка на Desktop.\n *\n * Функция гарантировано вернёт `boolean` или `null` в зависимости от условий.\n *\n * Возвращаем `null` в случае, если у нас недостаточно данных, чтобы определить платформу.\n *\n * ⚠️ При передаче 'vkcom' всегда будет возвращать `true`.\n */\nexport function tryToCheckIsDesktop(\n  viewWidth: ViewWidthType,\n  viewHeight: ViewHeightType,\n  hasPointer: undefined | boolean,\n  platform?: PlatformType,\n): boolean;\nexport function tryToCheckIsDesktop(\n  viewWidth: ViewWidthType,\n  viewHeight: undefined,\n  hasPointer: boolean,\n  platform?: PlatformType,\n): boolean;\nexport function tryToCheckIsDesktop(\n  viewWidth: undefined | ViewWidthType,\n  viewHeight: undefined,\n  hasPointer: undefined,\n  platform?: PlatformType,\n): null;\nexport function tryToCheckIsDesktop(\n  viewWidth: undefined,\n  viewHeight: undefined | ViewHeightType,\n  hasPointer: undefined,\n  platform?: PlatformType,\n): null;\nexport function tryToCheckIsDesktop(\n  viewWidth: undefined,\n  viewHeight: undefined,\n  hasPointer: undefined | boolean,\n  platform?: PlatformType,\n): null;\nexport function tryToCheckIsDesktop(\n  viewWidth: undefined | ViewWidthType,\n  viewHeight: undefined | ViewHeightType,\n  hasPointer: undefined | boolean,\n  platform?: PlatformType,\n): null | boolean;\nexport function tryToCheckIsDesktop(\n  viewWidth: undefined | ViewWidthType,\n  viewHeight: undefined | ViewHeightType,\n  hasPointer: undefined | boolean,\n  platform?: PlatformType,\n): null | boolean {\n  // см. https://github.com/VKCOM/VKUI/pull/2473\n  const IS_VKCOM_CRUTCH = platform === 'vkcom';\n\n  if (\n    ((viewWidth === undefined || hasPointer === undefined) &&\n      (viewWidth === undefined || viewHeight === undefined)) ||\n    (hasPointer === undefined && viewHeight === undefined)\n  ) {\n    return IS_VKCOM_CRUTCH ? true : null;\n  }\n\n  const widthIsLikeDesktop = viewWidth >= ViewWidth.SMALL_TABLET;\n  const otherParametersIsLikeDesktop =\n    hasPointer || (viewHeight !== undefined ? viewHeight >= ViewHeight.MEDIUM : false);\n\n  return (widthIsLikeDesktop && otherParametersIsLikeDesktop) || IS_VKCOM_CRUTCH;\n}\n\n/**\n * Конвертирует `viewWidth` в CSS брейкпоинты (см. тесты для наглядности).\n *\n * > Note: используется восклицательный знак (!), чтобы принудить TS поверить, что св-во точно не может быть\n * > `undefined`. Это всё из-за применения `Partial<...>` для объекта.\n */\nexport function viewWidthToClassName<T extends Partial<CSSBreakpointsClassNames>>(\n  breakpointClassNames: Exact<CSSBreakpointsClassNames, T>,\n  viewWidth: ViewWidthType | 'none' = 'none',\n): string | null {\n  if (viewWidth === 'none') {\n    return breakpointClassNames.hasOwnProperty('none')\n      ? // eslint-disable-next-line @typescript-eslint/no-unnecessary-type-assertion\n        breakpointClassNames['none']!\n      : null;\n  }\n\n  const breakpoints: string[] = [];\n  const breakpointName = VIEW_WIDTH_TO_CSS_BREAKPOINT_MAP[viewWidth];\n\n  if (breakpointClassNames.hasOwnProperty(breakpointName)) {\n    // eslint-disable-next-line @typescript-eslint/no-unnecessary-type-assertion\n    breakpoints.push(breakpointClassNames[breakpointName]!);\n  }\n\n  if (viewWidth >= ViewWidth.MOBILE) {\n    if (breakpointClassNames.hasOwnProperty('mobilePlus')) {\n      // eslint-disable-next-line @typescript-eslint/no-unnecessary-type-assertion\n      breakpoints.push(breakpointClassNames['mobilePlus']!);\n    }\n  }\n\n  if (viewWidth >= ViewWidth.SMALL_TABLET) {\n    if (breakpointClassNames.hasOwnProperty('smallTabletPlus')) {\n      // eslint-disable-next-line @typescript-eslint/no-unnecessary-type-assertion\n      breakpoints.push(breakpointClassNames['smallTabletPlus']!);\n    }\n  } else {\n    if (breakpointClassNames.hasOwnProperty('smallTabletMinus')) {\n      // eslint-disable-next-line @typescript-eslint/no-unnecessary-type-assertion\n      breakpoints.push(breakpointClassNames['smallTabletMinus']!);\n    }\n  }\n\n  if (viewWidth >= ViewWidth.TABLET) {\n    if (breakpointClassNames.hasOwnProperty('tabletPlus')) {\n      // eslint-disable-next-line @typescript-eslint/no-unnecessary-type-assertion\n      breakpoints.push(breakpointClassNames['tabletPlus']!);\n    }\n  } else {\n    if (breakpointClassNames.hasOwnProperty('tabletMinus')) {\n      // eslint-disable-next-line @typescript-eslint/no-unnecessary-type-assertion\n      breakpoints.push(breakpointClassNames['tabletMinus']!);\n    }\n  }\n\n  return breakpoints.length > 0 ? breakpoints.join(' ') : null;\n}\n",
+   "src/lib/adaptivity/types.ts": "import type { ValuesOfObject } from '../../types';\nimport type { DensityType } from './constants';\n\nexport type CSSBreakpoints =\n  | 'desktopPlus'\n  | 'tabletPlus'\n  | 'tablet'\n  | 'tabletMinus'\n  | 'smallTabletPlus'\n  | 'smallTablet'\n  | 'smallTabletMinus'\n  | 'mobilePlus'\n  | 'mobile'\n  | 'smallMobileMinus';\n\nexport type CSSBreakpointsClassNames = Record<CSSBreakpoints | 'none', string>;\n\n/**\n * JS брейкпоинты выделены в отдельный тип, т.к. на данный момент нужны не все брейкпоинты, что используются в\n * адаптивности через CSS, а также имеются свои тонкости по типу `mobileLandscapeHeight`.\n */\nexport type JSBreakpoints =\n  | 'desktopPlus'\n  | 'tablet'\n  | 'smallTabletPlus'\n  | 'smallTablet'\n  | 'mobile'\n  | 'mediumHeight'\n  | 'mobileLandscapeHeight';\n\nexport type MediaQueries = Record<JSBreakpoints, MediaQueryList>;\n\ntype DensityTypeValue = ValuesOfObject<typeof DensityType>;\n\n/**\n * Используется в `packages/vkui/scripts/generateCSSCustomMedias.mjs`, который отвечает за генерацию\n * `packages/vkui/styles/customMedias.generated.css`.\n */\nexport type CSSCustomMedias = Record<\n  | `--density-${DensityTypeValue}`\n  | `--viewWidth-${CSSBreakpoints}`\n  | '--hover-has'\n  | '--hover-has-not'\n  | '--pointer-has'\n  | '--pointer-has-not'\n  | '--reduce-motion'\n  | '--desktop'\n  | '--mobile',\n  string\n>;\n"
+  },
+  "diagnostics": [
+   {
+    "file": "src/lib/adaptivity/constants.ts",
+    "line": 17,
+    "column": 29,
+    "code": "TS2315",
+    "message": "Type 'ValuesOfObject' is not generic.",
+    "kat": "B-typdecl-fest",
+    "expectedLinked": true
+   },
+   {
+    "file": "src/lib/adaptivity/constants.ts",
+    "line": 31,
+    "column": 30,
+    "code": "TS2315",
+    "message": "Type 'ValuesOfObject' is not generic.",
+    "kat": "B-typdecl-fest",
+    "expectedLinked": true
+   },
+   {
+    "file": "src/lib/adaptivity/constants.ts",
+    "line": 63,
+    "column": 30,
+    "code": "TS2315",
+    "message": "Type 'ValuesOfObject' is not generic.",
+    "kat": "B-typdecl-fest",
+    "expectedLinked": true
+   },
+   {
+    "file": "src/lib/adaptivity/constants.ts",
+    "line": 65,
+    "column": 33,
+    "code": "TS2315",
+    "message": "Type 'ValuesOfObject' is not generic.",
+    "kat": "B-typdecl-fest",
+    "expectedLinked": true
+   },
+   {
+    "file": "src/lib/adaptivity/functions.ts",
+    "line": 182,
+    "column": 25,
+    "code": "TS2315",
+    "message": "Type 'Exact' is not generic.",
+    "kat": "B-typdecl-fest",
+    "expectedLinked": true
+   },
+   {
+    "file": "src/lib/adaptivity/types.ts",
+    "line": 33,
+    "column": 25,
+    "code": "TS2315",
+    "message": "Type 'ValuesOfObject' is not generic.",
+    "kat": "B-typdecl-fest",
+    "expectedLinked": true
+   }
+  ]
+ },
+ "Deadlink-Hunter__Broken-Link-Website__ExploreToolkit__react-to-vue": {
+  "allowedFiles": [
+   "src/components/UI/Button/Button.vue",
+   "src/components/UI/Card/Card.vue",
+   "src/components/UI/Card/styles.ts",
+   "src/components/UI/ColoredTitle/ColoredTitle.vue",
+   "src/components/UI/ColoredTitle/styles.ts",
+   "src/components/UI/Typography/Typography.vue",
+   "src/pages/Home/Components/ExploreToolkit.vue",
+   "src/pages/Home/Components/styles.ts",
+   "src/pages/Home/Components/useExploreToolkitCardsData.ts",
+   "src/theme.ts",
+   "test-utils/render.vue"
+  ],
+  "aliases": [
+   {
+    "prefix": "@/",
+    "target": "src"
+   },
+   {
+    "prefix": "@test-utils/",
+    "target": "test-utils"
+   },
+   {
+    "prefix": "@test-utils",
+    "target": "test-utils"
+   },
+   {
+    "prefix": "~/",
+    "target": "src"
+   }
+  ],
+  "files": {
+   "src/components/UI/Button/styles.ts": "import { theme } from '@/theme';\n\nconst colors = theme.colors;\n\nexport const buttonVariants = {\n  primary: {\n    backgroundColor: colors.primary[5],\n  },\n  white: {\n    backgroundColor: colors.white,\n  },\n  secondary: {\n    backgroundColor: colors.purple[5],\n  },\n  success: {\n    backgroundColor: colors.success[5],\n  },\n  warning: {\n    backgroundColor: colors.warning[5],\n  },\n  error: {\n    backgroundColor: colors.error[5],\n  },\n  outline: {\n    backgroundColor: 'transparent',\n    color: colors.cyan[5],\n    border: `2px solid ${colors.cyan[5]}`,\n  },\n  ghost: {\n    backgroundColor: 'transparent',\n    color: colors.cyan[5],\n  },\n  icon: {\n    backgroundColor: 'transparent',\n    border: 'none',\n    padding: '4px',\n    color: theme.colors.primary[1],\n  },\n};\n"
+  },
+  "diagnostics": [
+   {
+    "file": "src/components/UI/Button/styles.ts",
+    "line": 10,
+    "column": 29,
+    "code": "TS2339",
+    "message": "Property 'white' does not exist on type '{ primary: string[]; cyan: string[]; purple: string[]; success: string[]; warning: string[]; error: string[]; gray: string[]; }'.",
+    "kat": "C/D-fest-src",
+    "expectedLinked": false
+   }
+  ]
+ },
+ "rashagu__semi-design-vue__SliderDemo__vue-to-react": {
+  "allowedFiles": [
+   "src/components/PropTypes.ts",
+   "src/components/_base/baseComponent.tsx",
+   "src/components/_base/reactUtils.ts",
+   "src/components/_cssAnimation/index.tsx",
+   "src/components/_portal/index.tsx",
+   "src/components/_utils/index.tsx",
+   "src/components/_utils/setRefJsx.ts",
+   "src/components/configProvider/context/Consumer.tsx",
+   "src/components/configProvider/context/Provider.tsx",
+   "src/components/interface.ts",
+   "src/components/slider/__test__/SliderDemo.tsx",
+   "src/components/slider/index.tsx",
+   "src/components/tooltip/TriangleArrow.tsx",
+   "src/components/tooltip/TriangleArrowVertical.tsx",
+   "src/components/tooltip/index.tsx"
+  ],
+  "aliases": [
+   {
+    "prefix": "@/",
+    "target": "src"
+   },
+   {
+    "prefix": "~/",
+    "target": "src"
+   }
+  ],
+  "files": {},
+  "diagnostics": [
+   {
+    "file": "node_modules/@douyinfe/semi-foundation/base/foundation.ts",
+    "line": 75,
+    "column": 16,
+    "code": "TS2722",
+    "message": "Cannot invoke an object which is possibly 'undefined'.",
+    "kat": "D-node_modules",
+    "expectedLinked": false
+   }
+  ]
+ }
+}

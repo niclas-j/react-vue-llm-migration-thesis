@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "experiment-config-v2",
+  "name": "frameworkschwer164v34-gpt6luna-agent2-nachlauf-33",
+  "description": "Nachlauf von frameworkschwer164v34-gpt6luna-agent2-31 auf 2 Tasks: Provider rejected the prompt through its policy filter in the original run (harness-exception, not evaluable); the two runs are repeated unchanged.",
+  "dataset": {
+    "id": "framework-schwer-vorlaeufig-20261008-v3.4",
+    "bundleSha256": "f5029e17146104f66bf004c382881517a7ca72d67a9d757b8b3e08c2011ec779"
+  },
+  "prompt": {
+    "path": "prompt.json",
+    "sha256": "3fa84bd320ce5cb73dd47ad84462cb688af54fdb20aa45added81c189b2f5dfc"
+  },
+  "treatment": {
+    "provider": "openai-compatible",
+    "model": "gpt-6-luna"
+  },
+  "tuning": {
+    "temperature": 0.6,
+    "thinking": "enabled",
+    "reasoningEffort": "medium",
+    "maxOutputTokens": 65536,
+    "budgetN": 20,
+    "budgetM": 20
+  },
+  "execution": {
+    "repetitions": 1,
+    "concurrency": 10,
+    "ordering": "task-major-rotating",
+    "scheduling": "largest-first",
+    "seed": "framework-130x2-20260929-v4.1",
+    "requestTimeoutMs": 600000,
+    "llmMaxAttempts": 10,
+    "llmBackoffBaseMs": 10000,
+    "llmBackoffMaxMs": 300000,
+    "llmRetryMaxWaitMs": 1200000,
+    "llmBackoffJitter": "equal",
+    "stopOnFailure": false,
+    "taskSubset": [
+      "xrutayisire__react-js-cron__Cron__react-to-vue",
+      "ui-router__react__UIRouter__react-to-vue"
+    ]
+  },
+  "harness": {
+    "testVisibility": "none",
+    "importExtensionRewrite": "on",
+    "moduleClosureFeedback": "on",
+    "jsxExtensionRename": "on",
+    "typecheckScope": "solution-linked",
+    "workspaceFidelity": "on",
+    "failureStackFrames": "workspace",
+    "installedPackages": "prompt",
+    "testRunTimeoutMs": 120000,
+    "testRunStallMs": 30000,
+    "environmentStubs": "prompt",
+    "solverMode": "tool-loop",
+    "agentCheckBudget": "rounds",
+    "agentMaxTurns": 200,
+    "agentFinishTool": "off"
+  }
+}

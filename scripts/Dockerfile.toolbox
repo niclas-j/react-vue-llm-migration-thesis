@@ -1,0 +1,14 @@
+# Toolbox image of run.sh and results.sh (see scripts/toolbox.sh): Node.js with npm, Bun, git, jq,
+# zstd and the Docker CLI with buildx. The daemon stays on the host; toolbox.sh mounts its socket.
+FROM docker:29.8.0-cli@sha256:eccaacfeed644c7de222ff047483568cb988dde95476fbaaf10ea2d04921bb66 AS docker-cli
+FROM oven/bun:1.4.2-slim@sha256:cb3bbbb08e13a4a2ff400f24c7a2a1d5efa83f6ef8544d52d95a519631e2fc61 AS bun
+
+FROM node:24.22.3-bookworm-slim@sha256:873f586f3794f52281bd039bf02c048a0be08fde619338f9941bad1eb6b34530
+RUN apt-get update \
+  && apt-get install -y --no-install-recommends ca-certificates git jq zstd \
+  && rm -rf /var/lib/apt/lists/*
+COPY --from=docker-cli /usr/local/bin/docker /usr/local/bin/docker
+COPY --from=docker-cli /usr/local/libexec/docker/cli-plugins/docker-buildx /usr/local/libexec/docker/cli-plugins/docker-buildx
+COPY --from=bun /usr/local/bin/bun /usr/local/bin/bun
+RUN ln -s bun /usr/local/bin/bunx
+ENV REPLICATION_TOOLBOX=1

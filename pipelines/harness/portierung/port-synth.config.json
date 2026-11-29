@@ -1,0 +1,14 @@
+{
+  "provider": "openai-compatible",
+  "model": "gpt-6-luna",
+  "temperature": 0,
+  "maxOutputTokens": 32768,
+  "thinking": "enabled",
+  "reasoningEffort": "high",
+  "budgetN": 20,
+  "budgetM": 10,
+  "requestTimeoutMs": 840000,
+  "llmMaxAttempts": 8,
+  "llmBackoffBaseMs": 5000,
+  "llmBackoffMaxMs": 120000
+}

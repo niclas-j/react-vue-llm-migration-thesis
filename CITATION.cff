@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite it as below."
+type: dataset
+title: "react-vue-llm-migration-thesis: replication package for a test-based evaluation of LLM-supported code migration between React and Vue"
+authors:
+  - family-names: Jost
+    given-names: Niclas
+    affiliation: "Leipzig University of Applied Sciences (HTWK Leipzig)"
+version: "1.0"
+doi: "10.5281/zenodo.24421349"
+date-released: "2026-11-29"
+license:
+  - CC-BY-4.0
+  - MIT
+repository-code: "https://github.com/niclas-j/react-vue-llm-migration-thesis"

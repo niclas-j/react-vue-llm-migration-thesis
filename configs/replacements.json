@@ -1,0 +1,1136 @@
+{
+  "schemaVersion": "experiment-ersetzungen-v1",
+  "entries": [
+    {
+      "original": "framework130x2v47s65x2-gpt6luna-basis-01",
+      "ersatz": "framework130x2v47s65x2-gpt6luna-basis-nachlauf-02",
+      "tasks": [
+        "jhackshaw__ofnotes__ProvideNoteContext__react-to-vue",
+        "Deadlink-Hunter__Broken-Link-Website__Modal__react-to-vue",
+        "vault-developer__event-loop-explorer__ProgressCard__react-to-vue"
+      ],
+      "grund": "test-file stall termination off, so that runs end only on the call budget",
+      "datum": "2026-10-10"
+    },
+    {
+      "original": "framework130x2v47s65x2-gpt6luna-onfail-03",
+      "ersatz": "framework130x2v47s65x2-gpt6luna-onfail-nachlauf-07",
+      "tasks": [
+        "cvara__rxdb-hooks__Provider__react-to-vue"
+      ],
+      "grund": "Test run of the model's solution hung until the 600 s limit in every round (blocked event loop) or the provider retry did not return; original stopped. Rerun with testRunTimeoutMs 120000 and testRunStallMs 30000.",
+      "datum": "2026-10-10"
+    },
+    {
+      "original": "framework130x2v47s65x2-gpt6luna-always-04",
+      "ersatz": "framework130x2v47s65x2-gpt6luna-always-nachlauf-08",
+      "tasks": [
+        "cvara__rxdb-hooks__Provider__react-to-vue"
+      ],
+      "grund": "Test run of the model's solution hung until the 600 s limit in every round (blocked event loop) or the provider retry did not return; original stopped. Rerun with testRunTimeoutMs 120000 and testRunStallMs 30000.",
+      "datum": "2026-10-10"
+    },
+    {
+      "original": "framework130x2v47s65x2-gpt6luna-budget30-06",
+      "ersatz": "framework130x2v47s65x2-gpt6luna-budget30-nachlauf-09",
+      "tasks": [
+        "cvara__rxdb-hooks__Provider__react-to-vue",
+        "single-spa__single-spa-vue__app__vue-to-react"
+      ],
+      "grund": "Test run of the model's solution hung until the 600 s limit in every round (blocked event loop) or the provider retry did not return; original stopped. Rerun with testRunTimeoutMs 120000 and testRunStallMs 30000.",
+      "datum": "2026-10-10"
+    },
+    {
+      "original": "framework130x2v47s65x2-gpt6luna-basis-01",
+      "ersatz": "framework130x2v47s65x2-gpt6luna-basis-fortsetzung-10",
+      "tasks": [
+        "07akioni__vueuc__src__vue-to-react",
+        "4Catalyzer__found__Link__react-to-vue",
+        "AceDataCloud__Nexior__ModelSelector__vue-to-react",
+        "Razee4315__Paperling__MarkdownPreview__react-to-vue",
+        "Temzasse__react-modal-sheet__src__react-to-vue",
+        "Tencent__tdesign-mobile-vue__result__vue-to-react",
+        "Trendyol__react-carousel__Navigation__react-to-vue",
+        "bony2023__react-terminal__ReactTerminal__react-to-vue",
+        "coders-tm__vue-number-format__src__vue-to-react",
+        "consta-design-system__uikit__useHover__react-to-vue",
+        "cvara__rxdb-hooks__Provider__react-to-vue",
+        "feige996__unibest__useRequest__vue-to-react",
+        "geoql__v-maplibre__VMap__vue-to-react",
+        "graphieros__vue-data-ui__useObjectBindings__vue-to-react",
+        "hrynko__vue-pdf-embed__VuePdfEmbed__vue-to-react",
+        "infeng__react-viewer__ViewerCanvas__react-to-vue",
+        "inokawa__react-native-react-bridge__useWebViewMessage__react-to-vue",
+        "kevinfarrugia__react-glider__GliderComponent__react-to-vue",
+        "koordinates__xstate-tree__TestRoutingContext__react-to-vue",
+        "kyeotic__raviger__useNavigationPrompt__react-to-vue",
+        "lewhunt__react-tv-player__TVPlayerUI__react-to-vue",
+        "olliethedev__ui-builder__DraggableNewComponent__react-to-vue",
+        "olliethedev__ui-builder__DropZone__react-to-vue",
+        "prismaneui__prismane__Link__react-to-vue",
+        "react-component__color-picker__ColorBlock__react-to-vue",
+        "simonguo__react-code-view__ErrorBoundary__react-to-vue",
+        "sparksuite__react-accessible-dropdown-menu-hook__useDropdownMenu__react-to-vue",
+        "taroify__taroify__FixedView__react-to-vue",
+        "ui-router__react__UIView__react-to-vue",
+        "vue-leaflet__vue-leaflet__LControlAttribution__vue-to-react",
+        "wagtail__draftail__DraftailEditor__react-to-vue"
+      ],
+      "grund": "Call budget raised from 20 to 30 for the runs that ended at the call budget without passing, so that both replicates of the budget calibration are reported at 30 calls.",
+      "datum": "2026-10-10"
+    },
+    {
+      "original": "framework130x2v47s65x2-gpt6luna-basis-nachlauf-02",
+      "ersatz": "framework130x2v47s65x2-gpt6luna-basis-nachlauf-fortsetzung-11",
+      "tasks": [
+        "Deadlink-Hunter__Broken-Link-Website__Modal__react-to-vue",
+        "jhackshaw__ofnotes__ProvideNoteContext__react-to-vue"
+      ],
+      "grund": "Call budget raised from 20 to 30 for the runs that ended at the call budget without passing, so that both replicates of the budget calibration are reported at 30 calls.",
+      "datum": "2026-10-10"
+    },
+    {
+      "original": "framework130x2v47s65x2-gpt6luna-onfail-03",
+      "ersatz": "framework130x2v47s65x2-gpt6luna-onfail-nachlauf-12",
+      "tasks": [
+        "Onion-L__onionl-ui__switch__vue-to-react"
+      ],
+      "grund": "The provider refused the request (policy refusal) and the run ended as not evaluable. Rerun with testRunTimeoutMs 120000 and testRunStallMs 30000.",
+      "datum": "2026-10-10"
+    },
+    {
+      "original": "framework130x2v47s65x2-gpt6luna-budget30-06",
+      "ersatz": "framework130x2v47s65x2-gpt6luna-budget30-nachlauf-13",
+      "tasks": [
+        "ui-router__react__UIView__react-to-vue"
+      ],
+      "grund": "The provider refused the request (policy refusal) and the run ended as not evaluable. Rerun with testRunTimeoutMs 120000 and testRunStallMs 30000.",
+      "datum": "2026-10-10"
+    },
+    {
+      "original": "framework130x2v47s65x2-gpt6luna-basis-01",
+      "ersatz": "framework130x2v47s65x2-gpt6luna-basis-fortsetzung-14",
+      "tasks": [
+        "SAP__inquirer-gui__OutputTabLink__vue-to-react",
+        "bazingaedward__monaco-editor-vue3__useCodeEditor__vue-to-react"
+      ],
+      "grund": "Call budget raised from 20 to 30 for two runs whose replay under the 120 s test limit and the 30 s hang detection ended on a round-class difference (recorded memory-pressure, replayed test-timeout); continued here with the original test limits, testfileStallTermination off.",
+      "datum": "2026-10-10"
+    },
+    {
+      "original": "framework130x2v47s65x2-gpt6luna-kontext-15",
+      "ersatz": "framework130x2v47s65x2-gpt6luna-kontext-nachlauf-19",
+      "tasks": [
+        "bjerkio__oidc-react__AuthProvider__react-to-vue"
+      ],
+      "grund": "The provider refused the request (policy refusal) and the run ended as not evaluable.",
+      "datum": "2026-10-10"
+    },
+    {
+      "original": "framework130x2v47s65x2-gpt6luna-onfail2-16",
+      "ersatz": "framework130x2v47s65x2-gpt6luna-onfail2-nachlauf-20",
+      "tasks": [
+        "infeng__react-viewer__ViewerCanvas__react-to-vue",
+        "Razee4315__Paperling__MarkdownPreview__react-to-vue"
+      ],
+      "grund": "The provider refused the request (policy refusal) and the run ended as not evaluable.",
+      "datum": "2026-10-10"
+    },
+    {
+      "original": "framework130x2v47s65x2-gpt6luna-nurtest2-18",
+      "ersatz": "framework130x2v47s65x2-gpt6luna-nurtest2-nachlauf-21",
+      "tasks": [
+        "KaiHotz__react-rollup-boilerplate__TabPanel__react-to-vue"
+      ],
+      "grund": "The provider refused the request (policy refusal) and the run ended as not evaluable.",
+      "datum": "2026-10-10"
+    },
+    {
+      "original": "framework130x2v47s65x2-gpt6luna-effortmedium-22",
+      "ersatz": "framework130x2v47s65x2-gpt6luna-effortmedium-nachlauf-29",
+      "tasks": [
+        "AceDataCloud__Nexior__ModelSelector__vue-to-react",
+        "Deadlink-Hunter__Broken-Link-Website__Modal__react-to-vue",
+        "Razee4315__Paperling__MarkdownPreview__react-to-vue",
+        "Tencent__tdesign-mobile-vue__result__vue-to-react",
+        "appleple__smartblock__EditMenu__react-to-vue",
+        "chafan-dev__chafan-pwa__Event__vue-to-react",
+        "chafan-dev__chafan-pwa__useAuth__vue-to-react",
+        "ecomfe__vue-echarts__useOptionAnalysis__vue-to-react",
+        "feige996__unibest__TabbarItem__vue-to-react",
+        "geoql__v-maplibre__VMap__vue-to-react",
+        "italia__design-react-kit__Progress__react-to-vue",
+        "mutoe__vue3-realworld-example-app__Login__vue-to-react",
+        "olliethedev__ui-builder__DraggableNewComponent__react-to-vue",
+        "olliethedev__ui-builder__DropZone__react-to-vue",
+        "plainhub__plain-desktop__NotificationItem__vue-to-react",
+        "plainhub__plain-desktop__useFilesDelete__vue-to-react",
+        "ragnarlotus__vue-flux__Button__vue-to-react",
+        "taroify__taroify__FixedView__react-to-vue",
+        "terrestris__react-geo__UploadButton__react-to-vue",
+        "tolking__element-pro-components__useCurrentBreakpoint__vue-to-react",
+        "wagtail__draftail__DraftailEditor__react-to-vue"
+      ],
+      "grund": "Instrument corrections: the initial prompt names the packages replaced by stubs and the placeholder modules of the working tree (harness.environmentStubs prompt), and the REPLACE text of edits is applied literally (dollar patterns were interpreted before). Rerun of all tasks with stubbed packages or placeholder modules and of the tasks with an affected edit, independent of their previous outcome.",
+      "datum": "2026-10-10"
+    },
+    {
+      "original": "framework130x2v47s65x2-gpt6luna-effortmedium2-23",
+      "ersatz": "framework130x2v47s65x2-gpt6luna-effortmedium2-nachlauf-30",
+      "tasks": [
+        "AceDataCloud__Nexior__ModelSelector__vue-to-react",
+        "Deadlink-Hunter__Broken-Link-Website__Modal__react-to-vue",
+        "Razee4315__Paperling__MarkdownPreview__react-to-vue",
+        "Tencent__tdesign-mobile-vue__result__vue-to-react",
+        "appleple__smartblock__EditMenu__react-to-vue",
+        "chafan-dev__chafan-pwa__Event__vue-to-react",
+        "chafan-dev__chafan-pwa__useAuth__vue-to-react",
+        "ecomfe__vue-echarts__useOptionAnalysis__vue-to-react",
+        "feige996__unibest__TabbarItem__vue-to-react",
+        "geoql__v-maplibre__VMap__vue-to-react",
+        "italia__design-react-kit__Progress__react-to-vue",
+        "mutoe__vue3-realworld-example-app__Login__vue-to-react",
+        "olliethedev__ui-builder__DraggableNewComponent__react-to-vue",
+        "olliethedev__ui-builder__DropZone__react-to-vue",
+        "plainhub__plain-desktop__NotificationItem__vue-to-react",
+        "plainhub__plain-desktop__useFilesDelete__vue-to-react",
+        "ragnarlotus__vue-flux__Button__vue-to-react",
+        "taroify__taroify__FixedView__react-to-vue",
+        "terrestris__react-geo__UploadButton__react-to-vue",
+        "tolking__element-pro-components__useCurrentBreakpoint__vue-to-react",
+        "wagtail__draftail__DraftailEditor__react-to-vue"
+      ],
+      "grund": "Instrument corrections: the initial prompt names the packages replaced by stubs and the placeholder modules of the working tree (harness.environmentStubs prompt), and the REPLACE text of edits is applied literally (dollar patterns were interpreted before). Rerun of all tasks with stubbed packages or placeholder modules and of the tasks with an affected edit, independent of their previous outcome.",
+      "datum": "2026-10-10"
+    },
+    {
+      "original": "framework130x2v47s65x2-gpt6luna-always-04",
+      "ersatz": "framework130x2v47s65x2-gpt6luna-always-nachlauf-31",
+      "tasks": [
+        "AceDataCloud__Nexior__ModelSelector__vue-to-react",
+        "Deadlink-Hunter__Broken-Link-Website__Modal__react-to-vue",
+        "Razee4315__Paperling__MarkdownPreview__react-to-vue",
+        "Tencent__tdesign-mobile-vue__result__vue-to-react",
+        "appleple__smartblock__EditMenu__react-to-vue",
+        "chafan-dev__chafan-pwa__Event__vue-to-react",
+        "chafan-dev__chafan-pwa__useAuth__vue-to-react",
+        "coders-tm__vue-number-format__src__vue-to-react",
+        "ecomfe__vue-echarts__useOptionAnalysis__vue-to-react",
+        "feige996__unibest__TabbarItem__vue-to-react",
+        "geoql__v-maplibre__VMap__vue-to-react",
+        "italia__design-react-kit__Progress__react-to-vue",
+        "mutoe__vue3-realworld-example-app__Login__vue-to-react",
+        "olliethedev__ui-builder__DraggableNewComponent__react-to-vue",
+        "olliethedev__ui-builder__DropZone__react-to-vue",
+        "plainhub__plain-desktop__NotificationItem__vue-to-react",
+        "plainhub__plain-desktop__useFilesDelete__vue-to-react",
+        "ragnarlotus__vue-flux__Button__vue-to-react",
+        "taroify__taroify__FixedView__react-to-vue",
+        "terrestris__react-geo__UploadButton__react-to-vue",
+        "tolking__element-pro-components__useCurrentBreakpoint__vue-to-react",
+        "wagtail__draftail__DraftailEditor__react-to-vue"
+      ],
+      "grund": "Instrument corrections: the initial prompt names the packages replaced by stubs and the placeholder modules of the working tree (harness.environmentStubs prompt), and the REPLACE text of edits is applied literally (dollar patterns were interpreted before). Rerun of all tasks with stubbed packages or placeholder modules and of the tasks with an affected edit, independent of their previous outcome.",
+      "datum": "2026-10-10"
+    },
+    {
+      "original": "framework130x2v47s65x2-gpt6luna-always2-17",
+      "ersatz": "framework130x2v47s65x2-gpt6luna-always2-nachlauf-32",
+      "tasks": [
+        "AceDataCloud__Nexior__ModelSelector__vue-to-react",
+        "Deadlink-Hunter__Broken-Link-Website__Modal__react-to-vue",
+        "Razee4315__Paperling__MarkdownPreview__react-to-vue",
+        "Tencent__tdesign-mobile-vue__result__vue-to-react",
+        "appleple__smartblock__EditMenu__react-to-vue",
+        "chafan-dev__chafan-pwa__Event__vue-to-react",
+        "chafan-dev__chafan-pwa__useAuth__vue-to-react",
+        "ecomfe__vue-echarts__useOptionAnalysis__vue-to-react",
+        "feige996__unibest__TabbarItem__vue-to-react",
+        "geoql__v-maplibre__VMap__vue-to-react",
+        "italia__design-react-kit__Progress__react-to-vue",
+        "mutoe__vue3-realworld-example-app__Login__vue-to-react",
+        "olliethedev__ui-builder__DraggableNewComponent__react-to-vue",
+        "olliethedev__ui-builder__DropZone__react-to-vue",
+        "plainhub__plain-desktop__NotificationItem__vue-to-react",
+        "plainhub__plain-desktop__useFilesDelete__vue-to-react",
+        "ragnarlotus__vue-flux__Button__vue-to-react",
+        "taroify__taroify__FixedView__react-to-vue",
+        "terrestris__react-geo__UploadButton__react-to-vue",
+        "tolking__element-pro-components__useCurrentBreakpoint__vue-to-react",
+        "wagtail__draftail__DraftailEditor__react-to-vue"
+      ],
+      "grund": "Instrument corrections: the initial prompt names the packages replaced by stubs and the placeholder modules of the working tree (harness.environmentStubs prompt), and the REPLACE text of edits is applied literally (dollar patterns were interpreted before). Rerun of all tasks with stubbed packages or placeholder modules and of the tasks with an affected edit, independent of their previous outcome.",
+      "datum": "2026-10-10"
+    },
+    {
+      "original": "framework130x2v47s65x2-gpt6luna-onfail-03",
+      "ersatz": "framework130x2v47s65x2-gpt6luna-onfail-nachlauf-33",
+      "tasks": [
+        "AceDataCloud__Nexior__ModelSelector__vue-to-react",
+        "Deadlink-Hunter__Broken-Link-Website__Modal__react-to-vue",
+        "Razee4315__Paperling__MarkdownPreview__react-to-vue",
+        "Tencent__tdesign-mobile-vue__result__vue-to-react",
+        "appleple__smartblock__EditMenu__react-to-vue",
+        "chafan-dev__chafan-pwa__Event__vue-to-react",
+        "chafan-dev__chafan-pwa__useAuth__vue-to-react",
+        "ecomfe__vue-echarts__useOptionAnalysis__vue-to-react",
+        "feige996__unibest__TabbarItem__vue-to-react",
+        "geoql__v-maplibre__VMap__vue-to-react",
+        "italia__design-react-kit__Progress__react-to-vue",
+        "mutoe__vue3-realworld-example-app__Login__vue-to-react",
+        "olliethedev__ui-builder__DraggableNewComponent__react-to-vue",
+        "olliethedev__ui-builder__DropZone__react-to-vue",
+        "plainhub__plain-desktop__NotificationItem__vue-to-react",
+        "plainhub__plain-desktop__useFilesDelete__vue-to-react",
+        "ragnarlotus__vue-flux__Button__vue-to-react",
+        "taroify__taroify__FixedView__react-to-vue",
+        "terrestris__react-geo__UploadButton__react-to-vue",
+        "tolking__element-pro-components__useCurrentBreakpoint__vue-to-react",
+        "wagtail__draftail__DraftailEditor__react-to-vue"
+      ],
+      "grund": "Instrument corrections: the initial prompt names the packages replaced by stubs and the placeholder modules of the working tree (harness.environmentStubs prompt), and the REPLACE text of edits is applied literally (dollar patterns were interpreted before). Rerun of all tasks with stubbed packages or placeholder modules and of the tasks with an affected edit, independent of their previous outcome.",
+      "datum": "2026-10-10"
+    },
+    {
+      "original": "framework130x2v47s65x2-gpt6luna-onfail2-16",
+      "ersatz": "framework130x2v47s65x2-gpt6luna-onfail2-nachlauf-34",
+      "tasks": [
+        "AceDataCloud__Nexior__ModelSelector__vue-to-react",
+        "Deadlink-Hunter__Broken-Link-Website__Modal__react-to-vue",
+        "Razee4315__Paperling__MarkdownPreview__react-to-vue",
+        "Tencent__tdesign-mobile-vue__result__vue-to-react",
+        "appleple__smartblock__EditMenu__react-to-vue",
+        "chafan-dev__chafan-pwa__Event__vue-to-react",
+        "chafan-dev__chafan-pwa__useAuth__vue-to-react",
+        "cvara__rxdb-hooks__Provider__react-to-vue",
+        "ecomfe__vue-echarts__useOptionAnalysis__vue-to-react",
+        "feige996__unibest__TabbarItem__vue-to-react",
+        "geoql__v-maplibre__VMap__vue-to-react",
+        "italia__design-react-kit__Progress__react-to-vue",
+        "mutoe__vue3-realworld-example-app__Login__vue-to-react",
+        "olliethedev__ui-builder__DraggableNewComponent__react-to-vue",
+        "olliethedev__ui-builder__DropZone__react-to-vue",
+        "plainhub__plain-desktop__NotificationItem__vue-to-react",
+        "plainhub__plain-desktop__useFilesDelete__vue-to-react",
+        "ragnarlotus__vue-flux__Button__vue-to-react",
+        "taroify__taroify__FixedView__react-to-vue",
+        "terrestris__react-geo__UploadButton__react-to-vue",
+        "tolking__element-pro-components__useCurrentBreakpoint__vue-to-react",
+        "wagtail__draftail__DraftailEditor__react-to-vue"
+      ],
+      "grund": "Instrument corrections: the initial prompt names the packages replaced by stubs and the placeholder modules of the working tree (harness.environmentStubs prompt), and the REPLACE text of edits is applied literally (dollar patterns were interpreted before). Rerun of all tasks with stubbed packages or placeholder modules and of the tasks with an affected edit, independent of their previous outcome.",
+      "datum": "2026-10-10"
+    },
+    {
+      "original": "framework130x2v47s65x2-gpt6luna-basis-01",
+      "ersatz": "framework130x2v47s65x2-gpt6luna-basis-nachlauf-35",
+      "tasks": [
+        "AceDataCloud__Nexior__ModelSelector__vue-to-react",
+        "Deadlink-Hunter__Broken-Link-Website__Modal__react-to-vue",
+        "Razee4315__Paperling__MarkdownPreview__react-to-vue",
+        "Tencent__tdesign-mobile-vue__result__vue-to-react",
+        "Trendyol__react-carousel__Navigation__react-to-vue",
+        "appleple__smartblock__EditMenu__react-to-vue",
+        "chafan-dev__chafan-pwa__Event__vue-to-react",
+        "chafan-dev__chafan-pwa__useAuth__vue-to-react",
+        "ecomfe__vue-echarts__useOptionAnalysis__vue-to-react",
+        "feige996__unibest__TabbarItem__vue-to-react",
+        "geoql__v-maplibre__VMap__vue-to-react",
+        "italia__design-react-kit__Progress__react-to-vue",
+        "mutoe__vue3-realworld-example-app__Login__vue-to-react",
+        "olliethedev__ui-builder__DraggableNewComponent__react-to-vue",
+        "olliethedev__ui-builder__DropZone__react-to-vue",
+        "plainhub__plain-desktop__NotificationItem__vue-to-react",
+        "plainhub__plain-desktop__useFilesDelete__vue-to-react",
+        "ragnarlotus__vue-flux__Button__vue-to-react",
+        "taroify__taroify__FixedView__react-to-vue",
+        "terrestris__react-geo__UploadButton__react-to-vue",
+        "tolking__element-pro-components__useCurrentBreakpoint__vue-to-react",
+        "wagtail__draftail__DraftailEditor__react-to-vue"
+      ],
+      "grund": "Instrument corrections: the initial prompt names the packages replaced by stubs and the placeholder modules of the working tree (harness.environmentStubs prompt), and the REPLACE text of edits is applied literally (dollar patterns were interpreted before). Rerun of all tasks with stubbed packages or placeholder modules and of the tasks with an affected edit, independent of their previous outcome.",
+      "datum": "2026-10-10"
+    },
+    {
+      "original": "framework130x2v47s65x2-gpt6luna-budget30-06",
+      "ersatz": "framework130x2v47s65x2-gpt6luna-budget30-nachlauf-36",
+      "tasks": [
+        "AceDataCloud__Nexior__ModelSelector__vue-to-react",
+        "Deadlink-Hunter__Broken-Link-Website__Modal__react-to-vue",
+        "Razee4315__Paperling__MarkdownPreview__react-to-vue",
+        "Tencent__tdesign-mobile-vue__result__vue-to-react",
+        "Trendyol__react-carousel__Navigation__react-to-vue",
+        "appleple__smartblock__EditMenu__react-to-vue",
+        "chafan-dev__chafan-pwa__Event__vue-to-react",
+        "chafan-dev__chafan-pwa__useAuth__vue-to-react",
+        "ecomfe__vue-echarts__useOptionAnalysis__vue-to-react",
+        "feige996__unibest__TabbarItem__vue-to-react",
+        "geoql__v-maplibre__VMap__vue-to-react",
+        "italia__design-react-kit__Progress__react-to-vue",
+        "mutoe__vue3-realworld-example-app__Login__vue-to-react",
+        "olliethedev__ui-builder__DraggableNewComponent__react-to-vue",
+        "olliethedev__ui-builder__DropZone__react-to-vue",
+        "plainhub__plain-desktop__NotificationItem__vue-to-react",
+        "plainhub__plain-desktop__useFilesDelete__vue-to-react",
+        "ragnarlotus__vue-flux__Button__vue-to-react",
+        "taroify__taroify__FixedView__react-to-vue",
+        "terrestris__react-geo__UploadButton__react-to-vue",
+        "tolking__element-pro-components__useCurrentBreakpoint__vue-to-react",
+        "wagtail__draftail__DraftailEditor__react-to-vue"
+      ],
+      "grund": "Instrument corrections: the initial prompt names the packages replaced by stubs and the placeholder modules of the working tree (harness.environmentStubs prompt), and the REPLACE text of edits is applied literally (dollar patterns were interpreted before). Rerun of all tasks with stubbed packages or placeholder modules and of the tasks with an affected edit, independent of their previous outcome.",
+      "datum": "2026-10-10"
+    },
+    {
+      "original": "framework130x2v47s65x2-gpt6luna-nurtests-05",
+      "ersatz": "framework130x2v47s65x2-gpt6luna-nurtests-nachlauf-37",
+      "tasks": [
+        "AceDataCloud__Nexior__ModelSelector__vue-to-react",
+        "Deadlink-Hunter__Broken-Link-Website__Modal__react-to-vue",
+        "Razee4315__Paperling__MarkdownPreview__react-to-vue",
+        "Tencent__tdesign-mobile-vue__result__vue-to-react",
+        "appleple__smartblock__EditMenu__react-to-vue",
+        "chafan-dev__chafan-pwa__Event__vue-to-react",
+        "chafan-dev__chafan-pwa__useAuth__vue-to-react",
+        "ecomfe__vue-echarts__useOptionAnalysis__vue-to-react",
+        "feige996__unibest__TabbarItem__vue-to-react",
+        "geoql__v-maplibre__VMap__vue-to-react",
+        "italia__design-react-kit__Progress__react-to-vue",
+        "mutoe__vue3-realworld-example-app__Login__vue-to-react",
+        "olliethedev__ui-builder__DraggableNewComponent__react-to-vue",
+        "olliethedev__ui-builder__DropZone__react-to-vue",
+        "plainhub__plain-desktop__NotificationItem__vue-to-react",
+        "plainhub__plain-desktop__useFilesDelete__vue-to-react",
+        "ragnarlotus__vue-flux__Button__vue-to-react",
+        "taroify__taroify__FixedView__react-to-vue",
+        "terrestris__react-geo__UploadButton__react-to-vue",
+        "tolking__element-pro-components__useCurrentBreakpoint__vue-to-react",
+        "wagtail__draftail__DraftailEditor__react-to-vue"
+      ],
+      "grund": "Instrument corrections: the initial prompt names the packages replaced by stubs and the placeholder modules of the working tree (harness.environmentStubs prompt), and the REPLACE text of edits is applied literally (dollar patterns were interpreted before). Rerun of all tasks with stubbed packages or placeholder modules and of the tasks with an affected edit, independent of their previous outcome.",
+      "datum": "2026-10-10"
+    },
+    {
+      "original": "framework130x2v47s65x2-gpt6luna-nurtest2-18",
+      "ersatz": "framework130x2v47s65x2-gpt6luna-nurtest2-nachlauf-38",
+      "tasks": [
+        "AceDataCloud__Nexior__ModelSelector__vue-to-react",
+        "Deadlink-Hunter__Broken-Link-Website__Modal__react-to-vue",
+        "Razee4315__Paperling__MarkdownPreview__react-to-vue",
+        "Tencent__tdesign-mobile-vue__result__vue-to-react",
+        "appleple__smartblock__EditMenu__react-to-vue",
+        "chafan-dev__chafan-pwa__Event__vue-to-react",
+        "chafan-dev__chafan-pwa__useAuth__vue-to-react",
+        "ecomfe__vue-echarts__useOptionAnalysis__vue-to-react",
+        "feige996__unibest__TabbarItem__vue-to-react",
+        "geoql__v-maplibre__VMap__vue-to-react",
+        "italia__design-react-kit__Progress__react-to-vue",
+        "mutoe__vue3-realworld-example-app__Login__vue-to-react",
+        "olliethedev__ui-builder__DraggableNewComponent__react-to-vue",
+        "olliethedev__ui-builder__DropZone__react-to-vue",
+        "plainhub__plain-desktop__NotificationItem__vue-to-react",
+        "plainhub__plain-desktop__useFilesDelete__vue-to-react",
+        "ragnarlotus__vue-flux__Button__vue-to-react",
+        "taroify__taroify__FixedView__react-to-vue",
+        "terrestris__react-geo__UploadButton__react-to-vue",
+        "tolking__element-pro-components__useCurrentBreakpoint__vue-to-react",
+        "wagtail__draftail__DraftailEditor__react-to-vue"
+      ],
+      "grund": "Instrument corrections: the initial prompt names the packages replaced by stubs and the placeholder modules of the working tree (harness.environmentStubs prompt), and the REPLACE text of edits is applied literally (dollar patterns were interpreted before). Rerun of all tasks with stubbed packages or placeholder modules and of the tasks with an affected edit, independent of their previous outcome.",
+      "datum": "2026-10-10"
+    },
+    {
+      "original": "framework130x2v47s65x2-gpt6luna-kontext-15",
+      "ersatz": "framework130x2v47s65x2-gpt6luna-kontext-nachlauf-39",
+      "tasks": [
+        "AceDataCloud__Nexior__ModelSelector__vue-to-react",
+        "Deadlink-Hunter__Broken-Link-Website__Modal__react-to-vue",
+        "Razee4315__Paperling__MarkdownPreview__react-to-vue",
+        "Tencent__tdesign-mobile-vue__result__vue-to-react",
+        "appleple__smartblock__EditMenu__react-to-vue",
+        "chafan-dev__chafan-pwa__Event__vue-to-react",
+        "chafan-dev__chafan-pwa__useAuth__vue-to-react",
+        "ecomfe__vue-echarts__useOptionAnalysis__vue-to-react",
+        "feige996__unibest__TabbarItem__vue-to-react",
+        "geoql__v-maplibre__VMap__vue-to-react",
+        "italia__design-react-kit__Progress__react-to-vue",
+        "mutoe__vue3-realworld-example-app__Login__vue-to-react",
+        "olliethedev__ui-builder__DraggableNewComponent__react-to-vue",
+        "olliethedev__ui-builder__DropZone__react-to-vue",
+        "plainhub__plain-desktop__NotificationItem__vue-to-react",
+        "plainhub__plain-desktop__useFilesDelete__vue-to-react",
+        "ragnarlotus__vue-flux__Button__vue-to-react",
+        "taroify__taroify__FixedView__react-to-vue",
+        "terrestris__react-geo__UploadButton__react-to-vue",
+        "tolking__element-pro-components__useCurrentBreakpoint__vue-to-react",
+        "wagtail__draftail__DraftailEditor__react-to-vue"
+      ],
+      "grund": "Instrument corrections: the initial prompt names the packages replaced by stubs and the placeholder modules of the working tree (harness.environmentStubs prompt), and the REPLACE text of edits is applied literally (dollar patterns were interpreted before). Rerun of all tasks with stubbed packages or placeholder modules and of the tasks with an affected edit, independent of their previous outcome.",
+      "datum": "2026-10-10"
+    },
+    {
+      "original": "framework130x2v47s65x2-gpt6luna-efforthigh2-27",
+      "ersatz": "framework130x2v47s65x2-gpt6luna-efforthigh2-nachlauf-40",
+      "tasks": [
+        "ui-router__react__UIView__react-to-vue"
+      ],
+      "grund": "The test run of the last round ended under memory pressure of the host and the run counts as not evaluable; rerun of this task.",
+      "datum": "2026-10-10"
+    },
+    {
+      "original": "framework130x2v47s65x2-glm53flash-onfail-03",
+      "ersatz": "framework130x2v47s65x2-glm53flash-onfail-nachlauf-07",
+      "tasks": [
+        "AceDataCloud__Nexior__ModelSelector__vue-to-react",
+        "Deadlink-Hunter__Broken-Link-Website__Modal__react-to-vue",
+        "Razee4315__Paperling__MarkdownPreview__react-to-vue",
+        "Tencent__tdesign-mobile-vue__result__vue-to-react",
+        "appleple__smartblock__EditMenu__react-to-vue",
+        "chafan-dev__chafan-pwa__Event__vue-to-react",
+        "chafan-dev__chafan-pwa__useAuth__vue-to-react",
+        "ecomfe__vue-echarts__useOptionAnalysis__vue-to-react",
+        "feige996__unibest__TabbarItem__vue-to-react",
+        "geoql__v-maplibre__VMap__vue-to-react",
+        "italia__design-react-kit__Progress__react-to-vue",
+        "mutoe__vue3-realworld-example-app__Login__vue-to-react",
+        "olliethedev__ui-builder__DraggableNewComponent__react-to-vue",
+        "olliethedev__ui-builder__DropZone__react-to-vue",
+        "plainhub__plain-desktop__NotificationItem__vue-to-react",
+        "plainhub__plain-desktop__useFilesDelete__vue-to-react",
+        "ragnarlotus__vue-flux__Button__vue-to-react",
+        "taroify__taroify__FixedView__react-to-vue",
+        "terrestris__react-geo__UploadButton__react-to-vue",
+        "tolking__element-pro-components__useCurrentBreakpoint__vue-to-react",
+        "wagtail__draftail__DraftailEditor__react-to-vue"
+      ],
+      "grund": "Instrument corrections: the initial prompt names the packages replaced by stubs and the placeholder modules of the working tree (harness.environmentStubs prompt), and the REPLACE text of edits is applied literally (dollar patterns were interpreted before). Rerun of all tasks with stubbed packages or placeholder modules and of the tasks with an affected edit, independent of their previous outcome. Provider routing pinned to the provider that served the original run, without fallback.",
+      "datum": "2026-10-10"
+    },
+    {
+      "original": "framework130x2v47s65x2-glm53flash-always-02",
+      "ersatz": "framework130x2v47s65x2-glm53flash-always-nachlauf-08",
+      "tasks": [
+        "AceDataCloud__Nexior__ModelSelector__vue-to-react",
+        "Deadlink-Hunter__Broken-Link-Website__Modal__react-to-vue",
+        "Razee4315__Paperling__MarkdownPreview__react-to-vue",
+        "Tencent__tdesign-mobile-vue__result__vue-to-react",
+        "appleple__smartblock__EditMenu__react-to-vue",
+        "chafan-dev__chafan-pwa__Event__vue-to-react",
+        "chafan-dev__chafan-pwa__useAuth__vue-to-react",
+        "ecomfe__vue-echarts__useOptionAnalysis__vue-to-react",
+        "feige996__unibest__TabbarItem__vue-to-react",
+        "geoql__v-maplibre__VMap__vue-to-react",
+        "italia__design-react-kit__Progress__react-to-vue",
+        "mutoe__vue3-realworld-example-app__Login__vue-to-react",
+        "olliethedev__ui-builder__DraggableNewComponent__react-to-vue",
+        "olliethedev__ui-builder__DropZone__react-to-vue",
+        "plainhub__plain-desktop__NotificationItem__vue-to-react",
+        "plainhub__plain-desktop__useFilesDelete__vue-to-react",
+        "ragnarlotus__vue-flux__Button__vue-to-react",
+        "taroify__taroify__FixedView__react-to-vue",
+        "terrestris__react-geo__UploadButton__react-to-vue",
+        "tolking__element-pro-components__useCurrentBreakpoint__vue-to-react",
+        "wagtail__draftail__DraftailEditor__react-to-vue"
+      ],
+      "grund": "Instrument corrections: the initial prompt names the packages replaced by stubs and the placeholder modules of the working tree (harness.environmentStubs prompt), and the REPLACE text of edits is applied literally (dollar patterns were interpreted before). Rerun of all tasks with stubbed packages or placeholder modules and of the tasks with an affected edit, independent of their previous outcome. Provider routing pinned to the provider that served the original run, without fallback.",
+      "datum": "2026-10-10"
+    },
+    {
+      "original": "framework130x2v47s65x2-glm53flash-basis-01",
+      "ersatz": "framework130x2v47s65x2-glm53flash-basis-nachlauf-09",
+      "tasks": [
+        "AceDataCloud__Nexior__ModelSelector__vue-to-react",
+        "appleple__smartblock__EditMenu__react-to-vue",
+        "chafan-dev__chafan-pwa__Event__vue-to-react",
+        "chafan-dev__chafan-pwa__useAuth__vue-to-react",
+        "coders-tm__vue-number-format__src__vue-to-react",
+        "Deadlink-Hunter__Broken-Link-Website__Modal__react-to-vue",
+        "ecomfe__vue-echarts__useOptionAnalysis__vue-to-react",
+        "feige996__unibest__TabbarItem__vue-to-react",
+        "geoql__v-maplibre__VMap__vue-to-react",
+        "graphieros__vue-data-ui__useObjectBindings__vue-to-react",
+        "italia__design-react-kit__Progress__react-to-vue",
+        "mutoe__vue3-realworld-example-app__Login__vue-to-react",
+        "olliethedev__ui-builder__DraggableNewComponent__react-to-vue",
+        "olliethedev__ui-builder__DropZone__react-to-vue",
+        "plainhub__plain-desktop__NotificationItem__vue-to-react",
+        "plainhub__plain-desktop__useFilesDelete__vue-to-react",
+        "ragnarlotus__vue-flux__Button__vue-to-react",
+        "Razee4315__Paperling__MarkdownPreview__react-to-vue",
+        "taroify__taroify__FixedView__react-to-vue",
+        "Tencent__tdesign-mobile-vue__result__vue-to-react",
+        "terrestris__react-geo__UploadButton__react-to-vue",
+        "tolking__element-pro-components__useCurrentBreakpoint__vue-to-react",
+        "wagtail__draftail__DraftailEditor__react-to-vue"
+      ],
+      "grund": "Instrument corrections: the initial prompt names the packages replaced by stubs and the placeholder modules of the working tree (harness.environmentStubs prompt), and the REPLACE text of edits is applied literally (dollar patterns were interpreted before). Rerun of all tasks with stubbed packages or placeholder modules and of the tasks with an affected edit, independent of their previous outcome; in addition the two tasks whose model calls were cut off by a second provider after the price-sorted routing had switched (useObjectBindings, not evaluable; vue-number-format src, four calls without an answer). Provider routing pinned to the provider that served the original run, without fallback.",
+      "datum": "2026-10-10"
+    },
+    {
+      "original": "frameworkschwer164v33-gpt6luna-low-02",
+      "ersatz": "frameworkschwer164v34-gpt6luna-low-nachlauf-08",
+      "tasks": [
+        "geoql__v-maplibre__VControlLayer__vue-to-react",
+        "moollaza__repo-remover__ConfirmationModal__react-to-vue",
+        "rancher-sandbox__rancher-desktop__SystemPreferences__vue-to-react",
+        "react-component__trigger__UniqueProvider__react-to-vue",
+        "taroify__taroify__number-keyboard__react-to-vue",
+        "terrestris__react-geo__BackgroundLayerChooser__react-to-vue",
+        "trussworks__react-uswds__ModalToggleButton__react-to-vue",
+        "WeBankFinTech__fes-design__preview__vue-to-react",
+        "wsfe__vue-tree__TreeSearch__vue-to-react",
+        "wsfe__vue-tree__Tree__vue-to-react"
+      ],
+      "grund": "Dataset repair v3.4: ten seals with a defective test port or test setup were repaired by data patch (decisions/notizen/2026-10-11-datensatz-schwer-v34.md). Rerun of exactly the tasks whose seal changed, on dataset v3.4, with the configuration of the original run.",
+      "datum": "2026-10-11"
+    },
+    {
+      "original": "frameworkschwer164v33-gpt6luna-low2-03",
+      "ersatz": "frameworkschwer164v34-gpt6luna-low2-nachlauf-09",
+      "tasks": [
+        "geoql__v-maplibre__VControlLayer__vue-to-react",
+        "moollaza__repo-remover__ConfirmationModal__react-to-vue",
+        "rancher-sandbox__rancher-desktop__SystemPreferences__vue-to-react",
+        "react-component__trigger__UniqueProvider__react-to-vue",
+        "taroify__taroify__number-keyboard__react-to-vue",
+        "terrestris__react-geo__BackgroundLayerChooser__react-to-vue",
+        "trussworks__react-uswds__ModalToggleButton__react-to-vue",
+        "WeBankFinTech__fes-design__preview__vue-to-react",
+        "wsfe__vue-tree__TreeSearch__vue-to-react",
+        "wsfe__vue-tree__Tree__vue-to-react"
+      ],
+      "grund": "Dataset repair v3.4: ten seals with a defective test port or test setup were repaired by data patch (decisions/notizen/2026-10-11-datensatz-schwer-v34.md). Rerun of exactly the tasks whose seal changed, on dataset v3.4, with the configuration of the original run.",
+      "datum": "2026-10-11"
+    },
+    {
+      "original": "frameworkschwer164v33-gpt6luna-medium-04",
+      "ersatz": "frameworkschwer164v34-gpt6luna-medium-nachlauf-10",
+      "tasks": [
+        "geoql__v-maplibre__VControlLayer__vue-to-react",
+        "moollaza__repo-remover__ConfirmationModal__react-to-vue",
+        "rancher-sandbox__rancher-desktop__SystemPreferences__vue-to-react",
+        "react-component__trigger__UniqueProvider__react-to-vue",
+        "taroify__taroify__number-keyboard__react-to-vue",
+        "terrestris__react-geo__BackgroundLayerChooser__react-to-vue",
+        "trussworks__react-uswds__ModalToggleButton__react-to-vue",
+        "WeBankFinTech__fes-design__preview__vue-to-react",
+        "wsfe__vue-tree__TreeSearch__vue-to-react",
+        "wsfe__vue-tree__Tree__vue-to-react"
+      ],
+      "grund": "Dataset repair v3.4: ten seals with a defective test port or test setup were repaired by data patch (decisions/notizen/2026-10-11-datensatz-schwer-v34.md). Rerun of exactly the tasks whose seal changed, on dataset v3.4, with the configuration of the original run.",
+      "datum": "2026-10-11"
+    },
+    {
+      "original": "frameworkschwer164v33-gpt6luna-medium2-05",
+      "ersatz": "frameworkschwer164v34-gpt6luna-medium2-nachlauf-11",
+      "tasks": [
+        "geoql__v-maplibre__VControlLayer__vue-to-react",
+        "moollaza__repo-remover__ConfirmationModal__react-to-vue",
+        "rancher-sandbox__rancher-desktop__SystemPreferences__vue-to-react",
+        "react-component__trigger__UniqueProvider__react-to-vue",
+        "taroify__taroify__number-keyboard__react-to-vue",
+        "terrestris__react-geo__BackgroundLayerChooser__react-to-vue",
+        "trussworks__react-uswds__ModalToggleButton__react-to-vue",
+        "WeBankFinTech__fes-design__preview__vue-to-react",
+        "wsfe__vue-tree__TreeSearch__vue-to-react",
+        "wsfe__vue-tree__Tree__vue-to-react"
+      ],
+      "grund": "Dataset repair v3.4: ten seals with a defective test port or test setup were repaired by data patch (decisions/notizen/2026-10-11-datensatz-schwer-v34.md). Rerun of exactly the tasks whose seal changed, on dataset v3.4, with the configuration of the original run.",
+      "datum": "2026-10-11"
+    },
+    {
+      "original": "frameworkschwer164v33-gpt6luna-high-06",
+      "ersatz": "frameworkschwer164v34-gpt6luna-high-nachlauf-12",
+      "tasks": [
+        "geoql__v-maplibre__VControlLayer__vue-to-react",
+        "moollaza__repo-remover__ConfirmationModal__react-to-vue",
+        "rancher-sandbox__rancher-desktop__SystemPreferences__vue-to-react",
+        "react-component__trigger__UniqueProvider__react-to-vue",
+        "taroify__taroify__number-keyboard__react-to-vue",
+        "terrestris__react-geo__BackgroundLayerChooser__react-to-vue",
+        "trussworks__react-uswds__ModalToggleButton__react-to-vue",
+        "WeBankFinTech__fes-design__preview__vue-to-react",
+        "wsfe__vue-tree__TreeSearch__vue-to-react",
+        "wsfe__vue-tree__Tree__vue-to-react"
+      ],
+      "grund": "Dataset repair v3.4: ten seals with a defective test port or test setup were repaired by data patch (decisions/notizen/2026-10-11-datensatz-schwer-v34.md). Rerun of exactly the tasks whose seal changed, on dataset v3.4, with the configuration of the original run.",
+      "datum": "2026-10-11"
+    },
+    {
+      "original": "frameworkschwer164v33-gpt6luna-high2-07",
+      "ersatz": "frameworkschwer164v34-gpt6luna-high2-nachlauf-13",
+      "tasks": [
+        "geoql__v-maplibre__VControlLayer__vue-to-react",
+        "moollaza__repo-remover__ConfirmationModal__react-to-vue",
+        "rancher-sandbox__rancher-desktop__SystemPreferences__vue-to-react",
+        "react-component__trigger__UniqueProvider__react-to-vue",
+        "taroify__taroify__number-keyboard__react-to-vue",
+        "terrestris__react-geo__BackgroundLayerChooser__react-to-vue",
+        "trussworks__react-uswds__ModalToggleButton__react-to-vue",
+        "WeBankFinTech__fes-design__preview__vue-to-react",
+        "wsfe__vue-tree__TreeSearch__vue-to-react",
+        "wsfe__vue-tree__Tree__vue-to-react"
+      ],
+      "grund": "Dataset repair v3.4: ten seals with a defective test port or test setup were repaired by data patch (decisions/notizen/2026-10-11-datensatz-schwer-v34.md). Rerun of exactly the tasks whose seal changed, on dataset v3.4, with the configuration of the original run.",
+      "datum": "2026-10-11"
+    },
+    {
+      "original": "frameworkschwer164v34-gpt6luna-agent2-31",
+      "ersatz": "frameworkschwer164v34-gpt6luna-agent2-nachlauf-33",
+      "tasks": [
+        "xrutayisire__react-js-cron__Cron__react-to-vue",
+        "ui-router__react__UIRouter__react-to-vue"
+      ],
+      "grund": "Provider rejected the prompt through its policy filter in the original run (harness-exception, not evaluable); the two runs are repeated unchanged.",
+      "datum": "2026-10-11"
+    },
+    {
+      "original": "framework130x2v47s243-haiku55-main-19",
+      "ersatz": "framework130x2v47s243-haiku55-main-nachlauf-25",
+      "tasks": [
+        "07akioni__vueuc__src__vue-to-react"
+      ],
+      "grund": "Provider error before the first model call (\"Overloaded\"); the run was not evaluable.",
+      "datum": "2026-10-12"
+    },
+    {
+      "original": "framework130x2v47s243-gpt61sol-main-21",
+      "ersatz": "framework130x2v47s243-gpt61sol-main-nachlauf-26",
+      "tasks": [
+        "vinicius73__vue-page-title__useTitle__vue-to-react"
+      ],
+      "grund": "Provider error before the first model call (request processing error); the run was not evaluable.",
+      "datum": "2026-10-12"
+    },
+    {
+      "original": "framework130x2v47s243-gpt61sol-main2-22",
+      "ersatz": "framework130x2v47s243-gpt61sol-main2-nachlauf-27",
+      "tasks": [
+        "Temzasse__react-modal-sheet__src__react-to-vue"
+      ],
+      "grund": "Provider error before the first model call (request processing error); the run was not evaluable.",
+      "datum": "2026-10-12"
+    },
+    {
+      "original": "frameworkschwer164v34-gpt61sol-main-46",
+      "ersatz": "frameworkschwer164v34-gpt61sol-main-nachlauf-48",
+      "tasks": [
+        "oasisprotocol__wallet__useParaTimes__react-to-vue"
+      ],
+      "grund": "Not evaluable in the original run: the connection to the provider was terminated during a model call",
+      "datum": "2026-10-12"
+    },
+    {
+      "original": "frameworkschwer164v34-gpt56luna-main-42",
+      "ersatz": "frameworkschwer164v35-gpt56luna-main-nachlauf-49",
+      "tasks": [
+        "Doist__reactist__PasswordField__react-to-vue",
+        "element-plus__element-plus__radio-group__vue-to-react",
+        "moollaza__repo-remover__TokenFormSection__react-to-vue",
+        "Onion-L__onionl-ui__index.ts__vue-to-react",
+        "OWASP__threat-dragon__MainDashboard__vue-to-react",
+        "sumcumo__vue-datepicker__PickerYear__vue-to-react",
+        "Trendyol__react-carousel__Carousel__react-to-vue"
+      ],
+      "grund": "Dataset repair v3.5: seven seals with a defective test port or test setup were repaired by data patch (decisions/notizen/2026-10-12-datensatz-schwer-v35.md). Rerun of exactly the tasks whose seal changed, on dataset v3.5, with the configuration of the original run.",
+      "datum": "2026-10-12"
+    },
+    {
+      "original": "frameworkschwer164v34-gpt56luna-main2-43",
+      "ersatz": "frameworkschwer164v35-gpt56luna-main2-nachlauf-50",
+      "tasks": [
+        "Doist__reactist__PasswordField__react-to-vue",
+        "element-plus__element-plus__radio-group__vue-to-react",
+        "moollaza__repo-remover__TokenFormSection__react-to-vue",
+        "Onion-L__onionl-ui__index.ts__vue-to-react",
+        "OWASP__threat-dragon__MainDashboard__vue-to-react",
+        "sumcumo__vue-datepicker__PickerYear__vue-to-react",
+        "Trendyol__react-carousel__Carousel__react-to-vue"
+      ],
+      "grund": "Dataset repair v3.5: seven seals with a defective test port or test setup were repaired by data patch (decisions/notizen/2026-10-12-datensatz-schwer-v35.md). Rerun of exactly the tasks whose seal changed, on dataset v3.5, with the configuration of the original run.",
+      "datum": "2026-10-12"
+    },
+    {
+      "original": "frameworkschwer164v34-gpt61sol-main-46",
+      "ersatz": "frameworkschwer164v35-gpt61sol-main-nachlauf-51",
+      "tasks": [
+        "Doist__reactist__PasswordField__react-to-vue",
+        "element-plus__element-plus__radio-group__vue-to-react",
+        "moollaza__repo-remover__TokenFormSection__react-to-vue",
+        "Onion-L__onionl-ui__index.ts__vue-to-react",
+        "OWASP__threat-dragon__MainDashboard__vue-to-react",
+        "sumcumo__vue-datepicker__PickerYear__vue-to-react",
+        "Trendyol__react-carousel__Carousel__react-to-vue"
+      ],
+      "grund": "Dataset repair v3.5: seven seals with a defective test port or test setup were repaired by data patch (decisions/notizen/2026-10-12-datensatz-schwer-v35.md). Rerun of exactly the tasks whose seal changed, on dataset v3.5, with the configuration of the original run.",
+      "datum": "2026-10-12"
+    },
+    {
+      "original": "frameworkschwer164v34-gpt61sol-main2-47",
+      "ersatz": "frameworkschwer164v35-gpt61sol-main2-nachlauf-52",
+      "tasks": [
+        "Doist__reactist__PasswordField__react-to-vue",
+        "element-plus__element-plus__radio-group__vue-to-react",
+        "moollaza__repo-remover__TokenFormSection__react-to-vue",
+        "Onion-L__onionl-ui__index.ts__vue-to-react",
+        "OWASP__threat-dragon__MainDashboard__vue-to-react",
+        "sumcumo__vue-datepicker__PickerYear__vue-to-react",
+        "Trendyol__react-carousel__Carousel__react-to-vue"
+      ],
+      "grund": "Dataset repair v3.5: seven seals with a defective test port or test setup were repaired by data patch (decisions/notizen/2026-10-12-datensatz-schwer-v35.md). Rerun of exactly the tasks whose seal changed, on dataset v3.5, with the configuration of the original run.",
+      "datum": "2026-10-12"
+    },
+    {
+      "original": "frameworkschwer164v33-gpt6luna-medium-04",
+      "ersatz": "frameworkschwer164v35-gpt6luna-medium-nachlauf-53",
+      "tasks": [
+        "Doist__reactist__PasswordField__react-to-vue",
+        "element-plus__element-plus__radio-group__vue-to-react",
+        "moollaza__repo-remover__TokenFormSection__react-to-vue",
+        "Onion-L__onionl-ui__index.ts__vue-to-react",
+        "OWASP__threat-dragon__MainDashboard__vue-to-react",
+        "sumcumo__vue-datepicker__PickerYear__vue-to-react",
+        "Trendyol__react-carousel__Carousel__react-to-vue"
+      ],
+      "grund": "Dataset repair v3.5: seven seals with a defective test port or test setup were repaired by data patch (decisions/notizen/2026-10-12-datensatz-schwer-v35.md). Rerun of exactly the tasks whose seal changed, on dataset v3.5, with the configuration of the original run.",
+      "datum": "2026-10-12"
+    },
+    {
+      "original": "frameworkschwer164v33-gpt6luna-medium2-05",
+      "ersatz": "frameworkschwer164v35-gpt6luna-medium2-nachlauf-54",
+      "tasks": [
+        "Doist__reactist__PasswordField__react-to-vue",
+        "element-plus__element-plus__radio-group__vue-to-react",
+        "moollaza__repo-remover__TokenFormSection__react-to-vue",
+        "Onion-L__onionl-ui__index.ts__vue-to-react",
+        "OWASP__threat-dragon__MainDashboard__vue-to-react",
+        "sumcumo__vue-datepicker__PickerYear__vue-to-react",
+        "Trendyol__react-carousel__Carousel__react-to-vue"
+      ],
+      "grund": "Dataset repair v3.5: seven seals with a defective test port or test setup were repaired by data patch (decisions/notizen/2026-10-12-datensatz-schwer-v35.md). Rerun of exactly the tasks whose seal changed, on dataset v3.5, with the configuration of the original run.",
+      "datum": "2026-10-12"
+    },
+    {
+      "original": "frameworkschwer164v35s153-haiku55-main128k2-61",
+      "ersatz": "frameworkschwer164v35s153-haiku55-main128k2-nachlauf-62",
+      "tasks": [
+        "jhackshaw__ofnotes__ProvidSideBarContext__react-to-vue"
+      ],
+      "grund": "Provider error (Overloaded) on the first model call; the task ended not evaluable. Rerun with the unchanged configuration.",
+      "datum": "2026-10-13"
+    },
+    {
+      "original": "framework130x2v47s243-gpt6luna-ablref-40",
+      "ersatz": "framework130x2v47s243-gpt6luna-ablref-nachlauf-50",
+      "tasks": [
+        "kqito__use-tus__useTusStore__react-to-vue"
+      ],
+      "grund": "provider stream error (upstream INTERNAL_ERROR), not evaluable",
+      "datum": "2026-11-01"
+    },
+    {
+      "original": "frameworkschwer164v35s153-gpt6luna-ablbase-69",
+      "ersatz": "frameworkschwer164v35s153-gpt6luna-ablbase-nachlauf-76",
+      "tasks": [
+        "appleple__smartblock__MenuBar__react-to-vue",
+        "07akioni__vueuc__src-d43e4573__vue-to-react",
+        "bony2023__react-terminal__ReactTerminal__react-to-vue",
+        "consta-design-system__uikit__useRefs__react-to-vue",
+        "charlestang__HexoPress__MediaPanel__vue-to-react",
+        "AceDataCloud__Nexior__ServicePricingSummary__vue-to-react",
+        "Deadlink-Hunter__Broken-Link-Website__ExploreToolkit__react-to-vue",
+        "kawalcovid19__wargabantuwarga.com__GlobalHeader__react-to-vue",
+        "mihailgaberov__chat__ClockModeSelector__react-to-vue",
+        "devbaji__vue3-google-login__GoogleLogin__vue-to-react",
+        "geoql__v-maplibre__VControlLayer__vue-to-react",
+        "DTStack__dt-react-component__ConfigProvider__react-to-vue",
+        "jhackshaw__ofnotes__ProvidSideBarContext__react-to-vue",
+        "kqito__use-tus__useTus__react-to-vue",
+        "italia__design-react-kit__Hero__react-to-vue",
+        "laststance__react-typescript-todomvc-2022__Item__react-to-vue",
+        "motiondivision__motion-vue__useScroll__vue-to-react",
+        "rancher-sandbox__rancher-desktop__SystemPreferences__vue-to-react",
+        "OWASP__threat-dragon__NewThreatModel__vue-to-react",
+        "AceDataCloud__Nexior__SizeSelector__vue-to-react",
+        "charlestang__HexoPress__PostPreviewDialog__vue-to-react",
+        "kawalcovid19__wargabantuwarga.com__HomePageContributing__react-to-vue",
+        "dm4t2__vue-currency-input__useCurrencyInput__vue-to-react",
+        "Onion-L__onionl-ui__avatar__vue-to-react",
+        "kqito__use-tus__useTusStore__react-to-vue",
+        "salgum1114__react-design-editor__Title__react-to-vue",
+        "soofstad__react-oauth2-pkce__AuthProvider__react-to-vue",
+        "taroify__taroify__number-keyboard__react-to-vue",
+        "consta-design-system__uikit__useMouseLeave__react-to-vue",
+        "terrestris__react-geo__BackgroundLayerChooser__react-to-vue",
+        "DTStack__dt-react-component__NotFound__react-to-vue",
+        "filestack__filestack-react__FilestackProvider__react-to-vue",
+        "KaiHotz__react-rollup-boilerplate__Tabs__react-to-vue",
+        "tolking__element-pro-components__useCurrentBreakpoint__vue-to-react",
+        "vinicius73__vue-page-title__useTitle__vue-to-react",
+        "MelihAltintas__vue3-openlayers__OlMap__vue-to-react",
+        "react-component__color-picker__ColorBlock__react-to-vue",
+        "dromru__react-photoswipe-gallery__src__react-to-vue",
+        "Trendyol__react-carousel__Carousel__react-to-vue",
+        "mihailgaberov__chat__Navigation__react-to-vue",
+        "inocan-group__vue3-google-map__CustomControl__vue-to-react",
+        "vault-developer__event-loop-explorer__Callstack__react-to-vue",
+        "OWASP__threat-dragon__MainDashboard__vue-to-react",
+        "OperationCode__front-end__MultiStepForm__react-to-vue",
+        "taroify__taroify__FixedView__react-to-vue",
+        "kyeotic__raviger__useHash__react-to-vue",
+        "jhackshaw__ofnotes__ProvideThemeContext__react-to-vue",
+        "toss__h6s__useCalendar__react-to-vue",
+        "ismail9k__vue3-carousel__ARIA__vue-to-react",
+        "kyeotic__raviger__useRedirect__react-to-vue",
+        "rancher__dashboard__index__vue-to-react",
+        "Trendyol__react-carousel__ItemProvider__react-to-vue",
+        "olliethedev__ui-builder__Page__react-to-vue",
+        "vault-developer__event-loop-explorer__Console__react-to-vue",
+        "vault-developer__event-loop-explorer__RequestAnimationFrame__react-to-vue",
+        "vinicius73__vue-page-title__lib__vue-to-react",
+        "springload__react-accessible-accordion__Accordion__react-to-vue",
+        "vue-leaflet__vue-leaflet__LControlAttribution__vue-to-react"
+      ],
+      "grund": "runner aborted after a harness exception in another task; queued tasks marked not evaluable (missing dependency layer)",
+      "datum": "2026-11-01"
+    },
+    {
+      "original": "frameworkschwer164v35s153-gpt6luna-ablbase-69",
+      "ersatz": "frameworkschwer164v35s153-gpt6luna-ablbase-nachlauf2-77",
+      "tasks": [
+        "ui-router__react__UIView__react-to-vue"
+      ],
+      "grund": "harness exception (Invalid string length) at the end of the run, not evaluable",
+      "datum": "2026-11-01"
+    },
+    {
+      "original": "framework130x2v47s243-gpt6luna-ablbase-43",
+      "ersatz": "framework130x2v47s243-gpt6luna-ablbase-nachlauf-51",
+      "tasks": [
+        "ZeeCoder__use-resize-observer__useResolvedElement__react-to-vue"
+      ],
+      "grund": "provider rejected the prompt (usage policy flag), not evaluable",
+      "datum": "2026-11-01"
+    },
+    {
+      "original": "framework130x2v47s243-gpt6luna-ablbase2-46",
+      "ersatz": "framework130x2v47s243-gpt6luna-ablbase2-nachlauf-52",
+      "tasks": [
+        "react-component__trigger__UniqueProvider__react-to-vue",
+        "vas3k__vas3k.club__CommentScrollArrow__vue-to-react"
+      ],
+      "grund": "provider error (upstream stream error or usage-policy rejection), not evaluable",
+      "datum": "2026-11-01"
+    },
+    {
+      "original": "framework130x2v47s243-gpt6luna-ablthink-42",
+      "ersatz": "framework130x2v47s243-gpt6luna-ablthink-nachlauf-53",
+      "tasks": [
+        "jhackshaw__ofnotes__ProvideNoteContext__react-to-vue",
+        "laurens94__vue-timeline-chart__useScale__vue-to-react"
+      ],
+      "grund": "provider error (upstream stream error or usage-policy rejection), not evaluable",
+      "datum": "2026-11-01"
+    },
+    {
+      "original": "frameworkschwer164v35s153-gpt6luna-ablbase3-75",
+      "ersatz": "frameworkschwer164v35s153-gpt6luna-ablbase3-nachlauf-78",
+      "tasks": [
+        "antdv-next__antdv-next__util__vue-to-react"
+      ],
+      "grund": "provider error (upstream stream error or usage-policy rejection), not evaluable",
+      "datum": "2026-11-01"
+    },
+    {
+      "original": "frameworkschwer164v35s153-gpt6luna-ablref-66",
+      "ersatz": "frameworkschwer164v35s153-gpt6luna-ablref-nachlauf-79",
+      "tasks": [
+        "SAP__inquirer-gui__QuestionInput__vue-to-react",
+        "trussworks__react-uswds__DateRangePicker__react-to-vue"
+      ],
+      "grund": "provider error (upstream stream error or usage-policy rejection), not evaluable",
+      "datum": "2026-11-01"
+    },
+    {
+      "original": "frameworkschwer164v35s153-gpt6luna-abltest-67",
+      "ersatz": "frameworkschwer164v35s153-gpt6luna-abltest-nachlauf-80",
+      "tasks": [
+        "zosmaai__zosma-cowork__SettingsPage__react-to-vue"
+      ],
+      "grund": "provider error (upstream stream error or usage-policy rejection), not evaluable",
+      "datum": "2026-11-01"
+    },
+    {
+      "original": "frameworkschwer164v35s153-gpt6luna-ablthink2-71",
+      "ersatz": "frameworkschwer164v35s153-gpt6luna-ablthink2-nachlauf-81",
+      "tasks": [
+        "vinicius73__vue-page-title__lib__vue-to-react"
+      ],
+      "grund": "provider error (upstream stream error or usage-policy rejection), not evaluable",
+      "datum": "2026-11-01"
+    },
+    {
+      "original": "frameworkschwer164v35s153-gpt6luna-ablthink3-74",
+      "ersatz": "frameworkschwer164v35s153-gpt6luna-ablthink3-nachlauf-82",
+      "tasks": [
+        "07akioni__vueuc__src-d43e4573__vue-to-react"
+      ],
+      "grund": "provider error (upstream stream error or usage-policy rejection), not evaluable",
+      "datum": "2026-11-01"
+    },
+    {
+      "original": "frameworkschwer164v35s153-gpt6luna-ablthink-68",
+      "ersatz": "frameworkschwer164v35s153-gpt6luna-ablthink-nachlauf-83",
+      "tasks": [
+        "mutoe__vue3-realworld-example-app__ArticlesListNavigation__vue-to-react"
+      ],
+      "grund": "provider error (upstream stream error or usage-policy rejection), not evaluable",
+      "datum": "2026-11-01"
+    },
+    {
+      "original": "frameworkschwer164v35s153-gpt6luna-stratref-87",
+      "ersatz": "frameworkschwer164v35s153-gpt6luna-stratref-nachlauf-93",
+      "tasks": [
+        "frappe__frappe-ui__OnThisPage__vue-to-react",
+        "react-component__trigger__UniqueProvider__react-to-vue"
+      ],
+      "grund": "provider error (connection terminated or usage-policy rejection), not evaluable",
+      "datum": "2026-11-09"
+    },
+    {
+      "original": "frameworkschwer164v35s153-gpt6luna-stratref2-88",
+      "ersatz": "frameworkschwer164v35s153-gpt6luna-stratref2-nachlauf-94",
+      "tasks": [
+        "07akioni__vueuc__src-d43e4573__vue-to-react",
+        "frappe__frappe-ui__OnThisPage__vue-to-react"
+      ],
+      "grund": "provider error (connection terminated or usage-policy rejection), not evaluable",
+      "datum": "2026-11-09"
+    },
+    {
+      "original": "frameworkschwer164v35s153-gpt6luna-agentfix-91",
+      "ersatz": "frameworkschwer164v35s153-gpt6luna-agentfix-nachlauf-95",
+      "tasks": [
+        "4Catalyzer__found__Link__react-to-vue",
+        "dromru__react-photoswipe-gallery__src__react-to-vue",
+        "DTStack__dt-react-component__NotFound__react-to-vue",
+        "QdabuliuQ__easy-resume__SectionHeaderType11TitleRow__react-to-vue",
+        "Razee4315__Paperling__ThemeProvider__react-to-vue",
+        "zosmaai__zosma-cowork__SettingsPage__react-to-vue"
+      ],
+      "grund": "provider error (connection terminated or usage-policy rejection), not evaluable",
+      "datum": "2026-11-09"
+    },
+    {
+      "original": "frameworkschwer164v35s153-gpt6luna-agentfix2-92",
+      "ersatz": "frameworkschwer164v35s153-gpt6luna-agentfix2-nachlauf-96",
+      "tasks": [
+        "carbon-design-system__ibm-products__CreateTearsheetNarrow__react-to-vue",
+        "nusr__excel__Toast__react-to-vue",
+        "Sage__carbon__InputIconToggle__react-to-vue",
+        "terrestris__react-geo__BackgroundLayerChooser__react-to-vue"
+      ],
+      "grund": "provider error (connection terminated or usage-policy rejection), not evaluable",
+      "datum": "2026-11-09"
+    },
+    {
+      "original": "versionen187v7v2-gpt6luna-basis2-17",
+      "ersatz": "versionen187v7v2-gpt6luna-basis2-nachlauf-26",
+      "tasks": [
+        "yourtion_vue-json-ui-editor__S2_src_JsonEditor.vue_JsonEditor",
+        "pmndrs_react-ogl__S2_src_Canvas.native.tsx_Canvas"
+      ],
+      "grund": "provider error at the first model request (usage-policy rejection or upstream stream error), not evaluable",
+      "datum": "2026-11-13"
+    },
+    {
+      "original": "versionen187v7v2-gpt6luna-onfail2-18",
+      "ersatz": "versionen187v7v2-gpt6luna-onfail2-nachlauf-27",
+      "tasks": [
+        "alfg_opendrinks__S2_src_views_Random.vue_Random",
+        "kestra-io_kestra__S2_ui_src_components_graph_TreeNode.vue_TreeNode",
+        "lijim_monks-and-mages__S2_src_client_components_CenterPromptBox_CenterPromptBox.tsx_CenterPromptBox",
+        "oleksiikhr_vue-stripe-menu__S2_src_components_Menu.vue_Menu",
+        "grapoza_vue-tree__S2_src_components_TreeView.vue_TreeView",
+        "pmndrs_react-ogl__S2_src_Canvas.tsx_Canvas"
+      ],
+      "grund": "provider error at the first model request (usage-policy rejection or upstream stream error), not evaluable",
+      "datum": "2026-11-13"
+    },
+    {
+      "original": "versionen187v7v2-gpt6luna-always2-19",
+      "ersatz": "versionen187v7v2-gpt6luna-always2-nachlauf-28",
+      "tasks": [
+        "alfg_opendrinks__S2_src_views_Random.vue_Random",
+        "pegasystems_uplus-wss__S2_src_components_widgets_BillPay.vue_BillPay",
+        "NYPL_nypl-design-system__S2_src_components_Card_Card.tsx_Card",
+        "politico_vue-accessible-selects__S2_src_SelectMulti.vue_SelectMulti",
+        "Terreii_use-pouchdb__S1_src_useFind.ts_useFind"
+      ],
+      "grund": "provider error at the first model request (usage-policy rejection or upstream stream error), not evaluable",
+      "datum": "2026-11-13"
+    },
+    {
+      "original": "versionen187v7v2-gpt6luna-nurtest2-20",
+      "ersatz": "versionen187v7v2-gpt6luna-nurtest2-nachlauf-29",
+      "tasks": [
+        "ktsn_vue-designer__S2_src_view_components_Renderer.vue_Renderer",
+        "openedx_paragon__S2_src_Form_FormControlDecoratorGroup.jsx_FormControlDecoratorGroup",
+        "ContentSquare_readapt__S2_apps_chrome-extension_src_features_textProfileEditDropdown_ui_TextProfileEditDropdown.vue_TextProfileEditDropdown",
+        "danielroe_vue-sanity__S1_src_index.ts_useSanityClient",
+        "grapoza_vue-tree__S2_src_components_TreeView.vue_TreeView",
+        "NYPL_nypl-design-system__S2_src_components_Image_Image.tsx_Image",
+        "habx_ui-core__S2_src_Breadcrumb_Breadcrumb.tsx_Breadcrumb",
+        "youzan_zent__S2_packages_zent_src_button_Directive.tsx_ButtonDirective",
+        "yourtion_vue-json-ui-editor__S2_src_JsonEditor.vue_JsonEditor"
+      ],
+      "grund": "provider error at the first model request (usage-policy rejection or upstream stream error), not evaluable",
+      "datum": "2026-11-13"
+    },
+    {
+      "original": "versionen187v7v2-gpt6luna-budg302-21",
+      "ersatz": "versionen187v7v2-gpt6luna-budg302-nachlauf-30",
+      "tasks": [
+        "FortAwesome_vue-fontawesome__S2_src_components_FontAwesomeIcon.js_FontAwesomeIcon",
+        "habx_ui-core__S2_src_FloatingButton_FloatingButton.tsx_FloatingButton",
+        "Wlada_vue-carousel-3d__S2_src_carousel-3d_Carousel3d.vue_Carousel3d",
+        "grapoza_vue-tree__S2_src_components_TreeView.vue_TreeView",
+        "habx_ui-core__S2_src_ExpansionPanelItem_ControlledExpansionPanelItem.tsx_ControlledExpansionPanelItem",
+        "pmndrs_react-ogl__S2_src_Canvas.tsx_Canvas",
+        "NYPL_nypl-design-system__S2_src_components_Image_Image.tsx_Image",
+        "SAP_inquirer-gui__S2_src_Form.vue_Form",
+        "strapi_design-system__S2_packages_strapi-design-system_src_Select_MultiSelect.tsx_MultiSelect"
+      ],
+      "grund": "provider error at the first model request (usage-policy rejection or upstream stream error), not evaluable",
+      "datum": "2026-11-13"
+    },
+    {
+      "original": "versionen187v7v2-gpt6luna-novis-24",
+      "ersatz": "versionen187v7v2-gpt6luna-novis-nachlauf-32",
+      "tasks": [
+        "oleksiikhr_vue-stripe-menu__S2_src_components_Menu.vue_Menu"
+      ],
+      "grund": "provider error at the first model request (usage-policy rejection or upstream stream error), not evaluable",
+      "datum": "2026-11-13"
+    },
+    {
+      "original": "frameworkschwer164v33-gpt6luna-low-02",
+      "ersatz": "frameworkschwer164v33-gpt6luna-low-nachlauf-08",
+      "tasks": [
+        "mutoe__vue3-realworld-example-app__ArticlesListNavigation__vue-to-react",
+        "Sage__carbon__InputIconToggle__react-to-vue"
+      ],
+      "grund": "Repeat of runs that ended not evaluable because of a provider error (usage-policy rejection or server error); configuration of the original run.",
+      "datum": "2026-11-16"
+    },
+    {
+      "original": "framework130x2v47s243-gpt6luna-hinweise-01",
+      "ersatz": "framework130x2v47s243-gpt6luna-hinweise-nachlauf-57",
+      "tasks": [
+        "Tencent__tdesign-mobile-vue__result__vue-to-react"
+      ],
+      "grund": "Repeat of runs that ended not evaluable because of a provider error (usage-policy rejection or server error); configuration of the original run.",
+      "datum": "2026-11-16"
+    }
+  ]
+}

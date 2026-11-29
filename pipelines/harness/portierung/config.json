@@ -1,0 +1,13 @@
+{
+  "provider": "deepseek",
+  "model": "deepseek-v4-flash",
+  "temperature": 0,
+  "maxOutputTokens": 8192,
+  "thinking": "enabled",
+  "reasoningEffort": "high",
+  "budgetN": 10,
+  "budgetM": 3,
+  "requestTimeoutMs": 600000,
+  "llmMaxAttempts": 4,
+  "llmBackoffBaseMs": 1500
+}

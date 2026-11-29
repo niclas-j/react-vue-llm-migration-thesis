@@ -1,0 +1,140 @@
+Browserslist: browsers data (caniuse-lite) is 22 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+stderr | tests/unit/components/Login.spec.js > mount component
+[Vue warn]: Failed to resolve component: v-toolbar-title
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <Login count=4 ref="VTU_COMPONENT" > 
+  at <VTUROOT>
+[Vue warn]: Failed to resolve component: v-toolbar
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <Login count=4 ref="VTU_COMPONENT" > 
+  at <VTUROOT>
+[Vue warn]: Failed to resolve component: v-alert
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <Login count=4 ref="VTU_COMPONENT" > 
+  at <VTUROOT>
+[Vue warn]: Failed to resolve component: v-text-field
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <Login count=4 ref="VTU_COMPONENT" > 
+  at <VTUROOT>
+[Vue warn]: Failed to resolve component: v-form
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <Login count=4 ref="VTU_COMPONENT" > 
+  at <VTUROOT>
+[Vue warn]: Failed to resolve component: v-card-text
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <Login count=4 ref="VTU_COMPONENT" > 
+  at <VTUROOT>
+[Vue warn]: Failed to resolve component: v-spacer
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <Login count=4 ref="VTU_COMPONENT" > 
+  at <VTUROOT>
+[Vue warn]: Failed to resolve component: v-btn
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <Login count=4 ref="VTU_COMPONENT" > 
+  at <VTUROOT>
+[Vue warn]: Failed to resolve component: v-card-actions
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <Login count=4 ref="VTU_COMPONENT" > 
+  at <VTUROOT>
+[Vue warn]: Failed to resolve component: router-link
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <Login count=4 ref="VTU_COMPONENT" > 
+  at <VTUROOT>
+[Vue warn]: Failed to resolve component: v-card
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <Login count=4 ref="VTU_COMPONENT" > 
+  at <VTUROOT>
+[Vue warn]: Failed to resolve component: v-col
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <Login count=4 ref="VTU_COMPONENT" > 
+  at <VTUROOT>
+[Vue warn]: Failed to resolve component: v-icon
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <Login count=4 ref="VTU_COMPONENT" > 
+  at <VTUROOT>
+[Vue warn]: Failed to resolve component: v-row
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <Login count=4 ref="VTU_COMPONENT" > 
+  at <VTUROOT>
+[Vue warn]: Failed to resolve component: v-container
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <Login count=4 ref="VTU_COMPONENT" > 
+  at <VTUROOT>
+
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/unit/components/Login.spec.js > mount component
+Error: Snapshot `mount component 1` mismatched
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[33m@@ -6,12 +6,12 @@[39m
+[2m            <v-toolbar-title data-v-47199182="">Sign in</v-toolbar-title>[22m
+[2m          </v-toolbar>[22m
+[2m          <v-card-text data-v-47199182="">[22m
+[2m            <!--v-if-->[22m
+[2m            <v-form data-v-47199182="">[22m
+[32m-             <v-text-field data-v-47199182="" prepend-icon="[7mmdi-account[27m" name="login" label="Login" type="text" modelvalue="" error="false"></v-text-field>[39m
+[31m+             <v-text-field data-v-47199182="" prepend-icon="[7mperson[27m" name="login" label="Login" type="text" modelvalue="" error="false"></v-text-field>[39m
+[32m-             <v-text-field data-v-47199182="" id="password" prepend-icon="[7mmdi-[27mlock" name="password" label="Password" type="password" modelvalue=""></v-text-field>[39m
+[31m+             <v-text-field data-v-47199182="" id="password" prepend-icon="lock" name="password" label="Password" type="password" modelvalue=""></v-text-field>[39m
+[2m            </v-form>[22m
+[2m          </v-card-text>[22m
+[2m          <v-card-actions data-v-47199182="" class="px-3">[22m
+[2m            <v-spacer data-v-47199182=""></v-spacer>[22m
+[2m            <v-btn data-v-47199182="" color="primary">Login</v-btn>[22m
+[33m@@ -29,11 +29,11 @@[39m
+[2m          <v-toolbar data-v-47199182="" dark="" color="primary">[22m
+[2m            <v-toolbar-title data-v-47199182="">Sign In Anonymously</v-toolbar-title>[22m
+[2m          </v-toolbar>[22m
+[2m          <v-card-text data-v-47199182="" class="text-center mt-3"> Continue without an account and stay anonymous. </v-card-text>[22m
+[2m          <v-card-actions data-v-47199182="" class="justify-center pa-4">[22m
+[32m-           <v-btn data-v-47199182="" width="200" [7msize="[27mlarge">[39m
+[31m+           <v-btn data-v-47199182="" width="200" large[7m="[27m">[39m
+[2m              <v-icon data-v-47199182="" class="mr-2">mdi-account-circle</v-icon> Continue[22m
+[2m            </v-btn>[22m
+[2m          </v-card-actions>[22m
+[2m          <v-card-text data-v-47199182="" class="text-center font-italic bold"> Note: You can always create a user account later. </v-card-text>[22m
+[2m        </v-card>[22m
+[33m@@ -48,11 +48,11 @@[39m
+[2m            </v-card-text>[22m
+[2m            <v-card-actions class="justify-center pa-4">[22m
+[2m              <v-btn color="default" v-on:click="signInWithGithub" class="mr-4">[22m
+[2m                 Continue[22m
+[2m              </v-btn>[22m
+[32m-             <v-icon class="text[7m-red[27m-darken-3" >mdi-github</v-icon>[39m
+[31m+             <v-icon class="[7mred--text [27mtext-darken-3" >mdi-github[7m-circle[27m</v-icon>[39m
+[2m            </v-card-actions>[22m
+[2m          </v-card-->[22m
+[2m      </v-col>[22m
+[2m    </v-row>[22m
+[2m  </v-container>"[22m
+
+ ❯ tests/unit/components/Login.spec.js:13:26
+     11|   })
+     12| 
+     13|   expect(wrapper.html()).toMatchSnapshot()
+       |                          ^
+     14| 
+     15|   // Mock firebase
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ RUN  v3.2.6 /work/job-000077-mmcardle_django_builder__S2_packages_djangobuilder.io_src_components_Login.vue_Login/workspace/packages/djangobuilder.io
+
+ ❯ tests/unit/components/Login.spec.js (1 test | 1 failed) 109ms
+   × mount component 106ms
+     → Snapshot `mount component 1` mismatched
+
+  Snapshots  1 failed
+ Test Files  1 failed (1)
+      Tests  1 failed (1)
+   Start at  09:57:46
+   Duration  2.89s (transform 443ms, setup 0ms, collect 598ms, tests 109ms, environment 1.25s, prepare 213ms)
+
+JSON report written to /work/job-000077-mmcardle_django_builder__S2_packages_djangobuilder.io_src_components_Login.vue_Login/workspace/packages/djangobuilder.io/.vh-report.json

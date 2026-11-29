@@ -1,0 +1,123 @@
+{
+  "schemaVersion": "error-taxonomy-registry-v1",
+  "taxonomyVersion": "1.0",
+  "validity": [
+    "EV_VALID",
+    "EV_INVALID_BASELINE",
+    "EV_INVALID_HARNESS",
+    "EV_INVALID_ORACLE",
+    "EV_INVALID_INFRASTRUCTURE",
+    "EV_INVALID_FLAKY",
+    "EV_UNDETERMINED"
+  ],
+  "outcomes": [
+    "OUT_PASS",
+    "OUT_ARTIFACT",
+    "OUT_INTEGRITY",
+    "OUT_DEPENDENCY",
+    "OUT_STATIC",
+    "OUT_TEST_DISCOVERY",
+    "OUT_RUNTIME",
+    "OUT_TIMEOUT",
+    "OUT_ASSERTION",
+    "OUT_NONFUNCTIONAL",
+    "OUT_NOT_EVALUABLE"
+  ],
+  "staticSubtypes": [
+    "PARSE",
+    "TEMPLATE_JSX",
+    "TYPECHECK",
+    "MODULE_RESOLUTION",
+    "FRAMEWORK_COMPILER",
+    "BUNDLE",
+    "CONFIGURATION"
+  ],
+  "rootCauses": {
+    "RC_TASK": [
+      "INCOMPLETE_OUTPUT",
+      "MALFORMED_OUTPUT",
+      "TASK_MISINTERPRETATION",
+      "HALLUCINATED_ENTITY",
+      "SOURCE_RESIDUE",
+      "FORBIDDEN_CHANGE",
+      "EXTRANEOUS_CHANGE"
+    ],
+    "RC_INTEGRATION": [
+      "DEPENDENCY_MANIFEST",
+      "MODULE_PATH_EXPORT",
+      "TOOLCHAIN_CONFIG",
+      "CROSS_FILE_CONTRACT",
+      "ENTRYPOINT_ENV_ASSET",
+      "THIRD_PARTY_ADAPTER"
+    ],
+    "RC_LANGUAGE": [
+      "SYNTAX_TEMPLATE",
+      "TYPE_SYSTEM",
+      "JAVASCRIPT_SEMANTICS"
+    ],
+    "RC_FRAMEWORK": [
+      "COMPONENT_CONTRACT",
+      "STATE_REACTIVITY",
+      "LIFECYCLE_EFFECT_CLEANUP",
+      "EVENT_FORM_BINDING",
+      "RENDERING_IDENTITY_DOM",
+      "CONTEXT_REUSE_SCOPE",
+      "REFS_IMPERATIVE_API",
+      "ASYNC_UPDATE_SCHEDULING",
+      "APP_BOOTSTRAP_REGISTRATION",
+      "STYLE_TRANSITION"
+    ],
+    "RC_LOGIC": [
+      "MISSING_CASE_OR_STEP",
+      "CONDITION_CONTROL_FLOW",
+      "DATA_TRANSFORMATION",
+      "INPUT_OUTPUT_CONTRACT",
+      "ORDERING_RACE",
+      "SIDE_EFFECT_INTERACTION",
+      "ERROR_RECOVERY"
+    ],
+    "RC_ECOSYSTEM": [
+      "NO_REASONABLE_TARGET_EQUIVALENT"
+    ],
+    "RC_UNDETERMINED": [
+      "UNDETERMINED",
+      "OTHER_PILOT"
+    ]
+  },
+  "qualifiers": [
+    "MISSING",
+    "INCORRECT",
+    "EXTRANEOUS"
+  ],
+  "migrationMechanisms": [
+    "CROSS_FRAMEWORK_MAPPING",
+    "API_REMOVED",
+    "API_RENAMED",
+    "API_MOVED",
+    "SIGNATURE_CHANGED",
+    "DEFAULT_BEHAVIOR_CHANGED",
+    "TOOLCHAIN_CHANGED",
+    "OTHER"
+  ],
+  "lifecycle": [
+    "INITIAL",
+    "PERSISTING",
+    "RESOLVED",
+    "NEWLY_EXPOSED",
+    "REPAIR_INTRODUCED",
+    "RECURRENT",
+    "UNDETERMINED"
+  ],
+  "confidence": [
+    "HIGH",
+    "MEDIUM",
+    "LOW"
+  ],
+  "classificationStatus": [
+    "PROVISIONAL",
+    "VALIDATED",
+    "CONFIRMED",
+    "REVISED",
+    "UNDETERMINED"
+  ]
+}

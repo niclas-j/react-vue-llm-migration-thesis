@@ -1,0 +1,42 @@
+ARG HARNESS_IMAGE=masterarbeit-harness:local
+# Die Endstufe traegt nur die Archivdatei; ein minimales Basisimage haelt sie unabhaengig vom
+# Harness-Code, damit der Datensatz-Hash allein den Cache-Schluessel bestimmt.
+ARG DEPS_BASE_IMAGE=debian:bookworm-slim
+
+FROM ${HARNESS_IMAGE} AS dependency-builder
+
+USER root
+RUN mkdir -p /dependency-inputs /opt/migration-dependencies /opt/migration-runtimes \
+      /opt/migration-pool /opt/prewarmed /work/dependency-prewarm \
+    && chown -R 10001:10001 /dependency-inputs /opt/migration-dependencies /opt/migration-runtimes \
+      /opt/migration-pool /opt/prewarmed /work/dependency-prewarm
+COPY --chown=10001:10001 --chmod=755 dependency-inputs/ /dependency-inputs/
+COPY --chown=10001:10001 --chmod=755 dependency-bundle/ /dependency-bundle/
+USER 10001:10001
+# Die Stores gehen als EIN komprimiertes Archiv in das Image, nicht als Layer: Millionen
+# Kleindateien 3x zu lesen/schreiben (Symlink-Materialisierung, Layer-Export, COPY) sprengt
+# auf dem Build-Host (Netzwerk-Volume, ~250 IOPS) jedes Zeitbudget; entpackt wird auf dem
+# schnellen Zielserver beim Containerstart.
+# Installieren, Packen und Aufraeumen stehen in EINEM RUN: in einem eigenen RUN laege der
+# Install-Baum in einer unteren Overlay-Schicht, und jedes Hardlinken (cp -al, hardlink) loeste
+# ein Copy-up der ganzen Datei aus; ausserdem bliebe die ~35-GB-Schicht im Build-Cache liegen.
+# Packschema (Hardlinks, Pool fuer satzuebergreifend geteilte Dateien, Teilentpacken) steht in
+# scripts/pack-prewarmed-stores.sh.
+RUN /app/pipelines/experiment-container/node_modules/.bin/tsx \
+      /app/pipelines/experiment-container/src/prepare-dependencies.ts \
+      --inputs=/dependency-inputs \
+      --output=/opt/migration-dependencies \
+      --bundle=/dependency-bundle \
+      --package-cache=/work/dependency-prewarm \
+      --runtime-cache=/opt/migration-runtimes \
+    && /app/pipelines/experiment-container/scripts/pack-prewarmed-stores.sh \
+      /opt /opt/prewarmed/prewarmed-stores.tar.zst \
+    && { chmod -R u+w /opt/migration-dependencies /opt/migration-runtimes /work/dependency-prewarm; \
+         find /opt/migration-dependencies /opt/migration-runtimes /opt/migration-pool \
+           /work/dependency-prewarm -mindepth 1 -delete \
+         || echo "[pack] Aufraeumen unvollstaendig, Build-Schicht bleibt groesser" >&2; }
+
+FROM ${DEPS_BASE_IMAGE}
+
+COPY --from=dependency-builder --chown=0:0 --chmod=444 \
+     /opt/prewarmed/prewarmed-stores.tar.zst /opt/prewarmed-stores.tar.zst

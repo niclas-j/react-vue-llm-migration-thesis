@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "experiment-config-v2",
+  "name": "framework130x2v47s65x2-gpt6luna-basis-nachlauf-35",
+  "description": "Nachlauf von framework130x2v47s65x2-gpt6luna-basis-01 auf 22 Tasks: Instrument corrections: the initial prompt names the packages replaced by stubs and the placeholder modules of the working tree (harness.environmentStubs prompt), and the REPLACE text of edits is applied literally (dollar patterns were interpreted before). Rerun of all tasks with stubbed packages or placeholder modules and of the tasks with an affected edit, independent of their previous outcome.",
+  "dataset": {
+    "id": "framework-130x2-20261008-v4.7",
+    "bundleSha256": "efe3da092e320c4aff1014c38ed90b4c77f6a58bea736ec2c9ec7172ed62274c"
+  },
+  "prompt": {
+    "path": "prompt.json",
+    "sha256": "f962a5a8be61d496b7b925eae689c4b3ba07e564c4f3b0246aeacce4e50f8b35"
+  },
+  "treatment": {
+    "provider": "openai-compatible",
+    "model": "gpt-6-luna"
+  },
+  "tuning": {
+    "temperature": 0.6,
+    "thinking": "enabled",
+    "reasoningEffort": "low",
+    "maxOutputTokens": 65536,
+    "budgetN": 30,
+    "budgetM": 30
+  },
+  "execution": {
+    "repetitions": 1,
+    "concurrency": 10,
+    "ordering": "task-major-rotating",
+    "scheduling": "largest-first",
+    "seed": "framework-130x2-20260929-v4.1",
+    "requestTimeoutMs": 600000,
+    "llmMaxAttempts": 10,
+    "llmBackoffBaseMs": 10000,
+    "llmBackoffMaxMs": 300000,
+    "llmRetryMaxWaitMs": 1200000,
+    "llmBackoffJitter": "equal",
+    "stopOnFailure": false,
+    "taskSubset": [
+      "AceDataCloud__Nexior__ModelSelector__vue-to-react",
+      "Deadlink-Hunter__Broken-Link-Website__Modal__react-to-vue",
+      "Razee4315__Paperling__MarkdownPreview__react-to-vue",
+      "Tencent__tdesign-mobile-vue__result__vue-to-react",
+      "Trendyol__react-carousel__Navigation__react-to-vue",
+      "appleple__smartblock__EditMenu__react-to-vue",
+      "chafan-dev__chafan-pwa__Event__vue-to-react",
+      "chafan-dev__chafan-pwa__useAuth__vue-to-react",
+      "ecomfe__vue-echarts__useOptionAnalysis__vue-to-react",
+      "feige996__unibest__TabbarItem__vue-to-react",
+      "geoql__v-maplibre__VMap__vue-to-react",
+      "italia__design-react-kit__Progress__react-to-vue",
+      "mutoe__vue3-realworld-example-app__Login__vue-to-react",
+      "olliethedev__ui-builder__DraggableNewComponent__react-to-vue",
+      "olliethedev__ui-builder__DropZone__react-to-vue",
+      "plainhub__plain-desktop__NotificationItem__vue-to-react",
+      "plainhub__plain-desktop__useFilesDelete__vue-to-react",
+      "ragnarlotus__vue-flux__Button__vue-to-react",
+      "taroify__taroify__FixedView__react-to-vue",
+      "terrestris__react-geo__UploadButton__react-to-vue",
+      "tolking__element-pro-components__useCurrentBreakpoint__vue-to-react",
+      "wagtail__draftail__DraftailEditor__react-to-vue"
+    ]
+  },
+  "harness": {
+    "testVisibility": "none",
+    "importExtensionRewrite": "on",
+    "testfileStallTermination": "on",
+    "moduleClosureFeedback": "on",
+    "jsxExtensionRename": "on",
+    "degenerationReroll": "once",
+    "repairResponseFormat": "search-replace",
+    "typecheckScope": "solution-linked",
+    "workspaceFidelity": "on",
+    "repairContext": "conversation",
+    "failureContextFiles": "off",
+    "failureStackFrames": "workspace",
+    "stagnationTermination": "off",
+    "editErrorFeedback": "detailed",
+    "installedPackages": "prompt",
+    "environmentStubs": "prompt",
+    "testRunTimeoutMs": 120000,
+    "testRunStallMs": 30000
+  }
+}

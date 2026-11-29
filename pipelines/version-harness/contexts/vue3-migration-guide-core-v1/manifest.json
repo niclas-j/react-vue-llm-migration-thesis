@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "version-context-v1",
+  "id": "vue3-migration-guide-core-v1",
+  "contentFile": "context.md",
+  "contentSha256": "1971f5d5b0ebbc10a7664377bc02c390b81546631f7bf85939471fe60d578f99",
+  "retrievedAt": "2026-07-14",
+  "source": {
+    "repository": "https://github.com/vuejs/v3-migration-guide",
+    "commit": "0deb64017c39bcc50787b25596783b9825e956a4"
+  },
+  "snippets": [
+    {
+      "id": "guide-lifecycle",
+      "title": "Lifecycle option renames",
+      "sourceFile": "src/breaking-changes/index.md",
+      "sourceUrl": "https://github.com/vuejs/v3-migration-guide/blob/0deb64017c39bcc50787b25596783b9825e956a4/src/breaking-changes/index.md",
+      "sha256": "ccfeee5bb30770ee6501414fbebcc651aa7f46c4ebf275cf9a23981aa2d39f9d"
+    },
+    {
+      "id": "guide-global-api",
+      "title": "Global API and application instance",
+      "sourceFile": "src/breaking-changes/global-api.md",
+      "sourceUrl": "https://github.com/vuejs/v3-migration-guide/blob/0deb64017c39bcc50787b25596783b9825e956a4/src/breaking-changes/global-api.md",
+      "sha256": "e9301855b8a68906a57a2dead92c4ad29ae638ebf408e621c890fc4d7d0aa840"
+    },
+    {
+      "id": "guide-global-api-treeshaking",
+      "title": "Global API treeshaking",
+      "sourceFile": "src/breaking-changes/global-api-treeshaking.md",
+      "sourceUrl": "https://github.com/vuejs/v3-migration-guide/blob/0deb64017c39bcc50787b25596783b9825e956a4/src/breaking-changes/global-api-treeshaking.md",
+      "sha256": "81eb0c5a736c81108bfcf2bcbd723d074adaeb92a3c20c6b659699c2ebe74c15"
+    },
+    {
+      "id": "guide-v-model",
+      "title": "Component v-model",
+      "sourceFile": "src/breaking-changes/v-model.md",
+      "sourceUrl": "https://github.com/vuejs/v3-migration-guide/blob/0deb64017c39bcc50787b25596783b9825e956a4/src/breaking-changes/v-model.md",
+      "sha256": "d08e48b843b64e3a1ac4a1ca9165cbdf320812890aa47d45a1fade13c2f57f0d"
+    },
+    {
+      "id": "guide-emits",
+      "title": "Emits option",
+      "sourceFile": "src/breaking-changes/emits-option.md",
+      "sourceUrl": "https://github.com/vuejs/v3-migration-guide/blob/0deb64017c39bcc50787b25596783b9825e956a4/src/breaking-changes/emits-option.md",
+      "sha256": "b6a43e46cb3a8bba4e41591a3b664b6cc3fdef74f5a975b1371fc9adb19f4db7"
+    },
+    {
+      "id": "guide-slots",
+      "title": "Slots unification",
+      "sourceFile": "src/breaking-changes/slots-unification.md",
+      "sourceUrl": "https://github.com/vuejs/v3-migration-guide/blob/0deb64017c39bcc50787b25596783b9825e956a4/src/breaking-changes/slots-unification.md",
+      "sha256": "32a1d7f0353b6d23af4ea6c53b87fffaf147b18dc6694fab1411762bbf9d803d"
+    },
+    {
+      "id": "guide-listeners",
+      "title": "$listeners removal",
+      "sourceFile": "src/breaking-changes/listeners-removed.md",
+      "sourceUrl": "https://github.com/vuejs/v3-migration-guide/blob/0deb64017c39bcc50787b25596783b9825e956a4/src/breaking-changes/listeners-removed.md",
+      "sha256": "22bbab94414e20c36f3dc17e3e4751aa121b76f88348c5196d6f364f1902606c"
+    },
+    {
+      "id": "guide-attrs",
+      "title": "$attrs class and style behavior",
+      "sourceFile": "src/breaking-changes/attrs-includes-class-style.md",
+      "sourceUrl": "https://github.com/vuejs/v3-migration-guide/blob/0deb64017c39bcc50787b25596783b9825e956a4/src/breaking-changes/attrs-includes-class-style.md",
+      "sha256": "95b53f29109ceccad789de5d93a852362f0662e5c446e5354ae5d1e551fa59fd"
+    },
+    {
+      "id": "guide-render-function",
+      "title": "Render function API",
+      "sourceFile": "src/breaking-changes/render-function-api.md",
+      "sourceUrl": "https://github.com/vuejs/v3-migration-guide/blob/0deb64017c39bcc50787b25596783b9825e956a4/src/breaking-changes/render-function-api.md",
+      "sha256": "05af8aebe5c331aa350c3866adf878d7a47934dae86c7dd77cd9747f4cd13b16"
+    },
+    {
+      "id": "guide-custom-directives",
+      "title": "Custom directives",
+      "sourceFile": "src/breaking-changes/custom-directives.md",
+      "sourceUrl": "https://github.com/vuejs/v3-migration-guide/blob/0deb64017c39bcc50787b25596783b9825e956a4/src/breaking-changes/custom-directives.md",
+      "sha256": "c3728ece6da29a3584b11a0b41087d8d3c4f9e9f1a125e1127c96b34791991ba"
+    }
+  ],
+  "statistics": {
+    "bytes": 26004,
+    "words": 3297,
+    "snippets": 10
+  }
+}

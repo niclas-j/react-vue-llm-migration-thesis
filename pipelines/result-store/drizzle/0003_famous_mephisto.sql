@@ -1,0 +1,1 @@
+CREATE INDEX `annotations_kind_entity_idx` ON `annotations` (`entity_type`,`kind`,`entity_key`,`id`);

@@ -1,0 +1,24 @@
+ARG DATASET_IMAGE=masterarbeit-dataset:local
+
+# Oberste Schicht des Schichtenmodells: nur experiment.json + prompt.json. Der Build kostet
+# Sekunden, weil er nichts als zwei kleine Dateien auf das Datensatz-Image legt. Genau deshalb
+# kann die Config als eigenes Image in die Queue, die weder Mounts noch --env-file erlaubt.
+FROM ${DATASET_IMAGE}
+ARG EXPERIMENT_CONFIG_SHA256=""
+ARG DATASET_IMAGE
+
+USER root
+# Kein --chmod: die Schicht entsteht auf dem h200, dessen Docker ohne BuildKit baut.
+COPY experiment/ /experiment/
+RUN chmod -R a=rX /experiment
+
+# HARNESS_IMAGE_DIGEST ist im Build nicht bekannt (das Digest entsteht erst mit dem Image selbst);
+# der Runner liest es weiterhin optional aus der Umgebung. Nachvollziehbar bleibt die Herkunft
+# ueber das Tag des Datensatz-Images.
+LABEL de.htwk.masterarbeit.experiment-config-sha256="${EXPERIMENT_CONFIG_SHA256}" \
+      de.htwk.masterarbeit.dataset-image="${DATASET_IMAGE}"
+
+ENV HARNESS_EXPERIMENT_CONFIG_SHA256="${EXPERIMENT_CONFIG_SHA256}"
+
+USER 10001:10001
+CMD ["run-experiment", "--experiment=/experiment", "--dataset=/dataset", "--output=/results", "--work=/work"]

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "version-static-gate-peer-snapshot-v1",
+  "packages": {
+    "@kongponents/kemptystate@6.40.0": {
+      "version": "6.40.0",
+      "peerDependencies": {}
+    },
+    "@radial-color-picker/color-wheel@2.2.2": {
+      "version": "2.2.2",
+      "peerDependencies": {}
+    },
+    "hammerjs@2.0.8": {
+      "version": "2.0.8",
+      "peerDependencies": {}
+    },
+    "vue-prismjs@1.2.0": {
+      "version": "1.2.0",
+      "peerDependencies": {}
+    }
+  }
+}

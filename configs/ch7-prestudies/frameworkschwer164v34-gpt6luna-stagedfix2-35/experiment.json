@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "experiment-config-v2",
+  "name": "frameworkschwer164v34-gpt6luna-stagedfix2-35",
+  "description": "Staged migration with the stage prompt v3, which states in the stage opening and in the repair rounds that the shown target files of earlier stages may be corrected; otherwise identical to frameworkschwer164v34-gpt6luna-staged-25. Second replicate, identical to stagedfix-34.",
+  "dataset": {
+    "id": "framework-schwer-vorlaeufig-20261008-v3.4",
+    "bundleSha256": "f5029e17146104f66bf004c382881517a7ca72d67a9d757b8b3e08c2011ec779"
+  },
+  "prompt": {
+    "path": "prompt.json",
+    "sha256": "bae47bf0c5e5631ab3fe38e434b96c60453b36043c4ab7164a2c4496c78fa9cb"
+  },
+  "treatment": {
+    "provider": "openai-compatible",
+    "model": "gpt-6-luna"
+  },
+  "tuning": {
+    "temperature": 0.6,
+    "thinking": "enabled",
+    "reasoningEffort": "medium",
+    "maxOutputTokens": 65536,
+    "budgetN": 20,
+    "budgetM": 20
+  },
+  "execution": {
+    "repetitions": 1,
+    "concurrency": 10,
+    "ordering": "task-major-rotating",
+    "scheduling": "largest-first",
+    "seed": "framework-130x2-20260929-v4.1",
+    "requestTimeoutMs": 600000,
+    "llmMaxAttempts": 10,
+    "llmBackoffBaseMs": 10000,
+    "llmBackoffMaxMs": 300000,
+    "llmRetryMaxWaitMs": 1200000,
+    "llmBackoffJitter": "equal",
+    "stopOnFailure": false
+  },
+  "harness": {
+    "testVisibility": "always",
+    "importExtensionRewrite": "on",
+    "testfileStallTermination": "off",
+    "moduleClosureFeedback": "on",
+    "jsxExtensionRename": "on",
+    "degenerationReroll": "once",
+    "repairResponseFormat": "search-replace",
+    "typecheckScope": "solution-linked",
+    "workspaceFidelity": "on",
+    "repairContext": "conversation",
+    "failureContextFiles": "off",
+    "failureStackFrames": "workspace",
+    "stagnationTermination": "off",
+    "editErrorFeedback": "detailed",
+    "installedPackages": "prompt",
+    "testRunTimeoutMs": 120000,
+    "testRunStallMs": 30000,
+    "environmentStubs": "prompt",
+    "migrationStrategy": "staged"
+  }
+}

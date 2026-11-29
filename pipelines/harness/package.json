@@ -1,0 +1,30 @@
+{
+  "name": "harness",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Framework-Harness: Portier-/Treue-Pipeline über ein artifact_bundle. Operationalisiert Protokoll 06. LLM-Harness via offizieller OpenAI-SDK.",
+  "scripts": {
+    "batch": "tsx migration/batch.ts",
+    "migrate:run": "tsx migration/run.ts",
+    "matrix": "tsx migration/run-matrix.ts",
+    "reseal": "tsx portierung/reseal.ts",
+    "scan:testport": "tsx portierung/testport-scan-cli.ts",
+    "synth:port": "tsx portierung/port-synth.ts",
+    "synth:beipack": "tsx portierung/synth-extra-tests-cli.ts",
+    "synthese": "tsx synthese/cli.ts",
+    "index": "npm --prefix ../result-store run db:import",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "node ./node_modules/typescript/bin/tsc --noEmit"
+  },
+  "dependencies": {
+    "ts-parser": "npm:typescript@^5.9.3",
+    "tsx": "^4.19.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.10"
+  }
+}

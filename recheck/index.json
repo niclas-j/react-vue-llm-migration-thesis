@@ -1,0 +1,28 @@
+{
+  "archives": [
+    {
+      "id": "recheck-extra-tests",
+      "description": "Extra tests of the hidden re-check: the extra-test bundles of the main set and the hard set, the classification of faulty extra tests and the synthesized tests of the version set",
+      "files": 1885,
+      "rawBytes": 28213846,
+      "size": 1671216,
+      "parts": [
+        "recheck-extra-tests.tar.zst"
+      ],
+      "sha256": "87f0c3127161c23237a95c1a7fe2cd73dd09aeb6d2bfc602cb376653d9505fdb",
+      "contentSha256": "a45929bcae4e4f8d787300920244d5f23151b33e9767726e82c25e03fc9a20bc"
+    },
+    {
+      "id": "recheck-results",
+      "description": "Results of the hidden re-check: every re-check annotation of the runs of the exported experiments (JSON Lines) and the inventory of the re-executed chapter-8 runs",
+      "files": 2,
+      "rawBytes": 34164962,
+      "size": 3159373,
+      "parts": [
+        "recheck-results.tar.zst"
+      ],
+      "sha256": "ab88652f0b2637c858ba3451cf539561b5d8e49258075205d20fbb917999bfd9",
+      "contentSha256": "c0050657782e06caf20534a0f523a3e7660f0227651c9f4a8387da298639a626"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+ARG RUNTIME_IMAGE=masterarbeit-runtime:local
+ARG DEPS_IMAGE=masterarbeit-deps:local
+
+# Datensatz-Unterbau: Laufzeitbasis + Dependency-Archiv + eingefrorenes Datensatz-Bundle, ohne
+# Harness-Code. Der Harness kommt als oberste Schicht darueber (Dockerfile, Target `dataset`);
+# dieses Image haengt deshalb nur an Bundle, Deps-Image und Laufzeitbasis und wird von allen
+# Harness-Staenden geteilt. Build-Kontext ist das Bundle-Verzeichnis selbst.
+FROM ${DEPS_IMAGE} AS dependency-store
+
+FROM ${RUNTIME_IMAGE}
+ARG DATASET_BUNDLE_SHA256=""
+
+USER root
+# Vor dem Bundle kopiert: so bleibt der Archiv-Layer bei reinen Datensatz-Aenderungen im Cache.
+COPY --from=dependency-store --chown=0:0 --chmod=444 \
+     /opt/prewarmed-stores.tar.zst /opt/prewarmed-stores.tar.zst
+COPY --chmod=555 . /dataset/
+RUN mkdir -p /work/prewarmed \
+    && chown 10001:10001 /work/prewarmed
+
+LABEL de.htwk.masterarbeit.dataset-bundle-sha256="${DATASET_BUNDLE_SHA256}"
+
+ENV MIGRATION_PREWARMED_ARCHIVE=/opt/prewarmed-stores.tar.zst \
+    MIGRATION_DEPENDENCY_ROOT=/work/prewarmed/migration-dependencies \
+    MIGRATION_RUNTIME_ROOT=/work/prewarmed/migration-runtimes \
+    HARNESS_REQUIRE_PREWARMED_DEPS=1 \
+    NPM_CONFIG_OFFLINE=true \
+    HARNESS_DATASET_BUNDLE_SHA256="${DATASET_BUNDLE_SHA256}"

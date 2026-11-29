@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "model-prices-v1",
+  "description": "Listenpreise in USD je 1 Mio. Tokens für den Kosten-Wächter von `ma experiment start|status`. Betriebsangabe, nicht Teil der Experimentidentität. cachedInput gilt für gecachte Prompt-Tokens, die übrigen Prompt-Tokens zahlen input; Denk-Tokens zählen als output.",
+  "entries": [
+    {
+      "modelIds": [
+        "gpt-6.1-sol"
+      ],
+      "input": 2.0,
+      "cachedInput": 0.1,
+      "output": 10.0,
+      "note": "Listenpreis wie in den Kostenwächtern der Sol-Läufe vom 07.10.2026"
+    },
+    {
+      "modelIds": [
+        "gpt-5.6-terra"
+      ],
+      "input": 2.0,
+      "cachedInput": 0.2,
+      "output": 12.0,
+      "note": "Listenpreis laut developers.openai.com/api/docs/pricing, Stand 08.10.2026"
+    },
+    {
+      "modelIds": [
+        "gpt-6-luna"
+      ],
+      "input": 0.1,
+      "cachedInput": 0.01,
+      "output": 0.5,
+      "note": "Listenpreis laut developers.openai.com/api/docs/pricing, Stand 08.10.2026"
+    },
+    {
+      "modelIds": [
+        "gpt-5.6-luna"
+      ],
+      "input": 0.2,
+      "cachedInput": 0.02,
+      "output": 1.2,
+      "note": "Listenpreis laut developers.openai.com/api/docs/pricing, Stand 12.10.2026; Prompts bis 272k Tokens"
+    },
+    {
+      "modelIds": [
+        "claude-haiku-4-5-20251001"
+      ],
+      "input": 1.0,
+      "cachedInput": 0.1,
+      "output": 5.0,
+      "note": "Listenpreis laut platform.claude.com/docs/en/about-claude/pricing, Stand 12.10.2026; Cache-Schreiben (1,25) nicht abgebildet"
+    },
+    {
+      "modelIds": [
+        "claude-haiku-5-5"
+      ],
+      "input": 0.1,
+      "cachedInput": 0.01,
+      "output": 0.5,
+      "note": "Listenpreis laut platform.claude.com/docs/en/about-claude/pricing, Stand 12.10.2026; Prompts bis 100k Tokens (darüber 0,50/0,05/2,50); Cache-Schreiben (0,125) nicht abgebildet"
+    },
+    {
+      "modelIds": [
+        "claude-sonnet-5-5"
+      ],
+      "input": 2.0,
+      "cachedInput": 0.1,
+      "output": 10.0,
+      "note": "Listenpreis laut platform.claude.com/docs/en/about-claude/pricing, Stand 12.10.2026; Cache-Schreiben (2,50) nicht abgebildet"
+    }
+  ]
+}
