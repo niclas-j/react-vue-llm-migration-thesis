@@ -1,7 +1,7 @@
 # react-vue-llm-migration-thesis
 
-Replication package for the master's thesis "Testbasierte Evaluation LLM-gestützter Code-Migration
-zwischen React und Vue" (HTWK Leipzig, 2026).
+Replication package for the master's thesis "Empirische Evaluation LLM-gestützter Migration
+zwischen komponentenbasierten Web-UI-Frameworks" (HTWK Leipzig, 2026).
 
 ## Overview
 
@@ -130,7 +130,7 @@ that could not be evaluated as failed.
 
 ## Citation
 
-Cite the archived release of this package on Zenodo, DOI [10.5281/zenodo.24421349](https://doi.org/10.5281/zenodo.24421349). `CITATION.cff` holds the citation metadata.
+Cite the archived release of this package on Zenodo, DOI [10.5281/zenodo.24658106](https://doi.org/10.5281/zenodo.24658106). `CITATION.cff` holds the citation metadata.
 
 ## License
 
